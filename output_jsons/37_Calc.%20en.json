@@ -1,0 +1,62 @@
+{
+    "file_name": "37_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "37.00",
+    "course_name": "Logic programming",
+    "lecturers": [
+        {
+            "email": "Rodica.Potolea@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Rodica Potolea - Rodica.Potolea@cs.utcluj.ro"
+        },
+        {
+            "email": "Camelia.Lemnaru@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Camelia Lemnaru - Camelia.Lemnaru@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n1 \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n70 \nof which: Course \n28 Seminars 14 \nLaboratory \n28 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n5 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n7 \n(d) Tutoring \n3 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n30 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nFundamental Algorithms, Programming \n4.2 Competence \nLogic",
+    "requirements": "(where appropriate) \n5.1. For the course \nWhiteboard, projector, computer \n5.2. For the applications \nComputers, specific software (SICStus Prolog). Mandatory attendance of \nseminars and laboratory works.",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2 Designing hardware, software and communication components (5 credit \npoints) \n• \nC2.1 Describing the structure and functioning of computational, \ncommunication and software components and systems \n• \nC2.2 Explaining the role, interaction and functioning of hardware, \nsoftware and communication components  \n• \nC2.3 Building the hardware and software components of some computing \nsystems using algorithms, design methods, protocols, languages, data \nstructures, and technologies \n• \nC2.4 Evaluating the functional and non-functional characteristics of the \ncomputing systems using specific metrics \n• \nC2.5 Implementing hardware, software and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nThe main goal of the topic is getting the ability of symbolic processing in general, \nand logic processing in particular; moreover, acquiring abilities for providing \nspecifications in logic, executable form. Estimating the \nperformance of the solutions designed and implemented in logic formalism. \n7.2 Specific objectives \nDeclarative and procedural semantics \nExtra-logic operators \nMeta-programming \nData Structures in logic programming. techniques associated with efficiency \nestimation \nIncomplete structures, difference lists \nTypes of recursions with advantages and limitations \nDevelopment of complex applications",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction, first order logic declarative and procedural \n2 \nInteractive Course. \nTeaching relying on \nexamples, questions \nand discussions. \nContinuous \nevaluation of \nknowledge \naquisition. \nsemantics \nFirst order logic declarative and procedural semantics \n2 \n(continued) \nNegation as failure; Backtracking and cut \n2 \nProlog programming techniques \n2 \nProlog programming techniques (continued) \n2 \nProlog programming techniques (continued) \n2 \nProlog programming techniques (continued) \n2 \nMetalogic predicates \n2 \nExtra-logic predicates \n2 \nNondeterministic Programming \n2 \nIncomplete data structures; difference lists \n2 \nSearch techniques \n2 \nSearch techniques (continued) \n2 \nSearch techniques (continued) \n2 \nBibliography \n1. L. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994. \n2. W.F. Clocksin, C.S. Mellish , Programming în Prolog, Springer-Verlag Telos, 1994. \n3. R. Potolea, Programare Logică, vol 1,U.T.Pres, 2007.",
+    "applications_content": "– Seminars/Laboratory \nHours \nTeaching methods \nNotes \nProlog language \n3 \n \nSets, sorting \n3 \n3/4 \n \nLists \n3 \n \nSeminars and hands \non laboratory works \nwith specific topics. \nProblem solving with \ntracing and \nperformance \nevaluation. Hands on \nevaluation \n \nSeminars – \ndesign \nsolutions to \nproblem, \nimplementation \non board. \nLaboratory - \ncomputer work. \n(individual) \nmandatory \nBasic operations on lists \n3 \nIncomplete lists; difference lists \n3 \nTrees \n3 \nSearching in trees \n3 \nIncomplete trees \n3 \nModeling control structures in Prolog \n3 \nGraphs \n3 \nSearching in graphs \n3 \nBasic graphs algorithms \n3 \nMetaprogramming \n3 \nands on evaluation \n3 \nBibliography \n1. Rodica Potolea, Programare Logica, UT Pres, 2007 \n2. T.Muresan, R. Potolea, C. Lemnaru, Resources for the laboratory sessions \nhttp://users.utcluj.ro/~cameliav/lp.php \n3. T. Mureşan, R. Potolea, E. Todoran, A.D. Suciu, Programare Logică - Indrumător de Laborator, Romsver, 1998. \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. L. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994. ",
+        "2. W.F. Clocksin, C.S. Mellish , Programming în Prolog, Springer-Verlag Telos, 1994. ",
+        "3. R. Potolea, Programare Logică, vol 1,U.T.Pres, 2007. ",
+        "1. Rodica Potolea, Programare Logica, UT Pres, 2007 ",
+        "2. T.Muresan, R. Potolea, C. Lemnaru, Resources for the laboratory sessions ",
+        "3. T. Mureşan, R. Potolea, E. Todoran, A.D. Suciu, Programare Logică - Indrumător de Laborator, Romsver, 1998. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nProblem solving using specific \ntechniques \nFinal Exam (FE) (oral/ written/Moodle) \n50% \n2-3 Course Quizzes (written/Moodle) \n20% \nSeminar \nProblem solving \nPractical test (Lab) (PC) \n30% \nLaboratory \nProject \nN/A \nN/A \nN/A \nMinimum standard of performance: \nFinal Grade (FG) calculus: 30% Laboratory (L) + 20% course Quizzes (Q) + 50% Final Exam (FE) Conditions \nfor participating in the FE: L ≥ 5 \nConditions for promotion: FE ≥ 5, FG ≥ 5 \nThe laboratory examination can be taken at most twice during one academic year (during the semester and in the re-\nexamination session). \nFE format: Quiz (Moodle) for FE ≤ 7; Oral problem solving for 7<FE ≤ 10 (subscription-based; conditions apply); \nRe-Examination format: Quiz (Moodle) max grade 5; for better grade Oral Examination",
+    "dates": "05.06.2024 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \nProf.dr.eng. Rodica Potolea \nApplications \nAssoc.prof.dr.eng. Camelia Lemnaru \n \n \n4/4 \n \n \nDate of approval in the department \n20.02.2024"
+}

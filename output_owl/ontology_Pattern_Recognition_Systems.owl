@@ -1,0 +1,737 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adabost with Decision Stumps</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_66">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">supported by</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">48.10</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pattern Recognition Systems</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasPrerequisite rdf:resource="urn:utcn-ontology#Image_Processing"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_52"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_41"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_43"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_44"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_45"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_46"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_47"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_48"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_50"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_51"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_52"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_53"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_54"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_55"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_56"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_57"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_58"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_59"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_60"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_61"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_62"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_63"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_64"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_65"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_66"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_67"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_68"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_69"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_70"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_71"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_72"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linear classifiers. Perceptron algorithm</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">development</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Convolutional Neural Networks</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">involving students in</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Least Mean Squares Line Fitting</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">design and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clustering and dimensionality reduction</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_64">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bayesian Decision Theory 1</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implementation (week 6,7,8,9,10); Intermediate pres. (week 9,10)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation using</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7. S.Nedevschi, &amp; all, Pattern Recognition Systems - Laboratory Works, UT Press, 2023.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">specific software tools</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Image Classification Pipeline</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evaluation and optimization (week 11,12)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linear Discriminant Functions; Perceptron</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._dr._eng._Raluca_Brehar">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Ion.GIOSAN@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Experiments and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distance Transform (DT). Pattern Matching using DT</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Naïve Bayes Classifier: Simple Digit Recognition Application</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parametric Methods for Density Estimation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Presentation of the approach (week 5,6)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Support Vector Machine</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">multimedia tools.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Back Propagation and Neural Networks</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._dr._eng._Florin_Oniga">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Florin.Oniga@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bayesian Decision Theory 2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">K-Nearest Neighbor Classifier</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Report elaboration (week 12,13)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consultations,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Probability and Linear Algebra Review</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analyzes, specification and design (week 3,4)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ensemble Methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Image_Processing">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">phases.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._eng._Ion___Giosan">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Raluca.Brehar@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Final Presentation (week 13,14)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nonparametric Methods for Density Estimation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OpenCV, Python)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loss Functions and Optimization</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the blackboard and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. S. Nedevschi, "Lecture Notes", ftp.utcluj.ro/pub/users/nedevschi/PRS/</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">activities.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_69">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">K-means Clustering</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presentations</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Statistical analysis of data</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(MS Visual Studio,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_70">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. S. Nedevschi, "Lecture Notes", ftp.utcluj.ro/pub/users/nedevschi/SRF/</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lect._dr._eng._Andra_Petrovai">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Andra.PETROVAI@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RANSAC – fitting a line to a set of points</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">multimedia tools,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lab Assessment</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kernel Methods and Support Vector Machines</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Presentation using</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._dr._eng._Sergiu_Nedevschi">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Sergiu.Nedevschi@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Pattern_Recognition_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Richard O. Duda, Peter E. Hart , David G . Stork, "Pattern Clasification", John Wiley and Sons, 2001.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hough Transform for line detection</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interactive teaching,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evaluation of the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Topic assignment (week 1, 2)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Richard O. Duda, Peter E. Hart , David G . Stork, "Pattern Clasification", John Wiley and Sons, 2001.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laboratory</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">research and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">using oral</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Pattern_Recognition_Systems_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Principal Component Analysis</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

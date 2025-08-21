@@ -1,0 +1,60 @@
+{
+    "file_name": "17_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "17.00",
+    "course_name": "Analog and digital circuits",
+    "lecturers": [
+        {
+            "email": "Bogdan.Iancu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Bogdan Iancu - Bogdan.Iancu@cs.utcluj.ro"
+        },
+        {
+            "email": "Vasile.Dadarlat@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Dădârlat Vasile Teodor - Vasile.Dadarlat@cs.utcluj.ro"
+        },
+        {
+            "email": "Adrian.Peculea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Peculea Adrian - Adrian.Peculea@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "3",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof \nwhich: \nCourse \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof \nwhich: \nCourse 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n12 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n14 \n(d) Tutoring \n2 \n(e) Exams and tests \n6 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "which": "",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \n4.2 Competence \nBasic knowledge in Physics, Electronics, Mathematics",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, projector, computer \n5.2. For the applications \nClassroom, PC with internet access, specific software, test boards, multimeters, \nvoltage sources, signal generators, oscilloscopes, Arduino compatible \ndevelopment kits. \nLaboratory attendance is mandatory.",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2: Designing hardware, software and communication components C2.1: \nDescribing the structure and functioning of computational, communication \nand software components and systems \n• \nC2.2: Explaining the role, interaction and functioning of hardware, \nsoftware and communication components  \n• \nC2.3: Building the hardware and software components of some \ncomputing systems using algorithms, design methods, protocols, \nlanguages, data structures, and technologies \n• \nC2.4: Evaluating the functional and non-functional characteristics \nof the computing systems using specific metrics \n• \nC2.5: Implementing hardware, software and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nTeamwork, understanding of basic digital electronics principles \nThe main objective is to provide specific information and to prepare students \nfor projects using discrete electronic devices and analog and digital integrated \ncircuits. Thus, ADC will offer students the capacity to analyse, design and \nimplement electronic systems \n7.2 Specific objectives \nEach student able to understand the functionality for the main circuits from a \nmotherboard \nTheoretical knowledge on discrete electronic devices \nSkills in designing and implementing devices using discrete electronic devices \nTheoretical knowledge on analog integrated circuits \nSkills in designing and implementing devices using analog integrated circuits \nTheoretical knowledge on digital integrated circuits \nSkills in designing and implementing devices using digital integrated circuits",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. Electrical signals, passive devices, linear circuits \n2 \nOral Presentations \nusing multimedia \nmeans \nQ & A Interactive \nteaching \n \nbehavior at elementary signals application. \nSemiconductor devices (I). Semiconductor, Schottky, Zener and \n2 \nlight emitting diode. \nSemiconductor devices (II). Bipolar and field effect transistor. \n2 \nOperational amplifiers. Characteristics, circuits with operational \n2 \namplifiers with negative feedback. \nDC power supplies. Rectifiers, filters. Parametric, feedback and \n2 \nintegrated voltage regulators. Oscillators. Positive feedback, \noscillator circuits. \nIntegrated logic circuit parameters. Static transfer \n2 \ncharacteristics, noise margins, fan-in and fan-out, propagation \ntime, power dissipation. \nIntegrated logic circuit families (I). TTL integrated logic circuits. \n2 \nIntegrated logic circuit families (II). NMOS, CMOS and HCT \n2 \nintegrated logic circuits. \nBus building with logic circuits. Open collector and three state \n2 \nintegrated logic circuits, connecting circuits to buses, transfer \nbetween registers and three state logic. \nPositive feedback circuits (I). Schmitt trigger and flip-flop \n2 \ncircuits. \nPositive feedback circuits (II). Monostable and astable circuits. \n2 \nSemiconductor memories. Volatile and non-volatile semiconductor \nmemories. \n2 \n3/4 \n \nConverters. Sampling, signal quantization, analog to digital and \n2 \ndigital to analog converters. \nMicrocontrollers. Architecture, memory addressing, interrupt \n2 \nand timer system, serial communication. \nBibliography \n1. \nVasile Teodor Dadarlat, Adrian Peculea, „Circuite analogice si numerice”, Ed. U.T.PRES, Cluj-Napoca, 2006, ISBN \n2. \nSlides for Analog and digital circuits courses + sets of problems and applications for individual study at \n https://moodle.cs.utcluj.ro/",
+    "applications_content": "- Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLinear circuits with RC elements \n2 \n \n \n \nPractical exercises \nBrief presentation \nof possible \nsolutions Self \ntesting \nprogrammes. Q & A  \nRectifiers \n2 \nContinuous voltage sources \n2 \nInverter with bipolar transistors \n2 \nTTL logic circuits \n2 \nNMOS integrated circuits \nCMOS integrated circuits \n2 \nCMOS transmission gate \n2 \nBus design using open collector logic and three state circuits \n2 \nMeasurements using multimeters \n2 \nRC filters - practical assembly \n2 \nThe study of bipolar transistors - practical assembly \n2 \nIntroduction to Arduino \n2 \nLaboratory test \n2 \nBibliography \n1. \nSlides for Analog an digital circuits courses + sets of problems and applications for individual study at \nftp://ftp.utcluj.ro/pub/users/dadarlat/circ_analognumeric-calc \n2. \nhttps://moodle.cs.utcluj.ro/ \n3. \nAdrian Peculea, Bogdan Iancu, Vasile Dadarlat, Sorin Buzura, \"Analog and digital Circuits.Practical \napplications\", ISBN 978-606-737-459-9, U.T. Press Cluj-Napoca, 2020 \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nInteractivity and initial preparation, \nattendance, activity during lectures, \nexaminations \nWritten and / or oral exam \n60% \nSeminar \n- \n - \n - \nLaboratory \nInteractivity \nand \ninitial \npreparation, \nquality of practical work, ability to solve \nproblems specific to the field, attendance, \nactivity during classes \nContinuous assessment, final \ntest, written and / or oral \n40% \nProject \n- \n - \n - \n4/4 \n \nMinimum standard of performance: Design of electronic systems using discrete devices and analog and digital \nintegrated circuits. \nGrade calculus: 40% laboratory + 60% final exam \nConditions for participating in the final exam: Laboratory ≥ 5 Conditions \nfor promotion: grade ≥ 5",
+    "dates": "03.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc.prof.dr.eng. Bogdan Iancu \nApplications \nProf.dr.eng. Dădârlat Vasile-Teodor \nAssoc.prof.dr.eng. Adrian Peculea \n \nDate of approval in the department \n20.02.2024"
+}

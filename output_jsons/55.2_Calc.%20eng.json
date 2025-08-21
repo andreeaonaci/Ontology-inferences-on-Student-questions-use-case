@@ -1,0 +1,65 @@
+{
+    "file_name": "55.2_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "55.2",
+    "course_name": "Parallel and Distributed Computing",
+    "lecturers": [
+        {
+            "email": "Anca.Hangan@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Anca Hângan - Anca.Hangan@cs.utcluj.ro"
+        },
+        {
+            "email": "Anca.Hangan@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Anca Hângan - Anca.Hangan@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "8",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof which: Course 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n23 \n(b) Supplementary study in the library, online and in the field \n14 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n24 \n(d) Tutoring \n4 \n(e) Exams and tests \n4 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nFundamental Algorithms, Fundamental programming techniques, Operating \nSystems, Structure of Computer Systems \n4.2 Competence \nC/C++ programming",
+    "requirements": "(where appropriate) \n5.1. For the course \nWhiteboard, projector, computer \n5.2. For the applications \nComputers, Condor middleware, MPI library, C/C++ programming \ndevelopment environment",
+    "specific_competences": "6.1 Professional competences \nC4 Improving the performances of the hardware, software and \ncommunication systems (2 credits) \nC4.1 Identifying and describing the defining elements of the performances of \nthe hardware, software and communication systems \nC4.2 Explaining the interaction of the factors that determine the \nperformances of hardware, software and communication systems \n2/4 \nC4.3 Applying fundamental methods and principles for increasing \nperformance of hardware, software and communication systems \nC4.4 Choosing criteria and methods for performance evaluation of hardware, \nsoftware and communication systems \nC4.5 Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained)\n7.1 General objective \n1. Students become aware of differences and similarities between parallel\nand distributed computing so the students understand the boundaries of\nboth domains.\n2. Students become familiar with the principles of designing parallel\nprograms.\n3. Students become familiar with the main classes of distributed algorithms.\n7.2 Specific objectives \nParallel algorithms performance and scalability. \nParallel algorithms design. \nDistributed algorithms: time synchronization, distributed mutual exclusion, \ncausal ordering, leader election.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction to parallel and distributed computing. \n2 \nInteractive lectures \nusing PPT \npresentations and \nexercises carried on \non-site\nParallel computing basics: computer architectures and \n2 \nprogramming models. \nParallel algorithm design: parallelization process, data \n2 \ndependency. \nParallel algorithm design: case study. \n2 \nParallel algorithm design: decomposition and mapping techniques. \n2 \nImproving the performance of parallel programs: load balancing \n2 \nissues. \nImproving the performance of parallel programs: serialization and \n2 \ncommunication issues. \nWorkload-driven evaluation of parallel systems. \n2 \nCache coherence in symmetric multiprocessors. \n2 \nSpecialized hardware for parallel and distributed computing. \n2 \nTime: physical clocks, logical clocks. Causal ordering. \n2 \nDistributed algorithms: consistency and replication for fault \n2 \ntolerance. \nDistributed algorithms: leader election. \n2 \nDistributed algorithms: consensus and mutual exclusion. \n2 \nBibliography \n1.\nParallel and Distributed Computing - Lecture notes – A. Hangan , Course materials on Microsoft Teams.\n2.\nParallel Computer Architecture: A Hardware / Software Approach, D.E.Culler, J.P. Singh, A. Gupta, Morgan\nKaufman Publishers, 1999\n3.\nIntroduction to Distributed Systems -Concepts and design. George Coulouris, Jean Dollimore and Tim Kindberg,\nPrentice Hall, ISBN 0201-619-180, 2005, revised edition 2008\n4.\nDistributed computing : principles, algorithms and systems, M. Singhal, A Kshemkalyani,Cambridge Univesrity\n978-0521876346 , 2008",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction to parallel computing. \n2 \nProblem based \napproach. \nParallel programming using message passing. \n2 \nParallel algorithm design using message passing techniques. \nImplementation and evaluation: Histogram. \n2 \n3/4 \nParallel algorithm design using message passing techniques. \nImplementation and evaluation: Matrix multiplication \nimplementation and evaluation. \n4 \nParallel algorithm design using message passing techniques. \nImplementation and evaluation: simulation. \n2 \nParallel algorithm design using shared memory techniques. \nImplementation and evaluation: simulation. \n2 \nEvaluation (parallel computing). \n2 \nIntroduction to distributed computing. \n2 \nProblem solving in distributed environments. Algorithm \nimplementation and evaluation. (Part I) \n2 \nProblem solving in distributed environments. Algorithm \nimplementation and evaluation. (Part II) \n4 \nEvaluation (distributed computing) \n2 \nBibliography \n1.\nAnca Hangan, Anca Rarau, Catalin Sipos, \"Parallel and Distributed Computing\", 2009, UTPRESS, ISBN: 978-973-\n662-484-1\n2.\nIntroduction to Parallel Computing, V.Kumar, A. Grama, A. Gupta, G. Karypis, Benjamin-Cummings,ISBN 0-201-64\n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained)",
+        "1. Students become aware of differences and similarities between parallel",
+        "2. Students become familiar with the principles of designing parallel",
+        "3. Students become familiar with the main classes of distributed algorithms.",
+        "8. Contents",
+        "1.\nParallel and Distributed Computing - Lecture notes – A. Hangan , Course materials on Microsoft Teams.",
+        "2.\nParallel Computer Architecture: A Hardware / Software Approach, D.E.Culler, J.P. Singh, A. Gupta, Morgan",
+        "3.\nIntroduction to Distributed Systems -Concepts and design. George Coulouris, Jean Dollimore and Tim Kindberg,",
+        "4.\nDistributed computing : principles, algorithms and systems, M. Singhal, A Kshemkalyani,Cambridge Univesrity",
+        "1.\nAnca Hangan, Anca Rarau, Catalin Sipos, \"Parallel and Distributed Computing\", 2009, UTPRESS, ISBN: 978-973-",
+        "2.\nIntroduction to Parallel Computing, V.Kumar, A. Grama, A. Gupta, G. Karypis, Benjamin-Cummings,ISBN 0-201-64",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations",
+        "10. Evaluation"
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nFormal assessment to test theoretical \nknowledge and problem solving skills. \nAttendance and activity. \nAssignments  written exam. \n60% \nSeminar \nLaboratory \nFormal assessment to test practical skills \nfor designing parallel and distributed \nsolutions and implementation . \nAttendance and activity. \nAssignments and tests (using \nMoodle). \n40% \nProject \nMinimum standard of performance: \nDesign and implementation of parallel/distributed solutions using the theoretical models and tools (MPI, Condor \ngrid middleware). \nPre-requisite for written exam: 6 mandatory lecture attendances. \nGrade calculus: 40% laboratory + 60% course assignments and tests, final exam \nConditions for participating in the final exam: Laboratory grade ≥ 5 \nConditions for promotion: Final exam grade ≥ 5",
+    "dates": "12.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \nAssoc. prof. dr. eng. Anca Hângan \nApplications \nAssoc. prof. dr. eng. Anca Hângan \nAs Cluj software workforce market gets more sophisticated, having solid knowledge of how to develop parallel \nprograms and mastering the distributed computing are qualities that software companies look for. \n4/4 \n \nDate of approval in the department"
+}

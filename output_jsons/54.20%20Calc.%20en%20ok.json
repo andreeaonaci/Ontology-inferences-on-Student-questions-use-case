@@ -1,0 +1,60 @@
+{
+    "file_name": "54.20%20Calc.%20en%20ok.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "54.20",
+    "course_name": "Cryptology",
+    "lecturers": [
+        {
+            "email": "alin.suciu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Alin Suciu - alin.suciu@cs.utcluj.ro"
+        },
+        {
+            "email": "alin.suciu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Alin Suciu - alin.suciu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "8",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n1 \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n70 \nof which: Course \n28 Seminars 14 \nLaboratory \n28 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n28 \n(b) Supplementary study in the library, online and in the field \n22 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n26 \n(d) Tutoring \n0 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming (C), OO Programming (Java/C#), Logic Programming \n(Prolog), Operating Systems \n4.2 Competence \nAll competences related to the above disciplines",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, Projector, Computer, Online platforms \n5.2. For the applications \nMulticore computers, Specific Software, Online platforms",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools (1 credit) \n• \nC3.1 Identifying classes of problems and solving methods that are \nspecific to computing systems \n• \nC3.2 Using interdisciplinary knowledge, solution patterns and tools, \nmaking experiments and interpreting their results \n• \nC3.3 Applying solution patterns using specific engineering tools and \nmehods \n• \nC3.4 Comparatively and experimentaly evaluation of the alternative \nsolutions for performance optimization \n• \nC3.5 Developing and implementing informatic solutions for concrete \nproblems \n C5 -Designing, managing the lifetime cycle, integrating and ensuring the  \n  integrity of hardware, software and communication systems (1 credit) \n• \nC5.1 Specifying the relevant criteria regarding the lifetime cycle, \nquality, \n• \nsecurity and computing system’s interaction with the environment and \nhuman operator \n• \nC5.2 Using interdisciplinary knowledge for adapting the computing \nsystem to the specific requirements of the application field \n• \nC5.3 Using fundamental principles and methods for security, reliability \nand usability assurance of computing systems \n• \nC5.4 Adequate utilization of quality, safety and security standards in \ninformation processing \n• \nC5.5 Creating a project including the problem’s identification and \nanalysis, its design and development, also proving an understanding of \nthe basic quality requirements \nC6 - Designing intelligent systems (2 credits) \n• \nC6.1 Describing the components of intelligent systems \n• \nC6.2 Using domain-specific tools for explaining and understanding \nthe functioning of intelligent systems \n• \nC6.3 Applying the fundamental methods and principles for specifying \nsolutions for typical problems using intelligent \n• \nC6.4 Choosing the criteria and evaluation methods for the quality, \nperformances and limitations of intelligent systems \n• \nC6.5 Developing and implementing professional projects for intelligent \nsystems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nDeveloping the ability to identify the need for applying cryptographic methods  \nfor a given problem, and to properly implement them considering possible \ncryptanalytic attacks \n7.2 Specific objectives \n \nUnderstanding the fundamental concepts of cryptography and cryptanalysis \n \nAbility to implement cryptographic algorithms using various programming \nlanguages (in C, Java, C#, Prolog, etc.) \n \nAbility to implement cryptanalytic algorithms using various programming \nlanguages (in C, Java, C#, Prolog, etc.)",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction, Fundamentals of Cryptology \n2 \n \nClassical encryption algorithms and their cryptanalysis (1) \n2 \nClassical encryption algorithms and their cryptanalysis (2) \n2 \nCryptographically secure pseudo random number generators \n2 \n3/4 \n \n(CSPRNG) \n \n \n \nLectures using \nblackboard and \nprojector, interactive \ndiscussions. \nTrue random number generators (TRNG); statistical analysis \n2 \nOne Time Pad – the perfect cipher \n2 \nStream ciphers \n2 \nBlock ciphers, AES \n2 \nBlock ciphers – mode of operation \n2 \nPublic key cryptography, RSA \n2 \nDigital signatures, RSA based \n2 \nCryptographic hash functions \n2 \nKey management, Digital certificates \n2 \nReview, preparation for the final exam \n2 \nBibliography \n1. C. Paar, J. Petzl, T. Guneysu, Understanding Cryptography, Springer, 2024. \n2. H. C.A. van Tilborg, Fundamentals of Cryptology, Kluwer Academic Publishers, 1999 (available online).",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction, Fundamentals of Cryptology \n2 \nPractical laboratory \nworks / programming \nexercises using \nspecific software \ntools \nClassical encryption algorithms and their cryptanalysis (1) \n2 \nClassical encryption algorithms and their cryptanalysis (2) \n2 \nCryptographically secure pseudo random number generators \n(CSPRNG) \n2 \nTrue random number generators (TRNG); statistical analysis \n2 \nOne Time Pad – the perfect cipher \n2 \nStream ciphers \n2 \nBlock ciphers, AES \n2 \nBlock ciphers – mode of operation \n2 \nPublic key cryptography, RSA \n2 \nDigital signatures, RSA based \n2 \nCryptographic hash functions \n2 \nKey management, Digital certificates \n2 \nLaboratory  Evaluation \n2 \nBibliography \n1. C. Paar, J. Petzl, T. Guneysu, Understanding Cryptography, Springer, 2024. \n2. H. C.A. van Tilborg, Fundamentals of Cryptology, Kluwer Academic Publishers, 1999 (available online). \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. C. Paar, J. Petzl, T. Guneysu, Understanding Cryptography, Springer, 2024. ",
+        "2. H. C.A. van Tilborg, Fundamentals of Cryptology, Kluwer Academic Publishers, 1999 (available online). ",
+        "1. C. Paar, J. Petzl, T. Guneysu, Understanding Cryptography, Springer, 2024. ",
+        "2. H. C.A. van Tilborg, Fundamentals of Cryptology, Kluwer Academic Publishers, 1999 (available online). ",
+        "9. Bridging course contents with the expectations of the representatives of the community, ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Wwwwwwww\nwa2sa \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nKnowledge assimilated from the course \nmaterial, interactivity during lectures. \nAbility to solve domain specific problems \nWritten and/or oral exam  \n(E) \n70% \n4/4 \n \nSeminar \n Ability to solve domain specific problems \nWritten test and/or Seminar \nhomeworks sent/ received \n(S) \n \n0% \nLaboratory \nAbility to solve problem using parallel \nprogramming techniques and technologies \nWritten \ntest \nand/or \nLaboratory homeworks sent/ \nreceived \n(L) \n30% \nProject \n- \n- \n- \nMinimal performance requirements: E ≥ 50% ; L ≥ 50%  \nFinal Grade: G = 0.7*E + 0.3*L",
+    "dates": "23.05.2024 \nTeachers \nTitle First name Last name \n Signature \nCourse \nProf. dr.eng. Alin Suciu \nApplications \nProf. dr.eng. Alin Suciu \n \n \nDate of approval in the department"
+}

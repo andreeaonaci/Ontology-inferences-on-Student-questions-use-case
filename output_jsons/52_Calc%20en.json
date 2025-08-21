@@ -1,0 +1,60 @@
+{
+    "file_name": "52_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "52.00",
+    "course_name": "Project Preparing Methodology",
+    "lecturers": [
+        {
+            "email": "Tudor.Muresan@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Tudor Mureșan - Tudor.Muresan@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "8",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n2 \nof which Course \n2 \nSeminars\nLaboratory \nProject \n3.2 Number of hours per \nsemester \n28 \nof which Course \n28 \nSeminars\nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n28 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n(e) Exams and tests \n4 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n72 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \n- \n4.2 Competence \n-",
+    "requirements": "(where appropriate) \n5.1. For the course \n5.2. For the applications",
+    "specific_competences": "2/3 \n \n6.1 Professional competences \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems \n• \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and the computing system’s interaction with the \nenvironment and the human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting the computing \nsystem to the specific requirements of the application field \n• \nC5.3 - Using fundamental principles and methods for ensuring the security, \nthe safety and ease of exploitation of the computing systems \n• \nC5.4 - Proper utilization of the quality, safety and security standards in \nthe field of information processing \n• \nC5.5 - Creating a project including the problem’s identification and analysis, \nits design and development, also proving an understanding of the basic \nquality requirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \n1. Ability to write a project proposal \n2. Ability to search literature and critical evaluation \n3. Ability to use related work and technical reports \n4. Ability to write literature reviews \n4. Ability to write project documentation \n5. Ability for oral presentation \n7.2 Specific objectives",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction - Computing project types \n2 \nUsing modern \nteaching methods \nand internet acces \nChoosing the project \n2 \nPreparing a project proposal \n2 \nResearch and research process \n2 \nResearch methods \n2 \nLiterature search and review \n2 \nThe report \n2 \nStructuring the report \n2 \nWriting the report \n2 \nCiting and reference management \n2 \nReference styles \n2 \nPresenting and discussions on outstanding projects \n2 \nOral presentation \n2 \nThe talk and the defense \n2 \nBibliography \n1. Dawson, C.W. - Projects in Computing and Information Systems, Addison Wesley 2005 \n2. B. Olsson, M. Berndtsson, B. Lundell - Running Research-Oriented Final Year Projects for CS and IS Students, ACM \nSIGSE 2003 \n3. V. Bouki - Undergraduate Computer Science Projects in UK: What is the point?, Proc. of Informatics Education \nEurope II Conference, IEEII 2007",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \n- \nBibliography \n- \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului. \n3/3",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Ability to write a project proposal ",
+        "2. Ability to search literature and critical evaluation ",
+        "3. Ability to use related work and technical reports ",
+        "4. Ability to write literature reviews ",
+        "4. Ability to write project documentation ",
+        "5. Ability for oral presentation ",
+        "8. Contents ",
+        "1. Dawson, C.W. - Projects in Computing and Information Systems, Addison Wesley 2005 ",
+        "2. B. Olsson, M. Berndtsson, B. Lundell - Running Research-Oriented Final Year Projects for CS and IS Students, ACM ",
+        "3. V. Bouki - Undergraduate Computer Science Projects in UK: What is the point?, Proc. of Informatics Education ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10.  Evaluation "
+    ],
+    "evaluation": "",
+    "dates": "23.05.2024 \n Teachers \n Title First name Last name \n Signature \nCourse \nAssoc.prof.dr.eng. Tudor Mureșan \nApplications \n- \n \n \nDate of approval in the department \n20.02.2024"
+}

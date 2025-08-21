@@ -1,0 +1,67 @@
+{
+    "file_name": "25.%20Calc_eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "25.",
+    "course_name": "Fundamental Programming Techniques",
+    "lecturers": [
+        {
+            "email": "Cristina.Pop@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Cristina Bianca Pop - Cristina.Pop@cs.utcluj.ro"
+        },
+        {
+            "email": "Viorica.Chifu@cs.utcluj.ro",
+            "line": "Assoc prof. dr. eng. Viorica Chifu - Viorica.Chifu@cs.utcluj.ro"
+        },
+        {
+            "email": "marcel.antal@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Marcel Antal - marcel.antal@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n10 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n \n(e) Exams and tests \n4 \n(f) Other activities: \n \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nFundamentals of Object Oriented Programming, Data Structures and \nAlgorithms \n4.2 Competence \nKnowledge of Object Oriented Programming",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, projector, computer, internet; Microsoft Teams platform for \nonline teaching; Web site with course materials \n5.2. For the applications \nBlackboard, projector, computer, internet, specific software; Microsoft Teams \nplatform for online teaching; Web site with laboratory materials",
+    "specific_competences": "6.1 Professional competences \nC4 - Improving the performances of the hardware, software and \ncommunication systems \nC4.1 - Identifying and describing the defining elements of the performances of  \nthe hardware, software and communication systems \n2/4 \n \nC4.2 - Explaining the interaction of the factors that determine the \nperformances of the hardware, software and communication systems \nC4.3 - Applying the fundamental methods and principles for increasing the \nperformances of the hardware, software and communication systems \nC4.4 - Choosing the criteria and evaluation methods of the hardware, \nsoftware, and communication systems performance \nC4.5 - Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge and using of object-oriented programming techniques for the \ndevelopment of professional software applications \n7.2 Specific objectives \n- to use programming techniques for the design of classes and interfaces, \nincluding contracts and invariants \n- to use programming techniques for code reuse by inheritance and \npolymorphism \n- to use generic and streams programming techniques for collection \nprocessing \n- to use programming techniques for reflection, design patterns and \nframeworks for reusing design solutions \n- to apply the SOLID design principles and java threads  \n- to use object-oriented and functional programming in an integrated \napproach for the development of flexible and efficient programs \n- to use lambda expressions and to be able to perform processing operations \non streams",
+    "lectures_content": "Hours Teaching methods \nNotes \nIntroduction – Software construction and programming paradigms \n2 \n- Using modern \nmultimedia teaching \nmethods and direct \naccess to internet  \nface to face . \n Challenging questions \nduring lecturers \nN/A \nDesign view: UML diagrams \n2 \nObject oriented programming paradigms \n2 \nProgramming techniques with threads \n2 \nProgramming techniques with abstract classes and interfaces \n2 \nComposition techniques and reflection \n2 \nClass design techniques \n2 \nProgramming techniques using contracts and invariants \n2 \nSOLID principles, Inversion of Control, and frameworks \n2 \nFlexibility and reuse through design patterns \n4 \nGeneric programming techniques \n2 \nLambda Expressions and Stream processing \n4 \nBibliography \n1. B. Eckel, On Java 8, MindView LLC, 2017 \n2. E. Gamma, R. Helm, R. Johnson, J. Vlissides - Design Patterns, Addison Wesley Professional, 1994 \n3. K. Sharan, P. Späth, More Java 17: An In-Depth Exploration of the Java Language and Its Features 3rd Edition, \nApress, 2021 \n4. R. Urma, M. Fusco, A. Mycroft, Modern Java in Action: Lambdas, streams, functional and reactive programming, \n2nd Edition, Manning, 2018 \n5. Online course materials provided by the course lecturer \n6. Online: \n- http://docs.oracle.com/javase/tutorial/index.html \n- http://stackoverflow.com/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours Teaching methods \nNotes \n3/4 \n \nIntro to lab resources and requirements \n2 \nShort presentation of the \nlaboratory assignments, \ndiscussions about the \nassignments, assignments \nimplementation on the \ncomputer, face-to-face. \nN/A \nAssignment 1 – Programming techniques with inheritance and \npolymorphism \n4 \nAssignment 2 – Programming techniques with threads  \n4 \nAssignment 3 - Programming techniques with databases, design \npatterns and reflection \n6 \nAssignment 4 – Programming techniques with Java Collection \nFramework, lambda expressions and stream processing \n6 \nLab Evaluation \n4 \nBibliography \n- http://docs.oracle.com/javase/tutorial/index.html \n- http://stackoverflow.com/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. B. Eckel, On Java 8, MindView LLC, 2017 ",
+        "2. E. Gamma, R. Helm, R. Johnson, J. Vlissides - Design Patterns, Addison Wesley Professional, 1994 ",
+        "3. K. Sharan, P. Späth, More Java 17: An In-Depth Exploration of the Java Language and Its Features 3rd Edition, ",
+        "4. R. Urma, M. Fusco, A. Mycroft, Modern Java in Action: Lambdas, streams, functional and reactive programming, ",
+        "5. Online course materials provided by the course lecturer ",
+        "6. Online: ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nThe knowledge and usage of \nprogramming techniques presented \nduring course lectures; presence and \ninteraction during lectures \nWritten exam, face to face. \n50% \nSeminar \n- \n- \n- \nLaboratory  \n- Ability to effectively design and \nimplement object-oriented programs \n- Ability to use programming techniques \nin practice \n- Quality of the assignments’ code and \ndocumentation \n- Activity and presence during lab sessions \n- Assessment of laboratory \nassignments during the \nsemester face to face. \n50% \nProject \n- \n- \n- \nMinimum standard of performance:  \n-To be able to use object-oriented programming techniques in designing and implementing software applications \nGrade: 50% laboratory + 50% final exam \nConditions for participating in the final exam: Laboratory ≥ 5 \nHanding over all laboratory assignments and obtain a minimum grade of 5 on each assignment; At least 11 laboratory \npresences. \nConditions for promotion: final exam ≥ 5 \nHanding overdue laboratory assignments: in an overdue session a student can hand over 1 of the unfinished semester \nlaboratory assignments. \n \n4/4",
+    "dates": "30.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nLect. dr. eng. Cristina Bianca Pop \n \n \n \nApplications \nLect. dr. eng. Cristina Bianca Pop \n \nAssoc. prof. dr. eng. Viorica Chifu \n \nLect. dr. eng. Marcel Antal   \n \n \nDate of approval in the department"
+}

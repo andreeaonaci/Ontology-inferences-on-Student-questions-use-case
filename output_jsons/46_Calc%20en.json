@@ -1,0 +1,74 @@
+{
+    "file_name": "46_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science/ Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "46.10",
+    "course_name": "DataBase Design",
+    "lecturers": [
+        {
+            "email": "Calin.Cenan@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Călin Cenan - Calin.Cenan@cs.utcluj.ro"
+        },
+        {
+            "email": "Calin.Cenan@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Călin Cenan - Calin.Cenan@cs.utcluj.ro"
+        },
+        {
+            "email": "Delia.Mitrea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Delia Mitrea - Delia.Mitrea@cs.utcluj.ro"
+        },
+        {
+            "email": "Bogdan.Bindea@cs.utcluj.ro",
+            "line": "CD asoc. eng. Bogdan Bindea - Bogdan.Bindea@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "7",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course 2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof which: Course \n28 Seminars \n \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n22 \n(b) Supplementary study in the library, online and in the field \n20 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n12 \n(d) Tutoring \n13 \n(e) Exams and tests \n2 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nDatabase \n4.2 Competence",
+    "requirements": "(where appropriate) \n5.1. For the course \nBoard, video projector, computer; student present in mandatory 50% of days \nfor admission to the final exam \n5.2. For the applications \nComputers, specific software; student present in mandatory 100% of days for \nadmission to the final exam.",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools (2 credits) \n• \nC3.1 - Identifying classes of problems and solving methods that are \nspecific to computing systems \n• \nC3.2 - Using interdisciplinary knowledge, solution patterns and tools, \nmaking experiments and interpreting their results \n• \nC3.3 - Applying solution patterns using specific engineering tools and \nmehods  \n• \nC3.4 - Comparatively and experimentaly evaluation of the alternative \nsolutions for performance optimization \n• \nC3.5 - Developing and implementing information system solutions for \nconcrete problems \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (2 credits) \n• \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and the computing system’s interaction with the \nenvironment and the human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting the computing \nsystem to the specific requirements of the application field \n• \nC5.3 - Using fundamental principles and methods for ensuring the \nsecurity, the safety and ease of exploitation of the computing systems \n• \nC5.4 - Proper utilization of the quality, safety and security standards in \nthe field of information processing \n• \nC5.5 - Creating a project including the problem’s identification and\nanalysis, its \n• \ndesign and development, also proving an understanding of the basic \nquality requirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nDeveloping general skills in databases design and database programming \n7.2 Specific objectives \nAssimilate theoretical knowledge on relational databases design and SQL \nlanguage extensions \nPresentation of database transactions \nGetting practical skills for designing and programming databases",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nMain steps to design a database; Data vs. Information \n2 \n \n \n \n \n \nPDF & PPT \nPresentations; \nDemonstrations and \nmodel presentations \non board; small \nexercises to increase \ninteraction \nHistorical roots of database ; Types of Databases \n2 \nBusiness Rules; Data Models: Hierarchical, Network, Relational, \n2 \nEntity-Relationship, Object Oriented \nDegrees of Data Abstraction; Conceptual Model; Internal Model; \n2 \nExternal Model; Physical Model \nEntity-Relationship concepts and terminology; Entity-Relationship \ndiagrams; \nRelationships; \nConnectivity \nand \nCardinality; \nStrength \nand \n2 \nParticipation; Entity Supertypes and Subtypes \nFunctional dependencies; Normalization \n2 \nExtended SQL – Transact-SQL; Writing Stored Procedures; Triggers \n2 \nExtended SQL – Transact-SQL; Writing Stored Procedures; Triggers \n2 \nTransaction Management and Concurrency Control; Transactions; \n2 \nLogs; Locks \nNoSQL DataBases \n2 \n3/4 \n \nMongoDB \n2 \nData Warehouse - Need for Data Analysis; Decision Support \n2 \nSystems; Data Warehouse Architectures \nFacts, Dimensions, Attributes, Attribute Hierarchies; Data Mining \n2 \nDatabase administration; Security \n2 \nBibliography \n1. Alexandru Leluţiu - Perenitatea Concepteleor Promovate de BAZELE de DATE, Ed. Albastra, 2003 \n2. Raghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002   \n3. Rebecca M. Riordan - Designing Relational Database Systems, Microsoft Press, 1999 \n4. Matt Shepker - Writing Stored Procedures for Microsoft SQL Server, Sams, 2000 \n5. Mark Spenik and Orryn Sledge - Microsoft SQL Server 2000 DBA Survival Guide, Sams, 2001",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nDatabase and DataBase Management Systems - Microsoft SQL \nServer \n2 \nExposure and \napplications \nComputers, \nMS SQL \nServer, \nOracle \nDesign of Database Structures – Tables, Keys, Relationships \n2 \nDesign of Database Structures – Indexes, Constraints, Views \n2 \nETL – Extract Transform Load \n2 \nSimple Stored Procedures; Functions \n2 \nStored Procedures - Cursors \n2 \nTriggers \n2 \nTransactions \n2 \nMS SQL Server administration; Cloud DataBases \n2 \nMongoDB \n2 \nMongoDB Applications \n2 \nMongoDB Applications \n2 \nNoSQL Databases \n2 \nFinal laboratory evaluation - Final project evaluation \n2 \nBibliography \n1. Alexandru Leluţiu - Perenitatea Concepteleor Promovate de BAZELE de DATE, Ed. Albastra, 2003 \n2. Raghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002 \n3. Peter Rob and Carlos Coronel - Database Systems: Design, Implementation, and Management, Crisp Learning, \n2006 \n4. Matt Shepker - Writing Stored Procedures for Microsoft SQL Server, Sams, 2000 \n5. Mark Spenik and Orryn Sledge - Microsoft SQL Server 2000 DBA Survival Guide, Sams, 2001 \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Alexandru Leluţiu - Perenitatea Concepteleor Promovate de BAZELE de DATE, Ed. Albastra, 2003 ",
+        "2. Raghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002   ",
+        "3. Rebecca M. Riordan - Designing Relational Database Systems, Microsoft Press, 1999 ",
+        "4. Matt Shepker - Writing Stored Procedures for Microsoft SQL Server, Sams, 2000 ",
+        "5. Mark Spenik and Orryn Sledge - Microsoft SQL Server 2000 DBA Survival Guide, Sams, 2001 ",
+        "1. Alexandru Leluţiu - Perenitatea Concepteleor Promovate de BAZELE de DATE, Ed. Albastra, 2003 ",
+        "2. Raghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002 ",
+        "3. Peter Rob and Carlos Coronel - Database Systems: Design, Implementation, and Management, Crisp Learning, ",
+        "4. Matt Shepker - Writing Stored Procedures for Microsoft SQL Server, Sams, 2000 ",
+        "5. Mark Spenik and Orryn Sledge - Microsoft SQL Server 2000 DBA Survival Guide, Sams, 2001 ",
+        "9. Bridging course contents with the expectations of the representatives of the community, ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nSolving 4 problems and answers to \nquestions of theory \n2.5 hours written evaluation \nface to face or using TEAMS \nplatform, if necessary \n60% \nSeminar \n - \n - \n - \n4/4 \n \nLaboratory \nImplementing an application \nOngoing evaluation  \n \n40% \nProject \n - \n - \n - \nMinimum standard of performance: \nSolving practical laboratory work and projects, designing databases and a database programming; solving the \nproblems and other subjects presented at the examination. \nGrade calculus: 40% lab + 60% final exam \nConditions for participating in the final exam: Lab ≥ 5 \nConditions for promotion: final exam ≥ 5",
+    "dates": "12.06.2024 \nTeachers \nTitle First name Last name \n Signature \nCourse \nLect.dr.eng. Călin Cenan \nApplications \nAssoc.prof.dr.eng. Delia Mitrea \nCD assoc.eng. Bogdan Bindea \nLect.dr.eng. Călin Cenan \n \nDate of approval in the department \n20.02.2024"
+}

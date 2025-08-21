@@ -1,0 +1,91 @@
+{
+    "file_name": "47.1_Calc.%20eng.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "47.1",
+    "course_name": "Operating Systems Design",
+    "lecturers": [
+        {
+            "email": "adrian.colesa@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Adrian Coleşa - adrian.colesa@cs.utcluj.ro"
+        },
+        {
+            "email": "adrian.colesa@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Adrian Coleşa - adrian.colesa@cs.utcluj.ro"
+        },
+        {
+            "email": "r.portase@gmail.com",
+            "line": "Eng. Radu Portase - r.portase@gmail.com"
+        },
+        {
+            "email": "icsaszar@outlook.com",
+            "line": "Eng. Istvan Csaszar - icsaszar@outlook.com"
+        },
+        {
+            "email": "marinabianca11@gmail.com",
+            "line": "Eng. Marina Trif - marinabianca11@gmail.com"
+        },
+        {
+            "email": "robi.varadi@yahoo.com",
+            "line": "Eng. Robert Varadi - robi.varadi@yahoo.com"
+        },
+        {
+            "email": "stefan.morar30@gmail.com",
+            "line": "Eng. Ștefan Morar - stefan.morar30@gmail.com"
+        },
+        {
+            "email": "ada.mitrea@yahoo.com",
+            "line": "Eng. Alexandra Mitrea - ada.mitrea@yahoo.com"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n35 \n(b) Supplementary study in the library, online and in the field \n0 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n42 \n(d) Tutoring \n1 \n(e) Exams and tests \n2 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nOperating Systems \n4.2 Competence \nC programming; Define and use basic OS concepts and system calls",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard / Whiteboard, Beamer \n5.2. For the applications \n64-bit Computers with hardware virtualization support, 64-bit Linux and \nWindows, VMware Workstation, Blackboard / Whiteboard \n \n \n \n \n2/5",
+    "specific_competences": "6.1 Professional competences \nC5: Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems \nC5.1: Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and the computing system’s interaction with the environment and \nthe human operator \nC5.2: Using interdisciplinary knowledge for adapting the computing system \nto the specific requirements of the application field \nC5.3: Using fundamental principles and methods for ensuring the security, \nthe safety and ease of exploitation of the computing systems \nC5.4: Proper utilization of the quality, safety and security standards in the \nfield of information processing  \nC5.5: Creating a project including the problem’s identification and analysis, \nits design and development, also proving an understanding of the basic \nquality requirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nProvide the students a clear understanding of an OS’ internal structure, its \nmain components’ role and functionality, and the fundamental OS design and \nimplementation strategies. \n7.2 Specific objectives \nLet the students: \n1. Know and understand the possible OS internal structures. \n2. Know and understand the possible design and implementation \nalternatives of the main OS components, like the scheduler, process and \nthread manager, memory manager etc. \n3. Be able to analyze a specific OS design problems and find solutions to \nthem. \n4. Be able to implement in C or assembly different OS components and \nsystem calls. \n5. Be able to work in team and manage relatively complex software projects.",
+    "lectures_content": "Hours Teaching methods \nNotes \nGeneral structure of an OS. Possible OS structures (monolithic, layered, \nmicro-kernel, virtual machine, exokernel), its components, their \nfunctionality, role, interconnectivity. \n2 \n(1) use beamer slides, \ncombined with \nblackboard illustration; \n \n(2) interactions with \nstudents: ask their \nopinion relative to the \npresented subject;  \n \n(3) give each class a short \nevaluation test; let \nstudents discuss and \nargue each other their \nsolution; give them the \ngood solution and let \nthem evaluate their own \none; \n \n \nProcess and thread management (1). Scheduling algorithms. FCFS, SJF, \nPriority-based, Lottery. Priority inversion. \n2 \n \nProcess and thread management (2). Scheduling algorithms: RR, MLFQ. \nUse cases: Solaris, Windows and Linux scheduling policies. \n2 \n \nSynchronization mechanisms (1). General Design Principles. Hardware \nmechanisms used for implementation of higher-level synchronization \nmechanisms. Design and implementation of locks, semaphores, \ncondition variables. Deadlock avoidance. \n2 \n \nSynchronization mechanisms (2). Linux and Windows Use Cases.  The \nsynchronization mechanisms provided by Linux and Windows. The way \nthey are implemented. \n2 \n \nSynchronization mechanisms (3). Deadlock. Deadlock avoidance, \nprevention and detection algorithms. \n2 \n \nProcess management (1). Definition of the process concept, system call \nmechanism and possible implementations, handle (file descriptor) \nmanagement, basic system calls for process management. \n2 \n \n3/5 \n \nProcess management (2). Process memory address space structure, \nargument passing on the stack, process creation strategies, multi-\nthreading support. \n2 \n(4) propose 2-3 \ninteresting study cases of \nOSes to be prepared and \npresented by students; \n \n(5) students are invited \nto collaborate in \nresearch projects. \n \nMemory \nmanagement \n(1). \nGeneral \naspects, \ndesign \nand \nimplementation alternatives of different memory management \ntechniques and mechanisms: contiguous allocation, segmentation, and \npaging.  \n2 \n \nMemory management (2). Paging specific problems like page table \nhierarchical structure, memory sharing, page tables for Intel \narchitecture.  \n2 \n \nMemory \nmanagement \n(3). \nVirtual \nmemory's \ndesign \nand \nimplementation aspects: swapping and lazy loading. Page replacement \nalgorithms. \n2 \n \nFile systems (1). General Design Aspects. Design and implementation \nalternatives of file systems concepts (files, directories), storage space \nmanagement. Advantages and disadvantages. \n2 \n \nFile systems (2). Linux and Windows File Systems. Design and \nimplementation of Ext2 and NTFS. \n2 \n \nSecurity aspect. Subject review. Basic security aspects design. \nOverview of all presented subjects. \n2 \n \nBibliography \n1. A. Silberschatz, G. Gagne, P. B. Galvin, Operating Systems Concepts, 7th edition, Wiley, 2005, ISBN 978-0-471-\n69466-3 \n2. A. Tanenbaum, A. Woodhull. Operating Systems Design and Implementation. 3rd edition, Prentice Hall, 2006, \nISBN: 0131429388 \n3. Daniel Pierre Bovet, Understanding Linux Kernel, O'Reilly & Associates, 2001, ISBN 0-596-00002-2.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours Teaching methods \nNotes \nIntroduction. Presentation of the lab / project OS (Pintos or HAL9000). \n \n(1) students are \npresented a very brief \noverview of the most \nimportant and difficult \naspects of the working \nsubject; \n(2) students are given at \nthe beginning of each \nclass a short evaluation \nquiz; \n(3) students are given a \nhands-on tutorial to \npractice with working \nsubject's aspects and to \nsolve problems \n(4) students are given \nchallenging problems for \nextra credit; \n \nOS Debugging. Techniques and tools to debug an OS. \n \n \nThread management. Support for managing multiple executions inside \nthe OS kernel. \n \n \nSynchronization mechanisms. Implementation of locks, semaphores \nand condition variables. \n \n \nScheduling algorithms. Round-Robin, priority-based, multi-level \nfeedback queue (MLFQ). \n \n \nUser application support (1). System call mechanism. Learn the way \nthe system calls are implemented and used. Basic system call handling \nin the OS kernel.  \n \n \nUser \napplication \nsupport \n(2). \nBasic \nmemory \nmanagement. \nImplementation of basic system calls.  \n \n \nUser application support (3). Multi-threaded application support.  \n \n \nVirtual memory (1). Lazy-loading mechanisms. \n \n \nVirtual memory (2). Memory-mapped files. \n \n \nVirtual memory (3). Swapping and page-replacement algorithms. \n \n \nFile system (1). Basic aspects of file implementation. \n \n \nFile system (2). Basic aspects of directory implementation. \n \n \nLab examination. \n \n \nBibliography \n1. Lecture slides and laboratory text and support at http://moodle.cs.utcluj.ro/  \n2. Pintos and HAL9000 manual.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Know and understand the possible OS internal structures. ",
+        "2. Know and understand the possible design and implementation ",
+        "3. Be able to analyze a specific OS design problems and find solutions to ",
+        "4. Be able to implement in C or assembly different OS components and ",
+        "5. Be able to work in team and manage relatively complex software projects. ",
+        "8. Contents ",
+        "1. A. Silberschatz, G. Gagne, P. B. Galvin, Operating Systems Concepts, 7th edition, Wiley, 2005, ISBN 978-0-471-",
+        "2. A. Tanenbaum, A. Woodhull. Operating Systems Design and Implementation. 3rd edition, Prentice Hall, 2006, ",
+        "3. Daniel Pierre Bovet, Understanding Linux Kernel, O'Reilly & Associates, 2001, ISBN 0-596-00002-2. ",
+        "1. Lecture slides and laboratory text and support at http://moodle.cs.utcluj.ro/  ",
+        "2. Pintos and HAL9000 manual. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nStudents must understand fundamental \nOS structure and design alternatives and \nbe able to explicitly describe it. They must \nalso be able to apply their knowledge to \ngive solutions to specific OS design \nproblems. \nDetailed discussion about \ndesign alternatives of different \nOS components. \n \n \n0.67 \nSeminar \n- \n- \n- \nLaboratory  \nStudents must be able to develop \ndifferent OS components writing code in \nC and assembly. \nLab: implementation of \ndifferent problems in the lab \nOS.  \nProject: presentation of design \nand implementation solutions. \n \n \n0.33 \nProject \nMinimum standard of performance:  \nStudents must attend minimum 9 lecture classes to be allowed to take the exam in the regular exam session. \nStudents must attend minimum 7 lecture classes to be allowed to take the exam in any re-examination sessions. Less \nthan 7 attended lecture classes leads to the interdiction to take any course re-examination in the university year the \ncourse is taught. \nStudents must attend minimum 12 lab classes to be allowed to take the exam in the regular exam session. Students \nmust attend minimum 10 lab classes to be allowed to take the exam in any re-examination sessions. Less than 10 \nattended lab classes leads to the interdiction to take any lab re-examination in the university year the course is \ntaught. \nStudents must submit solutions for at least 3 project assignments (from the total no of 6 assignments) and receive \nat least 5 for each submitted assignment.  \nStudents are allowed to take the final course examination only after passing the lab and project examination.  \nBe able to describe the internal aspects of the fundamental OS design principles, like locks, priority-based and RR \nscheduling, system calls, paging, virtual memory.  \nBe able to write functional C code that pass at least one test from the provided test set. \n \n5/5",
+    "dates": ""
+}

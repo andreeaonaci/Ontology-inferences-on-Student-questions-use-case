@@ -1,0 +1,63 @@
+{
+    "file_name": "18_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "18.",
+    "course_name": "Object Oriented Programming",
+    "lecturers": [
+        {
+            "email": "Marius.Joldos@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Marius Joldoş - Marius.Joldos@cs.utcluj.ro"
+        },
+        {
+            "email": "Marius.Joldos@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Marius Joldoş - Marius.Joldos@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n0 \nLaboratory \n2 \nProject \n0 \n3.2 Number of hours per \nsemester \n56 of which: Course \n28 Seminars \n0 \nLaboratory \n28 Project \n0 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n25 \n(b) Supplementary study in the library, online and in the field \n17 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n16 \n(d) Tutoring \n6 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming course \n4.2 Competence \nUse of a procedural programming language such as C",
+    "requirements": "(where appropriate) \n5.1. For the course \n5.2. For the applications",
+    "specific_competences": "6.1 Professional competences \nC2 – Designing hardware, software and communication components (5 credits) \nC2.1 – Describing the structure and functioning of computational, \ncommunication and software components and systems \nC2.2 – Explaining the role, interaction and functioning of hardware, software \nand communication components \nC2.3 – Building the hardware and software components of some computing \nsystems using algorithms, design methods, protocols, languages, data \nstructures, and technologies \n2/3 \n \nC2.4 - Metric based evaluation of functional and non-functional characteristics \nof computing systems \nC2.5 - Implementation of hardware, software and communication components",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nTo learn a rigorous treatment of object-oriented concepts using Java as an \nexample language \n7.2 Specific objectives \n• to prepare object-oriented design for small/medium scale problems \n• to demonstrate the differences between traditional imperative design and \nobject-oriented design \n• to explain class structures as fundamental, modular building blocks \n• to understand the role of inheritance, polymorphism, dynamic binding and \ngeneric structures in building reusable code \n• to write small/medium scale Java programs with simple graphical user \ninterface \n• to use classes written by other programmers when constructing their \nsystems \n• to be able to design and build simple Graphical User Interfaces (GUI)s.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nConcepts and paradigms in OOP. The Java Environment. Variables \nand Types. Arithmetic operators and expressions \n2 \nLectures, demos and \ndiscussions \nUses a video- \nprojector \nWrapper Classes in Java. Control structures in Java. \n2 \nClasses and Objects. Arrays \n2 \nPackages. Inheritance and polymorphism. \n2 \nJava Interfaces. OO Application Development \n2 \nUML Object and Class Diagrams. Assertions. \n2 \nTesting. Debugging. Java Errors and Exceptions \n2 \nJava Collections. Generic Programming. \n2 \nIntroduction to Java I/O \n2 \nEvent handling in Java. Introduction to Java Graphics \n2 \nGraphical User Interfaces (I) \n2 \nIntroduction to Threads \n2 \nGraphical User Interfaces (II) \n2 \nReview \n2 \nBibliography \n1. Paul & Harvey Deitel, Java. How to Program (Early Objects), Tenth Edition, Prentice Hall, 2015 \n2. Bruce Eckel, Thinking in Java, Fourth Edition, Prentice Hall PTR, 2006 (downloadable for free from the Web). \n3. David J. Barnes & Michael Kölling, Objects First with Java. A Practical Introduction using BlueJ, Sixth Edition, \nPearson Education, 2017 \n4. Oracle Java Tutorials (freely downloadable from the Web) \n5. SCHMULLER Joseph, SAMS teach yourself UML in 24 hours, 2004",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nUsing Java IDEs. Primitive Types in Java \n2 \nTutoring, discussions, \nand assisted program \ndevelopment \nPCs equipped \nwith Java \nSDK and IDEs \n(BlueJ, \nIntelliJIdea, \nEclipse) \nVariables and Expressions in Java.Control statements. Arrays \n2 \nClasses and Objects(I) \n2 \nClasses and Objects(II) \n2 \nJava Inheritance \n2 \nJava Interfaces \n2 \nLaboratory test 1 \n2 \nJava Exception Handling. \n2 \nCollections and Generic Types \n2 \nGraphical User Interfaces (I) \n2 \n3/3 \n \n \nGraphical User Interfaces (I) \n2 \nTesting OOP programs \n2 \nReview Exercises \n2 \nLaboratory test 2 \n2 \nBibliography \n1. Course Moodle site available at: https://moodle.cs.utcluj.ro/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Paul & Harvey Deitel, Java. How to Program (Early Objects), Tenth Edition, Prentice Hall, 2015 ",
+        "2. Bruce Eckel, Thinking in Java, Fourth Edition, Prentice Hall PTR, 2006 (downloadable for free from the Web). ",
+        "3. David J. Barnes & Michael Kölling, Objects First with Java. A Practical Introduction using BlueJ, Sixth Edition, ",
+        "4. Oracle Java Tutorials (freely downloadable from the Web) ",
+        "5. SCHMULLER Joseph, SAMS teach yourself UML in 24 hours, 2004 ",
+        "1. Course Moodle site available at: https://moodle.cs.utcluj.ro/ ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nAbility to solve problems using the object \norientated paradigm \nThree in-class tests (T) + Final \nWritten exam (W) \n60% = 50% W + \n10% T \nSeminar \n- \nLaboratory \nQuality of laboratory applications and \nevaluation of the laboratory tests \nAnalysis and evaluation of the \nsolved assignments (for both on- \nsite and online) \n40% \nProject \n- \nMinimum standard of performance: \nGrade calculus: 50% laboratory + 50% exams and tests \nConditions for participating in the final exam: Laboratory ≥ 5 \nConditions for promotion: grade ≥ 5",
+    "dates": "10.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nLect. dr. eng. Marius Joldoş \nApplications \nLect. dr. eng. Marius Joldoş \n \nDate of approval in the department"
+}

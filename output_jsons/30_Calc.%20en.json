@@ -1,0 +1,73 @@
+{
+    "file_name": "30_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "30.00",
+    "course_name": "Design with Microprocessors",
+    "lecturers": [
+        {
+            "email": "radu.danescu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Radu Dănescu - radu.danescu@cs.utcluj.ro"
+        },
+        {
+            "email": "mihai.negru@cs.utcluj.ro",
+            "line": "Assoc.prof. dr. eng. Mihai Negru - mihai.negru@cs.utcluj.ro"
+        },
+        {
+            "email": "razvan.itu@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Răzvan Itu - razvan.itu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n1 \nProject \n1 \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \nLaboratory \n14 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n23 \n(b) Supplementary study in the library, online and in the field \n14 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n28 \n(d) Tutoring \n0 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (sum (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Architecture, Computer Programming \n4.2 Competence \nHardware design, Assembly language programming, C language programming",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlack-board/ White-board, projector, computer \n5.2. For the applications \nComputer, Atmel Studio, Arduino IDE, Arduino & ESP32 development boards, \nPmods and several other components, modules, sensors etc.",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2 – Designing hardware, software and communication components (2 credits \n• \nC2.1 - Describing the structure and operation of hardware, software and \ncommunication components \n• \nC2.2 - Explaining the role, interaction and operation of hardware, \nsoftware and communication components \n• \nC2.3 - Construction of hardware and software components of computing \nsystems using design methods, languages, algorithms, data structures, \nprotocols and technologies \n• \nC2.4 - Metric based evaluation of functional and non-functional \ncharacteristics of computing systems \n• \nC2.5 - Implementation of hardware, software and communication \ncomponents  \n  C5 - Designing, managing the lifetime cycle, integrating and ensuring the  \n       integrity of hardware, software and communication systems (3 credits) \n• \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and computing system’s interaction with the \nenvironment and human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting an information \nsystem to application domain requirements \n• \nC5.3 - Using fundamental principles and methods for security, reliability \nand usability assurance of computing systems \n• \nC5.4 - Adequate utilization of quality, safety and security standards in \ninformation processing \n• \nC5.5 - Realization of a project including problem identification and \nanalysis, design and development, while proving the understanding of \nthe basic quality needs and requirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge, understanding and use of concepts like microprocessor/ \nmicrocontroller, bus, memory system, data transfer methods, interface circuits \nand peripheral devices interfacing, analysis and design of microprocessor \nsystems. \n7.2 Specific objectives \nTo achieve the main objective, specific objectives are pursued: \n• Knowledge of microprocessors and microcontrollers features and capabilities: \nhardware capabilities, instruction set architecture, assembly language, and \nprogramming solutions. \n• Knowledge of hardware components used with the microprocessors: \nelectrical and logical characteristics, connection modes. \n• Development of skills to find solutions based on microprocessors or \nmicrocontrollers for real problems with average complexity. \n• Acquaintance with microcontroller development boards and their software \nprogramming tools.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nLecture Overview. Introduction to MP based systems (AVR MCU \nfamily) \n2 \nOral, blackboard and \nmultimedia, \ninteractive teaching \nstyle, consultations, \ninvolvement of \nstudents in research / \ndesign. \nAVR registers and instructions \n2 \nAVR I/O ports and interrupts \n2 \nInput/output and interrupts for Arduino systems \n2 \nAVR timers. Timing events with Arduino \n2 \nSerial data communication. Serial data transfer with Arduino \n2 \nAnalog signals processing \n2 \nMicrocontroller based applications: usage of sensors \n2 \n3/4 \n \nMicrocontroller based applications: usage of actuators \n2 \nThe ESP32 microcontroller – basic I/O operations \n2 \nThe ESP32 microcontroller – Interrupts and peripherals \n2 \nWiFi communication using ESP32 \n2 \nBluetooth communication using ESP32 \n2 \nExternal memories, DMA \n2 \nBibliography \n1. \nS. Nedevschi, “Microprocesoare”, Editura UTCN, 1994. \n2. M.A. Mazidi, S. Naimi, S. Naimi, “AVR Microcontroller and Embedded Systems: Using Assembly and C”, Prentice \nHall, 2010, ISBN 9780138003319. \n3. M. Margolis, “Arduino Cookbook, 2-nd Edition”, O’Reilly, 2012. \n4. N. Kolban, Kolban’s Book on ESP 32, 2017 \n5.     Online: http://users.utcluj.ro/~rdanescu/teaching_pmp.html \n6.                   https://mihai.utcluj.ro/design-with-micro-processors/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory \nIntroduction to the Arduino boards. \n1 \nPresentation on the \nblackboard, \nexperiments on \nmicrocontroller \ndevelopment boards \n(Arduino, ESP32, \nperipherals, sensors), \nuse of specialized IDE \ndesign tools (Arduino \nIDE, Atmel studio), \ninvolvement of \nstudents in research / \ndesign. \nApplications with simple I/O modules \n1 \nWorking with the LCD shield and the interrupt system \n1 \nUsage of timers \n1 \nCommunication interfaces \n1 \nDigital sensors. Analogue keypad \n1 \nAnalogue signals processing. \n1 \nProject \nProject specification \n1 \nStudy of the required technologies \n1 \nLogic design of the solution. \n1 \nImplementation of the solution. \n1 \nImplementation of the solution. \n1 \nOptimization, testing and validation. \n1 \nProject assessment. \n1 \nBibliography \n1. Atmel ATmega2560 - 8 bit AVR Microcontroller datasheet, http://www.atmel.com/Images/Atmel-2549-8-bit-AVR- \nMicrocontroller-ATmega640-1280-1281-2560-2561_datasheet.pdf \n2. Arduino Mega 2560, http://arduino.cc/en/Main/ArduinoBoardMega2560 \n3. Abdul Maalik Khan, AVR Project Book, http://www.digisoft.com.pk/products/avr-project-book \n4. Mike McRoberts, Beginning Arduino, 2-nd Edition, Technology in Action. \n5. M. Margolis, Arduino Cookbook, 2-nd Edition, O’Reilly, 2012. \n6. N. Kolban, Kolban’s Book on ESP 32, 2017 \n7. Online: http://users.utcluj.ro/~rdanescu/teaching_pmp.html",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "2. M.A. Mazidi, S. Naimi, S. Naimi, “AVR Microcontroller and Embedded Systems: Using Assembly and C”, Prentice ",
+        "3. M. Margolis, “Arduino Cookbook, 2-nd Edition”, O’Reilly, 2012. ",
+        "4. N. Kolban, Kolban’s Book on ESP 32, 2017 ",
+        "5.     Online: http://users.utcluj.ro/~rdanescu/teaching_pmp.html ",
+        "6.                   https://mihai.utcluj.ro/design-with-micro-processors/  ",
+        "1. Atmel ATmega2560 - 8 bit AVR Microcontroller datasheet, http://www.atmel.com/Images/Atmel-2549-8-bit-AVR- ",
+        "2. Arduino Mega 2560, http://arduino.cc/en/Main/ArduinoBoardMega2560 ",
+        "3. Abdul Maalik Khan, AVR Project Book, http://www.digisoft.com.pk/products/avr-project-book ",
+        "4. Mike McRoberts, Beginning Arduino, 2-nd Edition, Technology in Action. ",
+        "5. M. Margolis, Arduino Cookbook, 2-nd Edition, O’Reilly, 2012. ",
+        "6. N. Kolban, Kolban’s Book on ESP 32, 2017 ",
+        "7. Online: http://users.utcluj.ro/~rdanescu/teaching_pmp.html ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nTesting theoretical knowledge and \nproblem solving skills \nOnsite: Written exam \nOnline: Test over Moodle/MS \nTeams audio-video (or \nequivalent software), oral \n(shared screen / audio / video) \n \n \n50 % \n4/4 \n \nSeminar \n- \n- \n- \nLaboratory \nPractical skills for problem solving and \nimplementation of specific problems for \napplications design. Attendance and \nactivity \nContinuous evaluation of the \nlaboratory work, continuous and \nfinal evaluation of the project \n \n50 % \nProject \nMinimum standard of performance: \nModeling and implementation of typical engineering problems using the theoretical models and applicative tools \nspecific to the domain. \nGrade computation: 25% laboratory + 25% project + 50% final exam Conditions \nfor participating in the final exam: Laboratory ≥ 5, Project ≥ 5 Conditions for \npassing: final exam ≥ 5",
+    "dates": "12.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nProf.dr.eng. Radu Dănescu \nApplications \nAssoc.prof.dr.eng. Mihai Negru \nLect.dr.eng. Răzvan Itu \n \nDate of approval in the department"
+}

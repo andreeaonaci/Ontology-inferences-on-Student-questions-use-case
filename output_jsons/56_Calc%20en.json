@@ -1,0 +1,63 @@
+{
+    "file_name": "56_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "56.00",
+    "course_name": "Communication protocols and networks project",
+    "lecturers": [
+        {
+            "email": "Emil.Cebuc@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil Cebuc - Emil.Cebuc@cs.utcluj.ro"
+        },
+        {
+            "email": "Adrian.Peculea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Adrian Peculea - Adrian.Peculea@cs.utcluj.ro"
+        },
+        {
+            "email": "Bogdan.Iancu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Bogdan Iancu - Bogdan.Iancu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "8",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDi",
+    "hours": "3.1 Number of hours per week \n2 \nof which: Course \nSeminars \nLaboratory \nProject \n2 \n3.2 Number of hours per \nsemester \n28 \nof which: Course \nSeminars \nLaboratory \nProject \n28 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n(b) Supplementary study in the library, online and in the field \n20 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n(d) Tutoring \n(e) Exams and tests \n4 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n24 \n3.5 Total hours per semester (3.2+3.4) \n52 \n3.6 Number of credit points \n2",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "2",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nLocal Area Networks, 6-th semester \n4.2 Competence \nLAN protocols, LAN structure, LAN services",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nClassroom, PC with internet access",
+    "specific_competences": "2/3 \n \n6.1 Professional competences \nC5 Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (1 credit) \n• \nC5.1 Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and the computing system’s interaction with the environment \nand the human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting an information \nsystem to application domain requirements \n• \nC5.3 Using fundamental principles and methods for ensuring the security, \nthe safety and ease of exploitation of the computing systems \n• \nC5.4 - Adequate utilization of quality, safety and security standards in \ninformation processing \n• \nC5.5 Creating a project including the problem’s identification and \nanalysis, its design and development, also proving an understanding of \nthe basic quality requirements",
+    "cross_competences": "CT2 Identifying, describing, and conducting processes in the projects \nmanagement field, assuming different roles inside the team and clearly and \nconcisely describing, verbally or in writing, in Romanian and in an international \nlanguage, the results from the activity field. (1 credit)",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nTeamwork, working with partial and contradicting specifications \n7.2 Specific objectives \nA team of 3-4 students can design a medium size LAN",
+    "lectures_content": "Hours \nTeaching methods \nNotes \n- \nBibliography \n-",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction, team setup, project requirements and specifications \n4 \nBrief presentation of \npossible solutions \nRefinement of project \nspecifications \nProject design stage 1 \n4 \nProject design stage 2 \n4 \nProject design stage 3 \n4 \nProject documentation 1 \n4 \nProject documentation 2 \n4 \nProject presentation and colloquium \n4 \nBibliography \n1. Packet Tracer user manual \n2. OpNet user Manual \n3. Equipment data sheet available on Internet, specific to each equipment selected by students \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Packet Tracer user manual ",
+        "2. OpNet user Manual ",
+        "3. Equipment data sheet available on Internet, specific to each equipment selected by students ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \n - \n - \n - \nSeminar \n - \n -  \n - \nLaboratory \n - \n - \n - \n3/3 \n \nProject \nSubmitted project fulfils requirements \nEach project is evaluated \nindividually, Intermediate \nsteps conformance and \ndeadline projects submitted \non-line by e-mail \n80% \n20% \nMinimum standard of performance: \nStudents can select proper networking devices to fulfil design specifications. Students can configure equipment in a \nPacket Tracer simulation to fulfil specific functions. \nGrade calculus: 100% final exam \nConditions for participating in the final exam: at most one absence, intermediate task fulfilled at due time \nConditions for promotion: grade ≥ 5",
+    "dates": "05.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc.prof.dr.eng. Emil Cebuc \nApplications \nAssoc.prof.dr.eng. Adrian Peculea \nAssoc.prof.dr.eng. Bogdan Iancu \n \nDate of approval in the department \n20.02.2024"
+}

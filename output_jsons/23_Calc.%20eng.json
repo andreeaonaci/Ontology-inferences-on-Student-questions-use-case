@@ -1,0 +1,95 @@
+{
+    "file_name": "23_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "23.",
+    "course_name": "Computer Architecture",
+    "lecturers": [
+        {
+            "email": "Mihai.Negru@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Mihai Negru - Mihai.Negru@cs.utcluj.ro - english"
+        },
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro - romanian"
+        },
+        {
+            "email": "Mihai.Negru@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Mihai Negru - Mihai.Negru@cs.utcluj.ro - english"
+        },
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro - romanian"
+        },
+        {
+            "email": "dragos.lisman@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Florin Dragos Lisman - dragos.lisman@cs.utcluj.ro"
+        },
+        {
+            "email": "Constantin.Nandra@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Constantin Nandra - Constantin.Nandra@cs.utcluj.ro"
+        },
+        {
+            "email": "Cristian.Vancea@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Cristian Vancea - Cristian.Vancea@cs.utcluj.ro"
+        },
+        {
+            "email": "Razvan.Itu@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Razvan Itu - Razvan.Itu@cs.utcluj.ro"
+        },
+        {
+            "email": "Mircea.MURESAN@cs.utcluj.ro",
+            "line": "As. drd. eng. Mircea Muresan - Mircea.MURESAN@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n28 \n(b) Supplementary study in the library, online and in the field \n14 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n23 \n(d) Tutoring \n0 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nLogic design >= 5 \nDigital system design >= 5 \n4.2 Competence \nAbility to design digital circuits and to implement them in VHDL",
+    "requirements": "(where appropriate) \n5.1. For the course \nblackboard, video projector, laptop \n5.2. For the applications \ndesktop/laptop computer, Xilinx ISE / VIVADO, FPGA development boards",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2 – Designing hardware, software and communication components (5 \ncredits) \nC2.1 – Describing the structure and functioning of computational, \ncommunication and software components and systems \nC2.2 – Explaining the role, interaction and functioning of hardware, software \nand communication components \nC2.3 – Building the hardware and software components of some computing \nsystems using algorithms, design methods, protocols, languages, data \nstructures, and technologies \nC2.4 – Evaluating the functional and non-functional characteristics of the \ncomputing systems using specific metrics \nC2.5 – Implementing hardware, software and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowing and understanding the concepts of organization and functioning for \ncentral processing units, memories, input/output, and using these concepts \nfor design. \n7.2 Specific objectives \n• \nApplying methods for representation and design at system level for digital \ncircuits \n• \nInstruction Set Architecture (ISA) specification \n• \nWriting simple programs in assembly languages and machine code \n• \nSpecification, design, implementation, and testing of Central Processing \nUnits (CPU) – micro architecture – data path – command units \n• \nUnderstanding memory organization and I/O operations \n• \nUnderstanding modern trends in computer architectures",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction \n2 \nOral presentation \nbacked up by \nmultimedia equipment, \ninteractive \ncommunication, \nblackboard problem \nsolving \nHigh-Level Synthesis \n2 \nInstruction Set Architecture (ISA) \n2 \nCPU Design - Single Cycle CPU \n2 \nComputer Arithmetic and Simple Arithmetic Logic Units \n2 \nCPU Design - Multi Cycle CPU Data path \n2 \nCPU Design - Multi Cycle CPU Control \n2 \nCPU Design – Pipelined CPU \n2 \nDynamic Scheduling of the Execution \n2 \nSpeculative execution and Branch Prediction \n2 \nSuperscalar Architectures \n2 \nMemory \n2 \nI/O and Interconnection Structures \n2 \nProblem solving \n2 \nBibliography \n1.  D. A. Patterson, J. L. Hennessy, “Computer Organization and Design: The Hardware/Software Interface”,5th \nedition, ed. Morgan–Kaufmann, 2013, and newer editions. \n2. D. A. Patterson and J. L. Hennessy, “Computer Organization and Design: A Quantitative Approach”,5th \nedition, ed. Morgan-Kaufmann, 2011. \n3. F. Oniga, De la bit la procesor. Introducere în arhitectura calculatoarelor, Editura U.T. Press, Cluj-Napoca, \n2019, ISBN 978-606-737-366-0, disponibil online, Romanian only. \n4. Vincent P. Heuring, et al., “Computer Systems Design and Architecture”, Addison-Wesley, USA, 1997. \n5. A. Tanenbaum, “Structured Computer Organization”, Prentice Hall, USA, 1999. \n6. MIPS32 Architecture for Programmers, Volume I: “Introduction to the MIPS 32™ Architecture”. \n7. MIPS32 Architecture for Programmers, Volume II: “The MIPS 32™ Instruction Set”. \nOnline bibliography \nhttp://users.utcluj.ro/~negrum \n3/4",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction in the Xilinx ISE environment and the FPGA \ndevelopment board \n2 \nBlackboard quick \noverview of key issues, \nexercises, \nexperimenting with \nFPGA development \nboards with \nspecialized IDEs for \ncircuit design and \nimplementation (Xilinx \nISE) \nDesign and Implementation of Combinational CPU Components \n2 \nDesign and Implementation of Sequential CPU Components \n2 \nDesign of a Single Cycle CPU 1 (MIPS) \n2 \nDesign of a Single Cycle CPU 2 (MIPS) \n2 \nDesign of a Single Cycle CPU 3 (MIPS) \n2 \nDesign of a Single Cycle CPU 4 (MIPS) \n2 \nMidterm practical evaluation on the FPGA board \n2 \nPipelined CPU Design \n2 \nPipelined CPU Design \n2 \nPipelined CPU Design \n2 \nPipelined CPU interfacing \n2 \nPractical evaluation of the pipelined CPU on the FPGA board \n2 \nFinal Tests and Evaluation \n2 \nBibliography \nOnline bibliography \n1. M. Negru, F. Oniga, S. Nedevschi, Laboratory guide http://users.utcluj.ro/~negrum \n2. Florin Oniga, Mihai Negru, Arhitectura Calculatoarelor – Îndrumător de laborator, Editura U.T. Press, Cluj- \nNapoca, 2019, ISBN 978-606-737-350-9. \n3. M. Negru, F. Oniga, S. Nedevschi, Computer Architecture - Laboratory Guide, U.T. Press, Cluj-Napoca, \n2019, ISBN 978-606-737-123-9.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1.  D. A. Patterson, J. L. Hennessy, “Computer Organization and Design: The Hardware/Software Interface”,5th ",
+        "2. D. A. Patterson and J. L. Hennessy, “Computer Organization and Design: A Quantitative Approach”,5th ",
+        "3. F. Oniga, De la bit la procesor. Introducere în arhitectura calculatoarelor, Editura U.T. Press, Cluj-Napoca, ",
+        "4. Vincent P. Heuring, et al., “Computer Systems Design and Architecture”, Addison-Wesley, USA, 1997. ",
+        "5. A. Tanenbaum, “Structured Computer Organization”, Prentice Hall, USA, 1999. ",
+        "6. MIPS32 Architecture for Programmers, Volume I: “Introduction to the MIPS 32™ Architecture”. ",
+        "7. MIPS32 Architecture for Programmers, Volume II: “The MIPS 32™ Instruction Set”. ",
+        "1. M. Negru, F. Oniga, S. Nedevschi, Laboratory guide http://users.utcluj.ro/~negrum ",
+        "2. Florin Oniga, Mihai Negru, Arhitectura Calculatoarelor – Îndrumător de laborator, Editura U.T. Press, Cluj- ",
+        "3. M. Negru, F. Oniga, S. Nedevschi, Computer Architecture - Laboratory Guide, U.T. Press, Cluj-Napoca, ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nTesting the theoretical knowledge, the \nability of problem solving, presence and \nactivity \nWritten exam \n50% \nLaboratory \nPractical ability to solve and implement \nspecific problems related to processor \ndesign, presence and activity \nLab exam, periodical \nassessment of results \n50% \nProject \nComputer Architecture is one of the fundamental subjects of the Computer Science and Information Technology \nfield. It combines fundamental and practical aspects used for digital circuits design and implementation. The \ncontent of this subject is harmonized with the specific curricula of other national and international universities, and \nis evaluated by the Romanian government agencies (CNEAA and ARACIS). The practical aspects involve getting \nfamiliar with and using development products and tools provided by companies from Romania, Europe, and USA \n(ex. Xilinx, Digilent). \n4/4 \n \nMinimum standard of performance: \nKnowing the fundamental theory of the subject, the ability to design and implement a processor with a reduced set \nof instructions. \nGrade calculus: 50% lab + 50% final exam \nConditions for participating in the final exam: Lab ≥ 5 \nConditions for promotion: Final exam ≥ 5",
+    "dates": "16.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc. prof. dr. eng. Mihai Negru \nProf. dr. eng. Florin Oniga \nApplications \nProf. dr. eng. Florin Oniga \nAssoc. prof. dr. eng. Mihai Negru \nLect. dr. eng. Florin-Dragos Lisman \nLect. dr. eng. Cristian Vancea \nLect. dr. eng. Constantin Nandra \nLect. dr. eng. Razvan Itu \nAs. drd. eng. Mircea Muresan \n \nDate of approval in the department"
+}

@@ -1,0 +1,91 @@
+{
+    "file_name": "26_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "26.",
+    "course_name": "Operating Systems",
+    "lecturers": [
+        {
+            "email": "adrian.colesa@cs.utcluj.ro",
+            "line": "Conf. dr. eng. Adrian Coleşa - adrian.colesa@cs.utcluj.ro"
+        },
+        {
+            "email": "adrian.colesa@cs.utcluj.ro",
+            "line": "Conf. dr. eng. Adrian Coleşa - adrian.colesa@cs.utcluj.ro"
+        },
+        {
+            "email": "rportase@bitdefender.com",
+            "line": "Eng. Radu Portase - rportase@bitdefender.com"
+        },
+        {
+            "email": "icsaszar@outlook.com",
+            "line": "Eng. Istvan Csaszar - icsaszar@outlook.com"
+        },
+        {
+            "email": "marinabianca11@gmail.com",
+            "line": "Eng. Marina Trif - marinabianca11@gmail.com"
+        },
+        {
+            "email": "robi.varadi@yahoo.com",
+            "line": "Eng. Robert Varadi - robi.varadi@yahoo.com"
+        },
+        {
+            "email": "stefan.morar30@gmail.com",
+            "line": "Eng. Ștefan Morar - stefan.morar30@gmail.com"
+        },
+        {
+            "email": "ada.mitrea@yahoo.com",
+            "line": "Eng. Alexandra Mitrea - ada.mitrea@yahoo.com"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n25 \n(b) Supplementary study in the library, online and in the field \n10 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n28 \n(d) Tutoring \n2 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming, Data Structures and Algorithms \n4.2 Competence \nC programming",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard / Whiteboard, Beamer \n5.2. For the applications \nComputers, Linux, Windows, Blackboard / Whiteboard",
+    "specific_competences": "6.1 Professional competences \nC3: Problems solving using specific Computer Science and Computer \nEngineering tools (3 credits) \n2/5 \n \n• \nC3.1: Identifying classes of problems and solving methods that are specific \nto computing systems  \n• \nC3.2: Using interdisciplinary knowledge, solution patterns and tools, \nmaking experiments and interpreting their results \n• \nC3.3: Applying solution patterns using specific engineering tools and \nmethods \n• \nC3.4: Evaluating, comparatively and experimentally, the available \nalternative solutions for  performance optimization \n• \nC3.5: Developing and implementing informatic solutions for concrete \nproblems \nC4: Improving the performances of  the hardware, software and \ncommunication systems (2 credits) \n• \nC4.1: Identifying and describing the defining elements of the \nperformances of  the hardware, software and communication systems \n• \nC4.2: Explaining the interaction of the factors that determine the \nperformances of  the hardware, software and communication systems \n• \nC4.3: Applying the fundamental methods and principles for increasing the \nperformances of  the hardware, software and communication systems \n• \nC4.4: Choosing the criteria and evaluation methods of the performances \nof  the hardware, software and communication systems \n• \nC4.5: Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nProvide the students a clear understanding of what an OS is, its role and \ngeneral functionality and the ability to use fundamental system calls of an OS. \n7.2 Specific objectives \nLet the students: \n1. Know and understand the OS specific terminology. \n2. Understand the general structure and functionality of an OS. \n3. Understand the specific functionality of the most important OS \ncomponents, like shell, process manager, file system, memory manager, \nsecurity manager. \n4. Understand the functionality of main synchronization mechanisms and be \nable to use them to solve real synchronization problems.  \n5. Be able to write C programs to use an OS’s (Linux and Windows) system \ncalls.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction and basic concepts. OS’s definition, role, evolution, \ncomponents, main concepts (file, process, system calls). Basic \nhardware aspects: CPU, user and kernel mode, memory layers, I/O \ndevices. Basic OS structure. \n2 \n(1) use beamer \nslides, combined \nwith blackboard \nillustration; \n \n(2) interactions with \nstudents: ask their \nopinion relative to \nthe presented \nsubject;  \n \n(3) give each class a \nshort evaluation test; \nlet students discuss \n \nThe Shell (Command Interpreter). Definition, role, functionality, \nsimple and complex commands. Standard input and output \nredirection. \n2 \n \nFile systems (1). User Perspective. File and directory concept from \nthe user point of view (definition, role, characteristics, operations). \n2 \n \nFile systems (2). Windows and Linux File Systems. Permission \nrights and system calls. \n2 \n \nFile systems (3). Implementation aspects. Implementation \nstrategies overview, space management and related problems, \nhard and symbolic links. \n2 \n \n3/5 \n \nProcess \nmanagement. \nProcess \nmodel: \ndefinition, \nrole, \ncharacteristics. Linux and Windows process management system \ncalls. \n2 \nand argue each other \ntheir solution; give \nthem the good \nsolution and let them \nevaluate their own \none; \n \n(4) propose 2-3 \ninteresting study \ncases of OSes to be \nprepared and \npresented by \nstudents; \n \n(5) students are \ninvited to collaborate \nin research projects. \n \nThread management. Thread model: user vs. kernel threads, \nimplementation problems, usage, performance aspects. Basic \nscheduling algorithms (FIFO, SJF, Priority-based). Linux and \nWindows process thread system calls. \n2 \n \nProcess synchronization (1). Theoretical aspects. Context, \ndefinition, synchronization mechanisms, techniques and problems \n(locks, semaphores, monitors, mutual exclusion, starvation, \ndeadlock).  \n2 \n \nProcess synchronization (2). Classical synchronization patterns: \nproducer/consumer, readers/writers, rendez-vous, barrier, dining \nphilosopher, sleeping barber. Similarities between different \nsynchronization mechanisms. \n2 \n \nInter-process communication. Pipe files, shared memory, message \nqueues, signals. \n2 \n \nMemory management (1). Context, definition, binding, basic \ntechniques, space management, addresses translation, swapping. \n2 \n \nMemory management (2). Paging and segmentation. \n2 \n \nI/O Devices Management. Principles, disks, clocks, character-\noriented terminals. \n2 \n \nSecurity aspects. Security policies and mechanisms. Basic \nprogram's vulnerabilities (buffer overflow). \n2 \n \nBibliography \n1. Andrew Tanenbaum. Modern Operating System, 2nd Edition, Prentice-Hall, 2005, ISBN 0-13-092641-8. \n2. A. Silberschatz, P. Galvin, G. Gagne, Operating Systems Concepts, 8th Edition, Wiley, 2010 \n3. Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau, Operating Systems: Three Easy Pieces, online available at \nhttp://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory \npresentation: \nPurpose, \ncontents, \nstrategies, \nrequirements.  \nGet familiar with Linux OS: main characteristics, basic commands, \naccess rights. \n2 \n(1) students are \npresented a very \nbrief overview of the \nmost important and \ndifficult aspects of \nthe working subject; \n \n(2) students are \ngiven at the \nbeginning of each \nclass a short \nevaluation quiz; \n \n(3) students are \ngiven a hands-on \ntutorial to practice \nwith working \nsubject's aspects and \nto solve problems \n \n(4) students are \ngiven challenging \n \nLinux batch scripts: basic Linux commands, command line \nstructure, scripts, command line parameters, variables, control \nflow commands, functions. \n2 \n \nLinux system calls to access data in files: basic system calls to store \nand retrieve data to and from regular user files: open, read, write, \nlseek, close. \n2 \n \nLinux system calls for file and directory manipulation: system calls \nto rename or remove a file, link a file to more directories, get \ninformation about a file or directory, change permission rights and \nlisting a directory contents. \n2 \n \nLinux system calls for process management: system calls for \ncreating a new process, terminating an existing process, waiting for \na child process to terminate, loading another executable into an \nexisting process etc. \n2 \n \nLinux threads: Linux implementation of POSIX functions used to \ncreate and manage threads: pthread_create, pthread_join, \npthread_exit etc. \n2 \n \nSynchronization mechanisms (1): Linux semaphores. Linux system \ncalls to create and use semaphores: semget, semctl, semop. \n2 \n \nSynchronization mechanisms (2): POSIX locks and condition \nvariables. Linux functions used to create and use POSIX locks and \ncondition variables: pthread_mutex_lock, pthread_mutex_unlock, \npthread_cond_wait, pthread_cond_signal. \n2 \n \n4/5 \n \nInter-process Communication Mechanisms (IPC): Linux named \n(FIFO) and nameless pipes. System calls for managing and using \npipes: pipe and mkfifo. \n2 \nproblems for extra \ncredit; \n \nMemory management: ELF executable file format. Virtual vs. \nphysical address space. Dynamically allocated memory. \n2 \n \nMemory management: memory-mapped files, shared memory. \n2 \n \nSecurity aspects: buffer overflow detection and correction. \n2 \n \nSubject review and exam simulation. \n2 \n \nLab examination \n2 \n \nBibliography \n1. Lecture slides and laboratory text and support at http://moodle.cs.utcluj.ro/  \n2. M. Mitchell, J. Oldham, A. Samuel, Advanced Linux Programming, New Riders Publishing, 2001 \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Know and understand the OS specific terminology. ",
+        "2. Understand the general structure and functionality of an OS. ",
+        "3. Understand the specific functionality of the most important OS ",
+        "4. Understand the functionality of main synchronization mechanisms and be ",
+        "5. Be able to write C programs to use an OS’s (Linux and Windows) system ",
+        "8. Contents ",
+        "1. Andrew Tanenbaum. Modern Operating System, 2nd Edition, Prentice-Hall, 2005, ISBN 0-13-092641-8. ",
+        "2. A. Silberschatz, P. Galvin, G. Gagne, Operating Systems Concepts, 8th Edition, Wiley, 2010 ",
+        "3. Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau, Operating Systems: Three Easy Pieces, online available at ",
+        "1. Lecture slides and laboratory text and support at http://moodle.cs.utcluj.ro/  ",
+        "2. M. Mitchell, J. Oldham, A. Samuel, Advanced Linux Programming, New Riders Publishing, 2001 ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nStudents must understand fundamental OS \nconcepts and be able to correctly define \nthem. They must also be able to apply their \nknowledge to solve user-space problems \nrelated to or dependent by an OS. \n \nSmall problem-like subjects \nrequiring students to apply the \ntheoretical learned OS related \naspects to give a solution to \nproposed problem. \n \n \n0.67 \nSeminar \n- \n \n \nLaboratory  \nStudents must be able to develop C \nprograms that use different OS system calls \nto solve practical, problems related to or \ndependent by an OS. \nQuiz tests. Programming \nproblems, whose solution has \nto be implemented in C and \nrun on computers. \n \n \n0.33 \nProject \n- \n \n \nMinimum standard of performance \nStudents must attend minimum 9 lecture classes to be allowed to take the exam in the regular exam session. \nStudents must attend minimum 7 lecture classes to be allowed to take the exam in any re-examination sessions. Less \nthan 7 attended lecture classes leads to the interdiction to take any course re-examination in the university year the \ncourse is taught. \nStudents must attend minimum 12 lab classes to be allowed to take the exam in the regular exam session. Students \nmust attend minimum 10 lab classes to be allowed to take the exam in any re-examination sessions. Less than 10 \nattended lab classes leads to the interdiction to take any lab re-examination in the university year the course is \ntaught. \nStudents are allowed to take the final course examination only after passing the lab examination. \nBe able to define the fundamental OS principles and concepts, like process, thread, file, directory, lock, semaphore, \npaging.  \nBe able to write C program to use fundamental system calls in Linux for working with files, processes, threads, \nsynchronization mechanisms and memory. \n5/5",
+    "dates": ""
+}

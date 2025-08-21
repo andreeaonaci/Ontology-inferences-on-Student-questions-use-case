@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">small group</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21.30</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">German Language I (Technical documents elaboration)</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science_-_English"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_54"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_55"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_56"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_57"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_58"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_59"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_60"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_61"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_62"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_63"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_64"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_65"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_66"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_67"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_68"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_69"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_71"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_72"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_73"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_74"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_75"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_77"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_78"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_79"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_80"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_81"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_82"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_84"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_85"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_86"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_87"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_88"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_89"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_90"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_91"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_92"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_95"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_96"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_100"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_101"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_104"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_105"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_106"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_107"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_108"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_109"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_110"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_115"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_116"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_120"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_124"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_125"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_126"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_128"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_129"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_104">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Date of filling in:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identifying the linguistic specificities of the scientific text.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_126">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Date of approval in the Faculty Council</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Zimmermann, Günther: Texte schreiben-einfach, klar, verständlich. Berichte, Präsentationen, Referate, Anleitungen,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Final test</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">adapted to</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_80">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assessment methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Generation of ideas. The drafting stage o of writing.  Logical connectors.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ways of forming new terms through compounding, conversion,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_85">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assessment completion in due time;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">semantic extension,metaphors and adaptations, restrictions of meaning.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Types of technical documents. Genres in academic writing</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_100">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Minimum standard of performance:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">assignment,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_73">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mastering a foreign language will support students in a more flexible integration in the labor market and have</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Basic elements in drafting  atechnical text. Stages of the writing process</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9. Bridging course contents with the expectations of the representatives of the community, professional</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. Tripon, Mona: Faszination Technik. Sprachtrainer Deutsch für Studenten technischer Universitäten. Editura Napoca</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Fearns, A./Buhlmann R.: Technisches Deutsch für Ausbildung und Beruf. Lehr-und Arbeitsbuch. Verlag Europa-</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hierarchically encoded messages: main and secondary ideas of a text.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Contents are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science_-_English">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_88">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">structures specific to science discourse; to</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_124">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Head of department,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lecture,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_69">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">http://vk.com/doc277688559_437652398?hash=9d2c11103291d5f21f&amp;dl=48ea83b690a251a1a1</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The transition of terms from the common language to the specialized</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Understanding and defining technical terms and contexts . Paraphrasing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">case–study,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_92">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">applicative themes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_90">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">texts</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">load of a text</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_105">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30.06.2023</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Auflage, 2012. (Biblioteca UTCN,  nr. inv- 541.521/2013)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lehrmittel, 2013. ISBN 978-3-8085-7309-9 (Biblioteca UTCN,  nr. inv- 540.874/2013)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_81">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weight in the final grade</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Steinmetz, M./Dintera, H.: Deutsch für Ingenieure. Ein DaF – Lehrwerk für Studierende ingenieurwissenschaftlicher</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">learning,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discussions and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">text.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">problem-based</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_115">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Applications</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_120">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Date of approval in the department</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Synthesis, summary.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fixation of vocabulary.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">general/academic/professional communication</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.  Arbeitskreis Schuhmann: Moderieren-Projektieren-Präsentieren: Methoden trainieren. Verlag Europa Lehrmittel, 2.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_82">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/3</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_107">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Title First name Last name</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sentence and paragraph. The spelling and punctuation of the formal</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dokumentationen. Edition Praxis.Wissen, Verlag  BusinessVillage, 2010.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_89">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">read from sources, to comprehend complex</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_106">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teachers</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ways to enrich the scientific and technical vocabulary: Derivation,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">borrowing from others languages</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_64">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fächer. Springer Vieweg, 2018.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Information and the mechanisms of its transmission. The informational</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_91">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- final written test +</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_86">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ability to comprehend below and above</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_116">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">-</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_66">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Star, Cluj-Napoca, 2012. ISBN 978-973-647908-3 (Biblioteca UTCN, nr. inv- 538.294/2012)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Understanding the technical and scientific text.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the groups’</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_125">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Conf. dr. Ruxanda Literat</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_87">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sentence syntactic and morphologic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_129">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Prof. dr. eng. Liviu Miclea</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_110">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lecturer dr. Mona TRIPON</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">associations and employers in the field</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_108">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Signature</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_79">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assessment criteria</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_77">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10. Evaluation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_101">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assignment completion, min 60% of the final evaluation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Functional and rhetorical organization of written science discourse:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_128">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dean,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discussion</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_96">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">applicative themes 50 %</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_95">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">written test 50%</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_78">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activity type</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">descriptions, instructions, classification/exemplification</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">language and vice versa</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_84">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Course</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">level</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">task solving</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_75">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">facilitate reading and writing more documents in the field</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_74">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improved personal development. The introduction in the language for specific purposes and academic discourse will</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">organized and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Communication theories. Differences between</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Presentation and discussion of the documents</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#German_Language_I_(Technical_documents_elaboration)_Lecture_109">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Course</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

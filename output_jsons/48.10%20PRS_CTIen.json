@@ -1,0 +1,81 @@
+{
+    "file_name": "48.10%20PRS_CTIen.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "48.10",
+    "course_name": "Pattern Recognition Systems",
+    "lecturers": [
+        {
+            "email": "Sergiu.Nedevschi@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Sergiu Nedevschi - Sergiu.Nedevschi@cs.utcluj.ro"
+        },
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro"
+        },
+        {
+            "email": "Ion.GIOSAN@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Raluca Brehar -  Ion.GIOSAN@cs.utcluj.ro"
+        },
+        {
+            "email": "Raluca.Brehar@cs.utcluj.ro",
+            "line": "Assoc. prof. eng. Ion   Giosan - Raluca.Brehar@cs.utcluj.ro"
+        },
+        {
+            "email": "Andra.PETROVAI@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Andra Petrovai - Andra.PETROVAI@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "7",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 \nof which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n28 \n(b) Supplementary study in the library, online and in the field \n20 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n23 \n(d) Tutoring \n4 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nImage Processing \n4.2 Competence \nComputer programming, Data structures and algorithms, Probability Theory, \nLinear Algebra, Artificial Intelligence.",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, video projector, computer \n5.2. For the applications \nWorkstations, specific software  (Visual Studio, OpenCV, Python)",
+    "specific_competences": "6.1 Professional competences \nC4 – Improving the performances of  the hardware, software and \ncommunication systems (2 credits) \n2/4 \n \n \nC4.1 - Identifying and describing the defining performance elements of  \nhardware, software and communication systems  \n \nC4.2 - Explaining the interaction of the factors that determine the \nperformances of  hardware, software and communication systems \n \nC4.3 - Applying fundamental methods and principles for increasing \nperformance of  hardware, software and communication systems  \n \nC4.4 - Choosing criteria and methods for performance evaluation of \nhardware, software and communication systems \n \nC4.5 - Developing performance based professional solutions for \nhardware, software and communication systems \nC5 – Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (2 credits) \n \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and the computing system’s interaction with the \nenvironment and the human operator  \n \nC5.2 - Using interdisciplinary knowledge for adapting the computing \nsystem to the specifc requirements of the application field \n \nC5.3 - Using fundamental principles and methods for ensuring the \nsecurity, the safety and ease of exploitation of the computing systems  \n \nC5.4 - Adequate utilization of quality, safety and security standards in \ninformation processing \n \nC5.5 - Creating a project including the problem’s identification and \nanalysis, its design and development, also proving an understanding of \nthe basic quality requirements \nC6 – Designing intelligent systems (2 credits) \n \nC6.1 - Describing intelligent systems’ components \n \nC6.2 - Using domain-specific tools for explaining the operation of \nintelligent systems \n \nC6.3 - Applying fundamental methods and principles for specifying \nsolutions for typical problems using intelligent systems \n \nC6.4 - Choosing criteria and methods for the evaluation of quality, \nperformances and limitations of information systems \n \nC6.5 - Developing and implementing professional projects for \nintelligent systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge, understanding and use of concepts related to pattern recognition. \n7.2 Specific objectives \nKnowledge, understanding and use of model-based pattern recognition \nmethods using statistical approaches, linear discriminant methods, support \nvectors, and ensemble of classifiers. \nKnowledge, understanding and use of the specific operations of a pattern \nrecognition system: data preprocessing, dimensional reduction, relevant \nfeature selection, building the prediction model, selection of the optimum \nmodel, performance analysis.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction \n2 \nInteractive teaching, \nusing oral \npresentations \nsupported by \nmultimedia tools, \nconsultations, \ninvolving students in \nresearch and \n \nProbability and Linear Algebra Review \n2 \nBayesian Decision Theory 1 \n2 \nBayesian Decision Theory 2 \n2 \nParametric Methods for Density Estimation \n2 \nNonparametric Methods for Density Estimation \n2 \nLinear Discriminant Functions; Perceptron \n2 \n3/4 \n \nKernel Methods and Support Vector Machines  \n2 \ndevelopment \nactivities. \n \nClustering and dimensionality reduction \n2 \nEnsemble Methods \n2 \nImage Classification Pipeline \n2 \nLoss Functions and Optimization \n2 \nBack Propagation and Neural Networks \n2 \nConvolutional Neural Networks \n2 \nBibliography \n1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001. \n2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006 \n3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012 \n4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022 \n5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023 \n6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/PRS/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory  \nIntroduction \n2 \nPresentation using \nthe blackboard and \nmultimedia tools. \nExperiments and \nimplementation using \nspecific software tools \n(MS Visual Studio, \nOpenCV, Python) \n \nEvaluation of the \ndesign and \nimplementation \nphases. \n \n \nLeast Mean Squares Line Fitting \n2 \nRANSAC – fitting a line to a set of points \n2 \nHough Transform for line detection \n2 \nDistance Transform (DT). Pattern Matching using DT \n2 \nStatistical analysis of data \n2 \nPrincipal Component Analysis \n2 \nK-means Clustering \n2 \nK-Nearest Neighbor Classifier \n2 \nNaïve Bayes Classifier: Simple Digit Recognition Application \n2 \nLinear classifiers. Perceptron algorithm \n2 \nSupport Vector Machine \n2 \nAdabost with Decision Stumps \n2 \nLab Assessment  \n2 \nProject  \nTopic assignment (week 1, 2) \n2 \nAnalyzes, specification and design (week 3,4) \n2 \nPresentation of the approach (week 5,6) \n2 \nImplementation (week 6,7,8,9,10); Intermediate pres. (week 9,10) \n2 \nEvaluation and optimization (week 11,12) \n2 \nReport elaboration (week 12,13) \n2 \nFinal Presentation (week 13,14) \n2 \nBibliography \n1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001. \n2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006 \n3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012 \n4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022 \n5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023 \n6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/SRF/ \n7. S.Nedevschi, & all, Pattern Recognition Systems - Laboratory Works, UT Press, 2023. \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001. ",
+        "2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006 ",
+        "3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012 ",
+        "4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022 ",
+        "5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023 ",
+        "6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/PRS/ ",
+        "1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001. ",
+        "2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006 ",
+        "3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012 ",
+        "4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022 ",
+        "5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023 ",
+        "6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/SRF/ ",
+        "7. S.Nedevschi, & all, Pattern Recognition Systems - Laboratory Works, UT Press, 2023. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nTesting the theoretical knowledge \nacquired, and the practical abilities of \nproblem solving. \nWritten exam  \n50% \nSeminar \n- \n- \n- \nLaboratory  \nTesting the practical abilities of designing \nand implementing solutions to specific \nproblems. Attendance and activity. \nLab assessment, project \nassessment \n50% \nProject \nMinimum standard of performance:  \nModeling and implementation of solutions to specific engineering problems, using the domain’s formal apparatus. \nGrade calculus: 25% laboratory +25% project + 50% final exam  \nConditions for participating in the final exam: Laboratory ≥ 5, project ≥ 5 \nConditions for promotion: grade ≥ 5",
+    "dates": "12.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nProf. dr. eng. Sergiu Nedevschi \n \nApplications \nProf. dr. eng. Florin Oniga \n \nAssoc. prof. dr. eng. Raluca Brehar \n \nAssoc. prof. dr. eng. Ion Giosan \n \nAssist. prof. dr. eng. Andra Petrovai \n \n \nDate of approval in the department  \n20.02.2024"
+}

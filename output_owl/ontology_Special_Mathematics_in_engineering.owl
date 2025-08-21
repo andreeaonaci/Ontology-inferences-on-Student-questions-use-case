@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20.00</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Special Mathematics in engineering</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_41"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_43"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_44"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_45"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_46"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_47"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_48"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_49"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_50"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_51"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13. The z transform. Calculus properties.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10. The Laplace transform: calculus, convolution product. The</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Theory, Mir Publishers, Moscow, 1984.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">inverse Laplace transform</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8. Convolution product. Applications of the Fourier transform.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. Applications of the Residue Theorem.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(if necessary, on-line</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.D.M. Kerekes: Analiza matematica in complex (culegere de probleme), Editura UT Press, 2023, online.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8. Convolution product, applications of the Fourier transform</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">in Microsoft Teams)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14. Notions of Distribution theory.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12. Applications of the Laplace transform to integral equations and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Explanation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Collaboration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Operations with complex numbers. Topology in C.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11. Applications of the Laplace transform to differential equations.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12. Applications of the Laplace transform.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecturer_dr._Diana_Otrocol">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Diana.Otrocol@math.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. Complex integrals. Taylor series.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">aspects.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. The Residue Theorem. Applications.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. A.I. Mitrea, Matematici speciale: Analiza matematica in complex. Transformari integrale si discrete (curs + culegere</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Explanation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10. The Laplace transform. Definition and properties.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Monogenic functions. The Cauchy-Riemann conditions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7. The integral Fourier transform. Integral equations.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13. The z transform. Definition, properties. Applications.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demonstration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/3</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Birkhauser Verlag, Basel· Boston· Berlin, 2004</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7. The integral Fourier transform. Definition and properties.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Taylor series. Laurent series.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. I. Rasa, D. Inoan – Lecture notes in special mathematics – available online on Microsoft Teams.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">formula. Taylor and Laurent series. Singular points, classification.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Collaboration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Holomorphic functions. Elementary functions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11. The inverse Laplace transform. Properties.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parseval’s formula</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Urs Graf: Applied Laplace Transforms and z-Transforms for Scientists and Engineers,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">improper integrals.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._dr._Daniela_Inoan">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Daniela.Inoan@math.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14. Applications of the z transform.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9. The discrete Fourier transform. Definition and properties</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9. Discrete Fourier transform: direct calculus, matrix form,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. The complex integral. Cauchy’s integral theorem and integral</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de probleme) Ed. Mediamira, Cluj-Napoca, 2015.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. M.L. Krasnov, A.I. Kiselev, G.I. Makarenko, Functions of a Complex Variable, Operational Calculus and Stability</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interactive activities</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Monogenic functions. The Cauchy-Riemann conditions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. B.G. Osgood: Lectures on Fourier Transforms and its Applications, American Mathematical Society, 2019</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de probleme) Ed. Mediamira, Cluj-Napoca, 2015.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Operations with complex numbers</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interactive activities</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. A.I. Mitrea, Matematici speciale: Analiza matematica in complex. Transformari integrale si discrete (curs + culegere</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._dr._Ioan_Rasa">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Ioan.Rasa@math.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Special_Mathematics_in_engineering"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demonstration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Holomorphic functions. Elementary functions. Geometric</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_in_engineering_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Laurent series. Residues.</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

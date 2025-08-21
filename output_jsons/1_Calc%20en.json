@@ -1,0 +1,52 @@
+{
+    "file_name": "1_Calc%20en.pdf",
+    "institution": "",
+    "faculty": "",
+    "department": "",
+    "field_of_study": "",
+    "cycle": "",
+    "program": "",
+    "form_of_education": "",
+    "subject_code": "",
+    "course_name": "Mathematical Analysis I (Differential calculus)",
+    "lecturers": [
+        {
+            "email": "Mircea.Ivan@math.utcluj.ro",
+            "line": "Prof. dr. Dumitru-Mircea Ivan - Mircea.Ivan@math.utcluj.ro"
+        },
+        {
+            "email": "Mircea.Ivan@math.utcluj.ro",
+            "line": "Prof. dr. Dumitru-Mircea Ivan - Mircea.Ivan@math.utcluj.ro"
+        }
+    ],
+    "year_of_study": "",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF/DOB \nDI – Impusă, DOp – opțională, DFac – facultativă",
+    "hours": "3.1 Number of hours per week \n4 \n3.2 lectures \n2 \n3.3 \napplications \n2 \n3.4 Total hours in the teaching plan \n56 \n3.5 lectures \n28 \n3.6 \napplications \n28 \nIndividual study \nManual, lecture material and notes, bibliography \n28 \nSupplementary study in the library, online, and in the field \n4 \nPreparation for seminars/laboratory works, homework, reports, portfolios, essays \n8 \nTutoring \n2 \nExams and tests \n2 \nOther activities \n0 \n3.7 \nTotal hours of individual study \n44 \n3.8 \nTotal hours per semester \n100 \n3.9 \nNumber of credit points \n4",
+    "parsed_hours": {},
+    "credits": "",
+    "prerequisites": "(where appropriate) \n4.1 \nCurriculum \nBasic knowledge of Differential Calculus and Set Theory \n4.2 \nCompetence \nCompetences in elementary Differential Calculus: elements of set theory, \nlimits, sequences and series, derivatives.",
+    "requirements": "(where appropriate) \n5.1 \nFor the lectures \n5.2 \nFor the applications",
+    "specific_competences": "s \n6.1 Professional competences  C1 – Operating with basic Mathematical, Engineering, and Computer Science concepts  \n• \nC1.1 – Recognizing and describing concepts that are specific to the fields of \ncalculability, complexity, programming paradigms, and modeling \ncomputational and communication systems \n• \nC1.3 – Building models for various components of computing systems \n• \nC1.5 – Providing a theoretical background for the characteristics of the \ndesigned systems",
+    "cross_competences": "N/A",
+    "objectives": "s (as results from the key competencies gained) \n7.1 \nGeneral objective \nA presentation of the concepts, notions, methods, and fundamental \ntechniques used in differential calculus. \n7.2 \nSpecific objectives \nUse of differential calculus to solve problems in engineering. \nUse of differential calculus in modelling and solving practical problems \nconcerning spatial forms.",
+    "lectures_content": "",
+    "applications_content": "",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "6. Specific competences ",
+        "7. Discipline objectives (as results from the key competencies gained) ",
+        "8. Contents ",
+        "1. Lecture (syllabus) ",
+        "2. Applications (Seminars) ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \n10.1 Assessment criteria \n10.2 Assessment methods 10.3 Weight in the final grade \nLectures \nAbility to understand and use \nthe concepts and proofs \ncreatively \nWritten examination \n40% \nApplications \nAbility to solve problems and apply \nalgorithms \nWritten examination \n60% \n10.4 Minimum standard of performance \nAbility to present a theoretical subject coherently and to solve problems with practical content.",
+    "dates": "07.06.2024 \n Teachers \n Title First name Last Name \n Signature \n Course \n Prof.dr. Dumitru-Mircea Ivan \n Applications \n Prof.dr. Dumitru-Mircea Ivan \n \nDate of approval in the department \n20.02.2024 \nHead of Department of Mathematics, \nProf.dr. Dorian Popa \nDate of approval by the Faculty Council \n22.02.2024 \nDean, \nProf.dr.eng. Mihaela Dînșoreanu"
+}

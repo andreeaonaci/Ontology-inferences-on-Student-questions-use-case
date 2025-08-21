@@ -1,0 +1,75 @@
+{
+    "file_name": "40.00_Calc%20en%20ok.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "40.00",
+    "course_name": "Image processing",
+    "lecturers": [
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro"
+        },
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro"
+        },
+        {
+            "email": "Ion.GIOSAN@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Ion Giosan - Ion.GIOSAN@cs.utcluj.ro"
+        },
+        {
+            "email": "Raluca.Brehar@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Raluca Brehar - Raluca.Brehar@cs.utcluj.ro"
+        },
+        {
+            "email": "Andra.PETROVAI@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Andra Petrovai - Andra.PETROVAI@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "6",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n14 \n(b) Supplementary study in the library, online and in the field \n3 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n0 \n(e) Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n30 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nN/A \n4.2 Competence \nComputer programming (C++), Data structures and algorithms, Linear Algebra, \nNumerical methods, Special mathematics.",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, video projector, computer  \n5.2. For the applications \nWorkstations, specific software (Visual Studio, Diblook)",
+    "specific_competences": "6.1 Professional competences \nC6 - Designing intelligent systems \n2/4 \n \n• \n6.1 - Describing the components of intelligent systems \n• \nC6.2 - Using domain-specific tools for explaining and understanding the \nfunctioning of intelligent systems \n• \nC6.3 - Applying the fundamental methods and principles for specifying \nsolutions for typical problems using intelligent systems \n• \nC6.4 - Choosing criteria and methods for the evaluation of quality, \nperformances and limitations of information systems \n• \nC6.5 - Developing and implementing professional projects for intelligent \nsystems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nUnderstanding the concepts related to digital images, computer vision and image \nprocessing. Learning and applying image processing methods, and designing \nspecific applications. \n7.2 Specific objectives \n Learning, evaluation and use of image processing specific concepts, algorithms \nand methods: digital image formats, camera model, statistical analysis, image \nfiltering, image enhancing and restauration, segmentation, measurement. \n Acquiring the capacity of finding optimal solutions for image processing \nalgorithm implementation, taking into consideration time and hardware \nconstraints. \n Acquiring the capacity of quantitative and qualitative assessement of results, \nalgorithms and systems for image processing. \n Learning the use of programming tools and image processing frameworks \n(Diblook, MS MFC, OPEN CV)",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nComputer vision and its applications. Structure and functionality \nof computer vision systems. Image acquisition systems.  \n2 \nInteractive teaching, \nusing oral \npresentations \nsupported by \nmultimedia tools, \nconsultations, \ninvolving students in \nresearch and \ndevelopment \nactivities. \n \n \nCamera model, the image formation process, coordinate \ntransforms, calibration. \n2 \nBinary image processing: Tresholding; Simple Geometric \nProperties \n2 \nBinary image processing: Labeling, Contour Tracing, Polygonal \nApproximation \n2 \nBinary image processing: Mathematical Morphology \n2 \nGrayscale image processing. Statistical properties. Histogram \nprocessing; Image quality enhancement. \n2 \nGrayscale image processing: Convolution and Fourier Transform \n2 \nGrayscale image processing: Noise in images \n2 \nGrayscale image processing: Digital filtering. \n2 \nGrayscale image segmentation: Edge based segmentation \n2 \nGrayscale image processing: Advanced methods for edge \nextraction; Linking and Contour Closing. \n2 \nRegion Based Images Segmentation \n2 \nStereo-vision \n2 \nPattern Recognition \n2 \nBibliography \n1. R. C. Gonzales, R. E. Woods, \"Digital Image Processing-Second Edition\",3rd Edition, Prentice Hall, 2008 \nR.C. Gonzalez, R.E. Woods, S.L. Eddins, “Digital Image Processing Using MATLAB”, 2nd ed, Gatesmark Publishing, 2009. \n2. E. Trucco, A. Verri, “Introductory Techniques for 3-D Computer Vision”, Prentice Hall, 1998. \n3. G. X.Ritter, J.N. Wilson, “Handbook of computer vision algorithms în image algebra”, CRC Press, 2001. \n4. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, Image Processing – \nLaboratory Guide, UTPRES, Cluj-Napoca, 2016 \n3/4 \n \nOnline  \n1. S. Nedevschi, “Prelucrarea imaginilor - Note de curs”,  ftp.utcluj.ro/pub/users/nedevschi/IP_2016/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory  \nGetting started with the DIBLook framework \n2 \nPresentation using \nthe blackboard and \nmultimedia tools. \n \nExperiments and \nimplementation \nusing specific \nsoftware tools (MS \nVisual Studio, \nDiblook) \n \nEvaluation of the \ndesign and \nimplementation \nphases. \n \n \nThe color model. Color-grayscale and grayscale-black&white \nconversions \n2 \nThe histogram of intensity levels \n2 \nGeometrical features of binary objects \n2 \nBinary objects labeling \n2 \nBorder tracing algorithm. \n2 \nMorphological operations on binary images \n2 \nStatistical properties of grayscale images \n2 \nImage filtering in the spatial and frequency domains \n2 \nNoise modeling and digital image filtering \n2 \nEdge detection (1) \n2 \nEdge detection (2) \n2 \nRegion-based image segmentation  \n2 \nEvaluation \n2 \nProject \nChoosing and discussing the project subject (weeks 1 and 2). \n1 \nDiscussing the literature study and the work schedule (weeks 3 \nand 4). \n1 \nAlgorithm design (weeks 5 and 6) \n1 \nPresentation of algorithm implementation. Intermediary \nevaluation (weeks 7 and 8). \n1 \nAlgorithm testing and validation. Quantitative and qualitative \nevaluation (weeks 9 and 10). \n1 \nAlgorithm optimization (weeks 11 and 12). \n1 \nFinal project assessment (weeks 13 and 14). \n1 \nBibliography \n1. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, “Image Processing – \nLaboratory Guide”, UTPRES, Cluj-Napoca, 2016 \nOnline:  http://users.utcluj.ro/~igiosan/teaching_ip.html \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. R. C. Gonzales, R. E. Woods, \"Digital Image Processing-Second Edition\",3rd Edition, Prentice Hall, 2008 ",
+        "2. E. Trucco, A. Verri, “Introductory Techniques for 3-D Computer Vision”, Prentice Hall, 1998. ",
+        "3. G. X.Ritter, J.N. Wilson, “Handbook of computer vision algorithms în image algebra”, CRC Press, 2001. ",
+        "4. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, Image Processing – ",
+        "1. S. Nedevschi, “Prelucrarea imaginilor - Note de curs”,  ftp.utcluj.ro/pub/users/nedevschi/IP_2016/ ",
+        "1. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, “Image Processing – ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the final \ngrade \nCourse \nTesting the theoretical knowledge \nacquired, and the practical abilities of \nproblem solving. \nWritten exam  \n50% \nSeminar \n- \n- \n- \nLaboratory  \n50% \n4/4 \n \nProject \nTesting the practical abilities of designing \nand implementing solutions to specific \nproblems. Attendance and activity. \nLab assessment, project \nassessment \nMinimum standard of performance:  \nModeling and implementation of solutions to specific engineering problems, using the domain’s formal apparatus. \nGrade calculus: 25% laboratory + 25% project + 50% final exam  \nConditions for participating in the final exam: Laboratory ≥ 5, Project ≥ 5 \nConditions for promotion: final exam ≥ 5",
+    "dates": "12.06.2024 \nResponsible \nTitle First name Last name \nSignature \nCourse  \nProf.dr.eng. Florin Oniga \n \nApplications \nProf.dr.eng. Florin Oniga \n \nAssoc.prof.dr.eng. Ion Giosan \n \nAssoc.prof.dr.eng. Raluca Brehar \n \nLect.dr.eng. Andra Petrovai \n \n \nDate of approval in the department  \n20.02.2024"
+}

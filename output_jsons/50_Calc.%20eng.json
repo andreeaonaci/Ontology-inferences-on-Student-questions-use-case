@@ -1,0 +1,58 @@
+{
+    "file_name": "50_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "50.",
+    "course_name": "Project Management",
+    "lecturers": [
+        {
+            "email": "mihaela.dinsoreanu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Mihaela Dînșoreanu - mihaela.dinsoreanu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "7",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n3 \nof which: Course \n3 \nSeminars \nLaboratory \nProject \n3.2 Number of hours per \nsemester \n42 of which: Course \n42 Seminars \nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n10 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n(e) Exams and tests \n3 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n33 \n3.5 Total hours per semester (3.2+3.4) \n75 \n3.6 Number of credit points \n3",
+    "parsed_hours": {
+        "of which": "Course",
+        "42 of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "3",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nSoftware Design, Software Engineering \n4.2 Competence \nSoftware Development methodologies, Software Architectures",
+    "requirements": "(where appropriate) \n5.1. For the course \nVideo projector, internet connected computer, Moodle, Teams \nAttendance compulsory min 50% \n5.2. For the applications \n-",
+    "specific_competences": "6.1 Professional competences \nC5 Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems \nC5.1 Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and the computing system’s interaction with the environment and the \nhuman operator \nC5.2 Using interdisciplinary knowledge for adapting the computing system to \nthe specifc requirements of the application field \n2/3 \n \nC5.3 Using fundamental principles and methods for ensuring the security, the \nsafety and ease of exploitation of the computing systems \nC5.4 Proper utilization of the quality, safety and security standards in the field \nof information processing \nC5.5 Creating a project including the problem’s identification and analysis, its \ndesign and development, also proving an understanding of the basic quality \nrequirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nUnderstand and apply appropriate project management techniques \n7.2 Specific objectives \n• \nAcknowledge the interfaces and interdependencies between the \ndisciplines in OOSE \n• \nPresent various project management techniques and their application in \nthe two prominent methodologies \n• \nProject Management Metrics and Indicators \n• \nUnderstand the risks and the factors that lead to success or failure; Risk \nManagement \n• \nReflections of Project Management on the Software Quality",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction \n2 \nFace to face lectures, \nPowerpoint slides, \nQuizes, homeworks \nand discussions. \nCourse materials \nMoodle \nPM overview \n2 \nBasics of Project Management for Agile Methodologies \n2 \nBasics of Project Management for Plan-driven Methodologies \n2 \nPlanning and Tailoring the process \n2 \nPlanning the Disciplines \n2 \nWBS development \n2 \nScheduling and Resource management \n2 \nMonitoring and Control \n2 \nRisk management \n2 \nPeople management \n2 \nChange management \n2 \nProject Closure \n2 \nFinal review and concluding remarks \n2 \nBibliography \n1. Righting Software, Juval Lowy, O’Reilley, 2020 \n2. Project Management Institute, A Guide to the Project Management Body of Knowledge, 5th Edition, 2013. \n3. Juana Clark Craig, Project Management Lite: Just Enough to Get the Job Done…Nothing More, 2012 \n4. The Unified Software Development Process, G. Booch, J. Rumbaugh, I. Jacobson, Addison Wesley, 1998. \n5. Software Project Management: A Unified Framework, Walker Royce, Addison Wesley",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \n- \nBibliography \n- \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Righting Software, Juval Lowy, O’Reilley, 2020 ",
+        "2. Project Management Institute, A Guide to the Project Management Body of Knowledge, 5th Edition, 2013. ",
+        "3. Juana Clark Craig, Project Management Lite: Just Enough to Get the Job Done…Nothing More, 2012 ",
+        "4. The Unified Software Development Process, G. Booch, J. Rumbaugh, I. Jacobson, Addison Wesley, 1998. ",
+        "5. Software Project Management: A Unified Framework, Walker Royce, Addison Wesley ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nAbility to apply appropriate PM techniques \nfor given project situations, attendance, \nclass activity \nWritten exam, Quizzes during \nthe semester, homework \n100% \nSeminar \n- \nLaboratory \n- \nProject \n- \nMinimum standard of performance: \nGrade calculus: 60% final exam, 40% class activity (Quizzes, homework) \nConditions for participating in the final exam: Attendance of lectures >= 50% \nConditions for promotion: final exam ≥ 5, class activity >=5",
+    "dates": "29.05.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nProf. dr. eng. Mihaela Dînșoreanu \nApplications \n- \n \n \nDate of approval in the department"
+}

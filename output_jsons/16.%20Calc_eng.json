@@ -1,0 +1,69 @@
+{
+    "file_name": "16.%20Calc_eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "16.",
+    "course_name": "Fundamental Algorithms",
+    "lecturers": [
+        {
+            "email": "Rodica.Potolea@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Rodica Potolea - Rodica.Potolea@cs.utcluj.ro"
+        },
+        {
+            "email": "Rodica.Potolea@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Rodica Potolea - Rodica.Potolea@cs.utcluj.ro"
+        },
+        {
+            "email": "Camelia.Lemnaru@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Camelia Lemnaru - Camelia.Lemnaru@cs.utcluj.ro"
+        },
+        {
+            "email": "Ciprian.OPRISA@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Ciprian Oprisa - Ciprian.OPRISA@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n1 \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars 14 \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n21 \n(b) Supplementary study in the library, online and in the field \n26 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n16 \n(d) Tutoring \n8 \n(e) Exams and tests \n9 \n(f) Other activities: \n \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars 14",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nImperative programming languages (C) \nData Structures and Algorithms \n4.2 Competence \nAcquire the abilities of designing, implementing, testing and evaluating \nprograms to solve specific problems",
+    "requirements": "(where appropriate) \n5.1. For the course \nWhiteboard, projector, computer \n5.2. For the applications \nComputers/Network of computers, C ++",
+    "specific_competences": "6.1 Professional competences \nC3. Problems solving using specific Computer Science and Computer \nEngineering tools (5 credit points) \nC3.1- Identifying classes of problems and solving methods that are specific to \ncomputing systems \n2/4 \n \nC3.2 - Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \nC3.3 - Applying solution patterns using specific engineering tools and mehods \nC3.4 - Evaluating, comparatively and experimentally, the available alternative \nsolutions for  performance optimization \nC3.5 - Developing and implementing informatic solutions for concrete \nproblems \nC4. Improving performances of hardware, software and communication \nsystems \nC4.1 - Identifying and describing the defining performance elements of  \nhardware, software and communication systems  \nC4.2 - Explaining the interaction of the factors that determine the \nperformances of  hardware, software and communication systems \nC4.3 - Applying fundamental methods and principles for increasing \nperformance of  hardware, software and communication systems  \nC4.4 - Choosing criteria and methods for performance evaluation of \nhardware, software and communication systems \nC4.5 - Developing performance based professional solutions for hardware, \nsoftware and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \n• \nAcquiring modern study of algorithms: design and analysis \n7.2 Specific objectives \n• \nLearn to identify and design efficient solutions to problems \n• \nLearn methods to evaluate efficiency \n• \nLearn the basic polynomial algorithms \n• \nLearn basic computational complexity \n• \nAlgorithms description with focus on control structures \n• \nLearning the correct implementation following the pseudocode \n• \nEfficient implementation of key polynomial algorithms \n• \nEstimation of algorithms’ efficiency: space and processing time",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nMathematical Foundations: Asymptotical notation, Recurrence \n2 \nWhiteboard, \nprojector, computer; \nLectures, discussions, \nQ&A sessions \n(Teams + Moodle) \n \nComplexity Classes \n2 \n \nSorting and Order Statistics \n2 \n \nSorting and Order Statistics (continued) \n2 \n \nAdvanced Data Structures : Hash Tables, Trees \n2 \n \nAdvanced Data Structures: Heaps, Disjoint Sets \n2 \n \nDesign and Analysis Advanced Techniques: Dynamic Programming \n2 \n \nDesign and Analysis Advanced Techniques: Greedy Algorithms \n2 \n \nDesign and Analysis Advanced Techniques: Amotized Analysis \n2 \n \nGraphs: Search in a Graph, Minimal Spanning Tree \n2 \n \nGraphs: Shortest path \n2 \n \nGraphs: Max Flow   \n2 \n \nGraphs: Bipartite Graphs  \n2 \n \nLearn the basic Complexity sets and representative problems \n2 \n \nBibliography \n1.  T. Cormen, C. Rleiserson, R. Rivest, C. Stein, Introduction to Algorithms, Second Edition, The MIT Press, 2001",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nEfficient implementation and comparison of sorting algorithms  \n \nHands on work on \nspecific algorithms; \nweekly assessment, \n \nEfficient implementation and comparison of sorting algorithms \n(continued) \n \n \nEfficient implementation and comparison of lists algorithms \n \n \n3/4 \n \nEfficient implementation and comparison of lists algorithms \n(continued) \n \nfeedback, and \nassistance   \n \nEfficient implementation and comparison of trees algorithms \n \n \nEfficient implementation and comparison of trees algorithms \n(continued) \n \n \nImplementation of augmented data structures \n \n \nImplementation of augmented data structures (continued) \n \n \nEfficient implementation of graphs algorithms \n \n \nEfficient implementation of graphs algorithms (continued) \n \n \nEfficient implementation of graphs algorithms (continued) \n \n \nEfficient implementation of graphs algorithms (continued) \n \n \nApproximation algorithms \n \n \nFinal Evaluation \n \n \nBibliography \n1. T. Cormen, C. Rleiserson, R. Rivest, C. Stein, Introduction to Algorithms, Second Edition, The MIT Press, 2001",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "3. Problems solving using specific Computer Science and Computer ",
+        "4. Improving performances of hardware, software and communication ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1.  T. Cormen, C. Rleiserson, R. Rivest, C. Stein, Introduction to Algorithms, Second Edition, The MIT Press, 2001 ",
+        "1. T. Cormen, C. Rleiserson, R. Rivest, C. Stein, Introduction to Algorithms, Second Edition, The MIT Press, 2001 ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nTheoretical analysis and problem \nsolving skills \nFinal Exam (FE) \n(oral/written/Moodle) \n50% \n2-3 Course Quizzes \n(written/Moodle) \n20% \nSeminar \nHands on Problem solving skills  \nImplementation/ hands on \n30% (Lab) \nLaboratory  \nMinimum standard of performance:  \nFinal Grade calculus (FG): 20% Quiz (written/Moodle; during courses; min 2 max 3 Quizzes, equal weights, \naveraged) + 30% laboratory (evaluation of each assignment, equal weights, averaged) + 50% Final Exam (FE) \nConditions for participating in the final exam: Laboratory ≥ 5 \nConditions for promotion: Final Exam ≥ 5, Final Grade ≥ 5 \nFE format: Quiz (Moodle) for FE ≤ 7; Oral problem solving for 7<FE ≤ 10 (subscription-based; conditions apply);  \nRe-Examination format: Quiz (Moodle) max grade 5; for better grade Oral Examination",
+    "dates": "29.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse  \nProf. dr. eng. Rodica Potolea \n \nApplications \nAssoc. prof. dr. eng. Camelia Lemnaru  \n \nAssoc. prof. dr. ing. Ciprian Oprisa \n \n \n4/4 \n \nDate of approval in the department"
+}

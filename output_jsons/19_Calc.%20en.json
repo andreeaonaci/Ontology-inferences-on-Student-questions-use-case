@@ -1,0 +1,77 @@
+{
+    "file_name": "19_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "19.00",
+    "course_name": "DataBase",
+    "lecturers": [
+        {
+            "email": "Calin.Cenan@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Călin Cenan - Calin.Cenan@cs.utcluj.ro (en)"
+        },
+        {
+            "email": "Cosmina.Ivan@cs.utcluj.ro",
+            "line": "CD assoc. eng. Cosmina Ivan - Cosmina.Ivan@cs.utcluj.ro (ro)"
+        },
+        {
+            "email": "Gabriel.Dragomir@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Gabriel Cristian Dragomir-Loga - Gabriel.Dragomir@cs.utcluj.ro (ro)"
+        },
+        {
+            "email": "Calin.Cenan@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Călin Cenan - Calin.Cenan@cs.utcluj.ro (en)"
+        },
+        {
+            "email": "Delia.Mitrea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Delia Mitrea - Delia.Mitrea@cs.utcluj.ro"
+        },
+        {
+            "email": "Cosmina.Ivan@cs.utcluj.ro",
+            "line": "CD assoc. eng. Cosmina Ivan - Cosmina.Ivan@cs.utcluj.ro (ro)"
+        },
+        {
+            "email": "Gabriel.Dragomir@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Gabriel Cristian Dragomir-Loga - Gabriel.Dragomir@cs.utcluj.ro (ro)"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "3",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n11 \n(b) Supplementary study in the library, online and in the field \n18 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n11 \n(d) Tutoring \n1 \n(e) Exams and tests \n3 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nMathematics, Computer Programming \n4.2 Competence \nSet theory, IT fundamentals",
+    "requirements": "(where appropriate) \n5.1. For the course \nBoard, video projector, computer; student present in mandatory 50% of days for \nadmission to the final exam \n5.2. For the applications \nComputers, specific software; student present in mandatory 100% of days for \nadmission to the final exam",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2 - Designing hardware, software and communication components \n• \nC2.1 - Describing the structure and functioning of computational, \ncommunication and software components and systems \n• \nC2.2 - Explaining the role, interaction and functioning of hardware, \nsoftware and communication components \n• \nC2.3 - Building the hardware and software components of some \ncomputing systems using algorithms, design methods, protocols, \nlanguages, data structures, and technologies \n• \nC2.4 - Evaluating the functional and non-functional characteristics of the \ncomputing systems using specific metrics \n• \nC2.5 - Implementing hardware, software and communication \nsystems  \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools \n• \nC3.1- Identifying classes of problems and solving methods that are specific \nto computing systems \n• \nC3.2 - Using interdisciplinary knowledge, solution patterns and tools, \nmaking 2/3 experiments and interpreting their results \n• \nC3.3 - Applying solution patterns using specific engineering tools and \nmehods C3.4 - Evaluating, comparatively and experimentally, the \navailable alternative solutions for performance optimization C3.5 - \nDeveloping and implementing informatic solutions for concrete problems \nC4 - Improving the performances of the hardware, software and \ncommunication systems \n• \nC4.1 - Identifying and describing the defining elements of the \nperformances of the hardware, software and communication systems. \n• \nC4.2 - Explaining the interaction of the factors that determine the \nperformances of the hardware, software and communication systems \n• \nC4.3 - Applying the fundamental methods and principles for \nincreasing the performances of the hardware, software and \ncommunication systems \n• \nC4.4 - Choosing the criteria and evaluation methods of the performances \nof the hardware, software and communication systems \n• \nC4.5 - Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nDeveloping general skills in databases and database applications \n7.2 Specific objectives \nAssimilate theoretical knowledge on relational databases, Structured Query \nLanguage SQL language \nPresentation of Database Management Systems DBMS \nGetting practical skills for designing and implementing database and \ndevelopment of database application",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. Database, Database Management Systems \n2 \n \n \nPDF & PPT \nPresentations; \nDemonstrations and \nmodel presentations \non board; \nsmall exercises to \nincrease interaction \n \nStructured Query Language – SQL part 1 \n2 \nStructured Query Language – SQL part 2 \n2 \nDatabase Management Systems Architecture; E–R Model \n2 \nRelational Model \n2 \nEntities; Relations; Constraints; Views \n2 \nDatabase Design; Normal forms \n2 \nDatabase Design; Optimization \n2 \n3/4 \n \nPhysical database design; Indexes \n2 \nRelational Algebra; Relational Calculus; QBE \n2 \nProcedural extensions: stored procedures, triggers \n2 \nOther data formats: XML, JSON \n2 \nDatabase administration; Security \n2 \nDatabase Applications \n2 \nBibliography \n1. \nAlexandru Leluţiu - Perenitatea Concepteleor Promovate de BAZELE de DATE, Ed. Albastra, 2003 \n2. \nRaghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002 \n3. \nHector Garcia-Molina, Jeff Ullman, and Jennifer Widom - First Course in Database Systems, Prentice Hall, 2001 \n4. \nRyan K. Stephens, Ronald R. Plew, - Teach Yourself SQL in 21 Days, Prentice Hall, 1999",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nDataBase Management System presentation \nall applications are based on Oracle or and SQL Server or and MySQL \nor and PostGreSQL and or SQLIte \n \n2 \n \n \n \n \n \n \n \nExposure and \napplications \n \n \n \n \n \nComputers, \nOracle, MS \nSQL Server, \nMySQL, \nPostGreSQL, \nSQLite \nDatabase administration \n2 \nTables; Relationships; Database diagrams \n2 \nIndexes; Constraints; Views \n2 \nCRUD operations: INSERT, UPDATE, DELETE \nStructured Query Language – SQL \n2 \nPresentation of other databases – part 1 \n2 \nPresentation of other databases – part 2 \n2 \nDatabase design – simple examples \n2 \nDatabase design – more complex examples \n2 \nProcedural extensions – part 1 \n2 \nProcedural extensions – part 2; Database Applications \n2 \nmore Database Applications \n2 \nProject Work – Database Applications \n2 \nFinal laboratory work evaluation \n2 \nBibliography \n1. \nRaghu Ramakrishnan and Johannes Gehrke - Database Management Systems, McGraw-Hill Science, 2002 \n2. \nHector Garcia-Molina, Jeff Ullman, and Jennifer Widom - First Course in Database Systems, Prentice Hall, 2001 \n3. \nRyan K. Stephens, Ronald R. Plew, - Teach Yourself SQL in 21 Days, Prentice Hall, 1999 \n4. \nPhilip Greenspun - SQL for Web Nerds, http://philip.greenspun.com/sql/ \n5. \nSQL Tutorial maintained by Andrew Cumming - SQL Zoo Tutorial https://sqlzoo.net/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "9. Bridging course contents with the expectations of the representatives of the community, ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \nSolving problems and answers to \ntheoretical questions \n2.5 hours written evaluation \nface to face or using TEAMS \nplatform, if necessary \n60% (a grade \ngreater than 5 is \nmandatory) \nSeminar \n- \n - \n - \n4/4 \n \nLaboratory \nPresentation of implemented databases \nKnowing Structured Query Language \nProject Work: Database Applications \nOngoing evaluation  \nFinal presentation  \n40% (a grade \ngreater than 5 is \nmandatory) \nProject \n- \n - \n - \n \nMinimum standard of performance: Solving practical laboratory work, implementing a database and a database \napplication, solving the SQL Structured Query Language problem and another two out of the four other subjects.          \nGrade calculus: 40% lab + 60% final exam                                                                                                                                                                 \nConditions for participating in the final exam:                                                                                                                                                                                                        \nLab ≥ 5 Conditions for promotion: final exam ≥ 5",
+    "dates": "05.06.2024 \nTeachers \nTitle First name Last name \n Signature \nCourse \nLect.dr.eng. Călin Cenan \nCD assoc.eng. Cosmina Ivan \nLect.dr.eng. Gabriel Cristian Dragomir-Loga \nApplications \nLect.dr.eng. Călin Cenan \nAssoc.dr.eng. Delia Mitrea \nCD assoc.eng. Cosmina Ivan \nLect.dr.eng. Gabriel Cristian Dragomir-Loga \n \nDate of approval in the department \n20.02.2024"
+}

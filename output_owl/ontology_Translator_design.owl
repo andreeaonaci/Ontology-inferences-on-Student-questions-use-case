@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_105">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.cs.utexas.edu/users/novak/lexpaper.htm</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_108">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">48.2</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Translator design</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_54"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_56"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_57"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_59"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_60"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_62"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_63"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_65"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_66"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_67"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Translator_design_Lecture_68"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_43"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_44"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_46"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_47"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_49"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_50"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_51"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_53"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_54"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_55"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_57"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_58"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_59"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_61"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_62"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_63"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_65"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_67"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_68"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_70"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_71"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_72"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_73"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_74"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_75"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_76"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_78"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_79"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_80"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_82"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_83"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_84"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_86"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_87"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_88"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_90"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_91"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_92"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_94"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_95"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_96"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_98"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_99"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_100"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_101"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_103"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_104"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_105"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_106"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_107"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_108"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Translator_design_Lab_109"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">computer (the students)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_70">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Numerical encoding of natural language text: bag of</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">research projects</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">named entity recognition, using the WordNet lexical</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._dr._eng._Emil_Şefan_Chifu">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>emil.chifu@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Translator_design"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the conditional statements.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. I.A. Leţia and E.Şt. Chifu, Limbaje formale şi translatoare, Ed. Casa cărţii de ştiinţă, 1998.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_84">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_106">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_90">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Using the pretrained BERT language model:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brief presentation at the blackboard</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- Students are invited</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">examples at the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NLTK: subcategorization frames.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BNF grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DCG: dealing with natural language ambiguity.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">consultation hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_91">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sentinent analyzer using Logistic Regression.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">anaphora resolution.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">parsers.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NLTK: discourse representation structures (DRS),</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LR parsers: LR table compression.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4/5</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NLTK: using the FrameNet lexical resourse, semantic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">multimedia</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_100">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">translation, semantic role labelling (SRL).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Basic concepts of attribute grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LL parsers: the LL(1) parsing algorithm for extended BNF</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">examples and exercises on the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">techniques</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_78">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sentiment analyzer (classifier) using Logistic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_86">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Text encoding by using Word to Vec (word2vec):</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LR parsers: LR(0) states, SLR(1) grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_82">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Document categorization by using Logistic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Descriptive tools: extended Backus-Naur form.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LL parsers: examples of recursive-descent applications.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Checking agreement in the Romanian language.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">thesaurus.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- The main ideas with</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Theoretical results concerning the LL(k) and LR(k) grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_83">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regression: training and testing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">role labeling (SRL).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Code generator for an imperative language, using</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_96">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">interaction with the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_80">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regular grammars and finite automata: finite automata, state</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">grammar, lexical analyzer interface), construction of the lexical</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_107">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Online lab manual</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">blackboard, in</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_104">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the arithmetic expressions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_76">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">computer (the students)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_99">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">downstream tasks: summarization, machine</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_74">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(the teacher), implementing and testing</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_94">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Using BERT: fine-tuning the pre-trained BERT</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The NLTK toolkit: semantic analysis of natural</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DCG: building parse trees and checking agreement.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">language, using AST as intermediate code. Lowering</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Building recursive-descent parsers from extended</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pipeline: lemmatizing, part of speech tagging,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_73">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brief presentation at the blackboard</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AST as intermediate code. Lowering the loops and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">analyzer (state diagrams, reserved words method).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DCG: machine translation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recursive-descent (RD) applications: building</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- There are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_79">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regression (LR).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LR parsers: shift-reduce transitions, chain production elimination.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LR parsers: the LALR(1) algorithm.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">language.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Context-free grammars and pushdown auromata: examples.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- Details and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_75">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">examples and exercises on the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lexical analysis: modules and interfaces (decomposition of the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_92">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_101">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">language with Lambda calculus.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LR parsers: LALR(1) grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Definite clause grammars (DCGs) for parsing natural</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_87">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">document categorization.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DR applications: code generator for an imperative</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NLTK: the phases of a natural language processing</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_95">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">vectors.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">students</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to collaborate in</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_109">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hugging Face https://huggingface.co/</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_88">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_103">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(the teacher), implementing and testing</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NLTK: Dependency grammars and dependency</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_66">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. W.M. Waite and G. Goos, Compiler Construction, Springer-Verlag, 1984.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">grammars.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. A.V. Aho, R. Sethi, and J.D. Ullman, Compilers: Principles, Techniques and Tools, Addison-Wesley, 1986.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LL parsers: computation of FIRST and FOLLOW sets.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/5</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">words (BoW), TF-IDF, and bag of n-grams.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diagrams and regular expressions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laboratory</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_98">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Using BERT: transfer learning for different</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Translator_design_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">abstract syntax trees (AST) for regular expressions.</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

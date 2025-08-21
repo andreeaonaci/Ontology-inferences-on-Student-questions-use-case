@@ -1,0 +1,59 @@
+{
+    "file_name": "53_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "53.00",
+    "course_name": "Information Systems",
+    "lecturers": [
+        {
+            "email": "Ovidiu.Pop@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Ovidiu Pop – Ovidiu.Pop@cs.utcluj.ro"
+        },
+        {
+            "email": "Ovidiu.Pop@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Ovidiu Pop – Ovidiu.Pop@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 \nof which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n20 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n15 \n(d) Tutoring \n \n(e) Exams and tests \n5 \n(f) Other activities: \n9 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nSoftware engineering (UML), database design \n4.2 Competence \nObject-oriented design, UML usage",
+    "requirements": "(where appropriate) \n5.1. For the course \n50% (attendance) \n5.2. For the applications \n80% (attendance)",
+    "specific_competences": "6.1 Professional competences \nC4 - Improving the performances of  the hardware, software and \ncommunication systems (1 credit) \n• \nC4.1 - Identifying and describing the defining elements of the \nperformances of  the hardware, software and communication systems \n2/4 \n \n• \nC4.2 - Explaining the interaction of the factors that determine the \nperformances of  the hardware, software and communication systems \n• \nC4.3 - Applying the fundamental methods and principles for increasing \nthe performances of  the hardware, software and communication \nsystems \n• \nC4.4 - Choosing the criteria and evaluation methods of the \nperformances of  the hardware, software and communication systems \n• \nC4.5 - Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (1 credit) \n• \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and the computing system’s interaction with the \nenvironment and the human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting the computing \nsystem to the specific requirements of the application field \n• \nC5.3 - Using fundamental principles and methods for ensuring the \nsecurity, the safety and ease of exploitation of the computing systems \n• \nC5.4 - Proper utilization of the quality, safety and security standards in \nthe field of information processing  \n• \nC5.5 - Creating a project including the problem’s identification and \nanalysis, its design and development, also proving an understanding of \nthe basic quality requirements \nC6 - Designing intelligent systems (2 credits) \n• \nC6.1 - Describing the components of intelligent systems \n• \nC6.2 - Using domain-specific tools for explaining and understanding \nthe functioning of intelligent systems \n• \nC6.3 - Applying the fundamental methods and principles for specifying \nsolutions for typical problems using intelligent systems \n• \nC6.4 - Choosing the criteria and evaluation methods for the quality, \nperformances and limitations of intelligent systems \n• \nC6.5 - Developing and implementing professional projects for intelligent \nsystems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nImprove requirements management and design abilities of students in their \nsenior year.  \n7.2 Specific objectives \nApply RUP metholologies for requirements management and design patterns",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nRequirements Maturity Management \n2 \nVideo presentation \n \nRUP – Overview and Best Practices  \n2 \nRUP –Iterative Development  \n2 \nThe Requirements Discipline  \n2 \nCapturing Requirements: Use Cases (I) \n2 \nCapturing Requirements: Use Cases (II) – Best Practices \n2 \nAnalysis Model Artifacts: Vision, Glossary, Supplementary \nSpecification (I) \n2 \nAnalysis Model Artifacts: Vision, Glossary, Supplementary \nSpecification (II) \n2 \nDomain Model \n2 \nGRASP Design Patterns (I) \n2 \nGRASP Design Patterns (II) \n2 \n3/4 \n \nUse Case Realizations with GRASP Design Patterns (I) \n2 \nUse Case Realizations with GRASP Design Patterns (II) \n2 \nUse Case Realizations with GRASP Design Patterns (III) \n2 \nBibliography \n 1. Craig Larman – Applying UML and Patterns (2003) \n2. Alistair Cockburn – Writing Effective Use Cases (2002)",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nRequirements Artifacts: Vision, Glossary, Supplementary \nSpecification \n4 \nStudents are \nencouraged to use \ntheir knowledge in \nimplementation \nprojects   \n \n \nGenerate a Vision document based on a RUP template \n4 \n \nGenerate a Supplementary Specification document based on a RUP \ntemplate \n4 \n \nRequirements Artifacts: Use Cases \n4 \n \nGenerate a Use Case document based on a RUP template \n4 \n \nGenerate an Analysis Model  \n4 \n \nLab Assessment \n4 \n \nBibliography \n1. Keneth Rubin – Essential Scrum (2012) \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Craig Larman – Applying UML and Patterns (2003) ",
+        "2. Alistair Cockburn – Writing Effective Use Cases (2002) ",
+        "1. Keneth Rubin – Essential Scrum (2012) ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nTheory and problem solving  \nexam \n90% \nSeminar \n- \n- \n- \nLaboratory  \nAbility to apply theoretical knowledge \nArtefacts evaluation \n10% \nProject \n- \n- \n- \nMinimum standard of performance:  \nProven understanding of requirements artifacts and ability to generate a design model. \nGrade calculus: 90-% exam, 10% lab \nConditions for participating in the final exam: Lab ≥ 5 \nConditions for promotion: Grade ≥ 5 \nNote: students attending less than 50% of the lectures are not entitled to address any claims with respect to their \nevaluation",
+    "dates": "05.06.2024 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse  \nAssoc. prof. dr. eng. Ovidiu Pop \n \nApplications \nAssoc. prof. dr. eng. Ovidiu Pop \n \n \n \n \nDate of approval in the department  \n20.02.2024"
+}

@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Defining concepts. Reasoning on concepts</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">54.1</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Knowledge-Based Systems</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_54"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_55"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_56"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems_Lab_41"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Brachman, Ronald J., and Hector J. Levesque. "Knowledge representation and reasoning" Morgan Kaufmann</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._dr._eng._Adrian_Petru_Groza_–_Adrian.Groza@cs.utcluj.ro">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Adrian.Groza@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Open discussions,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Knowledge graphs. Examples of ontologies</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fuzzy description Logic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2010</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Round-up quizes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Examples,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11. Fuzzy knowledge. Fuzzy Description Logic. FuzzyDL tool</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. F. Baader, W. Nutt, Basic Description Logics, Handbook of Description Logics, Cambridge University Press, May 20,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9. Epistemic logics, dynamic epistemic logic, epistemic puzzles,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12. Rule-based systems: representation, reasoning methods.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10. Model checking. Computational Tree Logic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">programming language. JASON tool</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Groza A. - Ontology Engineering with RACER - an activity based approach, UTPress, 2014</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">techniques,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13. Non-monotonic reasoning.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evaluation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">applications</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7. Ontology design patterns. Natural language processing for</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warm-up examples,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8. Knowledge graphs</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. Machine Learning for Description Logics</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Publishers, 2004</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6. Rules on top of ontologies. Semantic Web Rule Language</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.Introduction: application case analysis, representative scenarios</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Semantic Web. Reusing ontologies. Ontology repositories</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. Defining roles. Reasoning on roles.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">13. Documenting ontologies in Latex.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._dr._eng._Anca_Mărginean_Anca.Marginean@cs.utcluj.ro">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Anca.Marginean@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Knowledge-Based_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assignments</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. Van Eijck and Verbrugge (eds.), Discourses on Social Software, Amsterdam University Press, 2009</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14. Explainable AI. Regulating AI. AI ethics. AI responsable</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">from different domains, first order logic. Knowledge graphs</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12. Debugging ontologies. Consistency checking. Ontology</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ontologies. LLMs for ontology engineering</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10. Ontology enrichment with Machine Learning. DLLearner tool</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Reasoning in description logics. Tableaux-based algorithms</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8. Querying ontologies. SPARQL</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Student engagement</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slides,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Grigoris Antoniou and Frank van Harmelen, A Semantic Web Primer, second edition, MIT Press, 2008</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Description logics: concepts, roles, instances, expressivity.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Hogan, Aidan, et al. "Knowledge graphs." ACM Computing Surveys (CSUR) 54.4 (2021): 1-37.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Probabilistic rules. Cognitive biases</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Description Logic Programs. Natural Language Processing for</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14. Ontology building competition. Student presentations</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Description logics</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9. Integrating ontologies with other applications. AgentSpeak</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5. Populating ontologies.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Assignments,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11. Fuzzy systems: fuzzy sets, fuzzy inference, fuzzy expert systems.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4. Ontology engineering: ontology design and evaluation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quick individual work,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Groza, A. Modelling puzzles în First Order Logic, Springer Cham, 2021</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7. Agents for Semantic Web. Jason programming language</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kahoot quizzes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Knowledge-Based_Systems_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

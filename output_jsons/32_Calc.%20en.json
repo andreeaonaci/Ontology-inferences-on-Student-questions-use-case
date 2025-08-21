@@ -1,0 +1,63 @@
+{
+    "file_name": "32_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "32.00",
+    "course_name": "Functional programming",
+    "lecturers": [
+        {
+            "email": "Radu.Razvan.Slavescu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Radu Răzvan Slăvescu - Radu.Razvan.Slavescu@cs.utcluj.ro"
+        },
+        {
+            "email": "Camelia.Pintea@mi.utcluj.ro",
+            "line": "Prof. dr. eng. Camelia Pintea - Camelia.Pintea@mi.utcluj.ro"
+        },
+        {
+            "email": "Istvan.Csaszar@cs.utcluj.ro",
+            "line": "Assist.drd.eng. István Császár - Istvan.Csaszar@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "5",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof \nwhich: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof \nwhich: Course 28 Seminars \nLaboratory \n28 Project \n3.3 Time budget (hours/semester) for study: \n(a) Manual, lecture material and notes, bibliography \n18 \n(b) Supplementary study in the library, online and in the field \n10 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n4 \n(e) Exams and tests \n2 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "which": "Course 28 Seminars",
+        "3.3 Time budget (hours/semester) for study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nData Structures and Algorithms Course \n4.2 Competence \nThis course assumes no prior knowledge of functional programming, but it is \nadvised to have at least one year of programming experience in a regular \nprogramming language such as Java, C, C++.",
+    "requirements": "(where appropriate) \n5.1. For the course \nWhiteboard, beamer, computer \n5.2. For the applications \nComputers, interpreters/compilers for the studied languages 100% \nlab presence for final exam access",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC2 Designing a software system in a functional manner \n• \nC2.1 Identifying and describing the software components of the system  \n•  \nC2.2 Explaining the role, interaction and functioning of each component  \n• \nC2.3 Building software components of some computing systems using \ndesign methods, languages, technologies and tools specific to \nFunctional Programming \n• \nC2.4 Implementing the software components in functional style, in an \nidiomatic and efficient manner \n• \nC2.5 Evaluating the functional and non-functional characteristics of the \ncomputing system using specific performance metrics and proving its \ncorectness",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nIncreasing the ability to develop correct and more concise code via the \nfunctional paradigm elements (immutability, high level of abstractization, \nformal proof of code correctness, easy code parellelization) and to understand \nits underpinning formalism (lambda calculus) \n7.2 Specific objectives \nWriting better code with the concepts introduced by functional programming: \n- to write code in a functiional manner, with no state variables \n- to see the advantages and disadvantages of different programming styles \n- to use recursivity and its optimization \n- to use high order functions \n- to exploit lazy evaluation mechanisms and infinte structures \n- to build formal proofs of program corectness \n- to manipulate basic lambda expressions",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. \nProgramming \nParadigms. \nBasic \nconcepts \nof \n2 \n(Onsite \nSlides, \nDemos \non \nthe \nwhiteboard, \nNew examples \nQuick \nindividual \nwork (1 minute) \nprogramming in Haskell, Elm: functions, identifiers, recursion. \nBasic concepts: recursion, constants, primitive data types, tuples, \n2 \ninfix operators, evaluation. \nBasic concepts: local declarations, data types, polymorphism. \n2 \nLists: list construction, basic operations on lists. \n2 \nLists: list operators (generators, guards, list comprehensions). \n2 \nTrees: alternative data, pattern matching, exceptions, binary trees, \nlist-tree conversions. \n2 \nTrees: binary search trees, checking AVL balance property for \ntrees, printing. \n2 \nImplementing operations on sets. Propositional reasoner \n2 \nHigher-order functions: anonymous functions, partial application, \n2 \nrelations functions – data, combinator functions \nHigher-order functions for lists (map, filter, fold). \n2 \nInfinite data:  lazy evaluation, unbounded  objects, circular \n2 \nstructures. \nLambda calculus: Lambda notation, conversions, combinators. \n2 \nReasoning \non \nprogram \ncorrectness: \nstructural \ninduction, \n2 \nequivalence of functions, induction on the number of nodes. \nMonads. Example of use cases. \n2 \nBibliography \n1. \nHaskell - A Purely Functional Language, www.haskell.org \n2. \nElm – A Delightful language for reliable web applications, elm-lang.org \n3. \nG. Hutton. Programming in Haskell, 2nd edition Cambridge University Press, 2016 \n3/4 \n \n4. \nM. Lipovaca. Learn You a Haskell for Great Good. No Starch Press, 2011. \n5. \nRaul Rojas, A Tutorial Introduction to the Lambda Calculus, FU Berlin, 2015",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction in Functional Programming using Elm \n2 \n(Onsite) Exercises and \nproblem solving, \nimplementing \nfunctions on the \ncomputer, \nTracing algorithms \nMiniprojects \nElm Types \n2 \nLists and Recursivity \n2 \nHigher order Functions in Elm \n2 \nEvaluation Elm \n2 \nMiniapplication in Elm \n2 \nIntroduction in Haskell. Lists, Recursion \n2 \nHaskell Type checking \n2 \nTrees in Haskell \n2 \nHaskell – High order functions \n2 \nHaskell - Lazy evaluation, infinite lists. \n2 \nMiniapplication in Haskell \n2 \nLambda Calculus \n2 \nEvaluation Haskell \n2 \nBibliography \n1. www.haskell.org \n2. elm-lang.org \n3. M. Lipovaca. Learn You a Haskell for Great Good. No Starch Press, 2011. \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. www.haskell.org ",
+        "2. elm-lang.org ",
+        "3. M. Lipovaca. Learn You a Haskell for Great Good. No Starch Press, 2011. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \nUnderstanding functional programming \nelements and its theoretical \nbackground. \nClass participation, Homework \nWritten exam/Moodle test \n50% \nSeminar \n- \n - \n - \nLaboratory \nQuantity and quality of code in Elm, \nHaskell \nAbility to find and fix code bugs \nIndividual tests and mini- \napplications \n50% \nProject \n- \n - \n - \nMinimum standard of performance: \nUnderstanding and code writing for the following concepts; Recursion, High Order Functions, Pattern Matching. Grade \ncalculus: 50% laboratory + 50% final exam \nConditions for participating in the final exam: Laboratory Mark Average ≥ 5 Conditions \nfor promotion: Exam Mark Average ≥ 5 \n \n \n \n \n \n \n4/4",
+    "dates": "14.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc.prof.dr.eng. Radu Răzvan Slăvescu \nApplications \nProf.dr.eng. Camelia Pintea \nAssist.drd.eng. István Császár \n \nDate of approval in the department \n20.02.2024"
+}

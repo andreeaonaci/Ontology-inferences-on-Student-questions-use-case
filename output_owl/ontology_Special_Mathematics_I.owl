@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Learning through</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3.</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Special Mathematics I</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_54"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_55"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_56"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_57"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_58"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_59"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_60"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_61"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_63"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_64"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_65"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_66"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_67"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_69"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_70"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_71"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_72"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_73"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lecture_74"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_41"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_43"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_44"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_45"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_46"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_47"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_48"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_49"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_50"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_51"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_52"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_53"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_54"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_55"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_56"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_57"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Special_Mathematics_I_Lab_58"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Problems reduced to classical probabilities schemes. Discrete</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_70">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[1] Daniela Roşca – Discrete Mathematics, Editura Mediamira, 2008.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Learning through</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Combinatorics (2): Counting problems using recurrence relations.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete probabilities (2): Conditional probabilities. Formula on</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (6): Matchings. Bipartite graphs. Matchings in</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discrete random variables with their expected value and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Combinatorics (1): counting principles and methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Greedy algorithms: vertex coloring, the four colors theorem.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demonstration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calculation of expected value and variance for discrete random</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Problems with conditional probabilities. Applications of Bayes’</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Modelling</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Operations with graphs. Trees: general properties.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">variance.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (1): Directed and undirected graphs, multigraphs:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lecture</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete probabilities (1): Axiomatic definition of probability.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">which can be modelled with graphs. Euler’s theorem.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bipartite graphs. Maximum matching and complete matching:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_64">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">of computer science and information technology is based. All prestigious universities in the field, without</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Counting problems: permutations, arrangements, combinations,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">applications.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Conversation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete probabilities (4): Expected value, variance. Examples of</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[1] Hannelore Lisei, Sanda Micula, Anna Soos, Probability Theory through Problems and applications, Cluj University</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The contents of the discipline are part of the field of discrete, finite, combinatorial mathematics on which the field</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">graphs. Isomorphic graphs. Subgraphs. Examples of graphs.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete probabilities (3): Classical probability schemes. Discrete</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">random variables.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (5): Binary trees, Huffman’s algorithm. Greedy</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elementary problems with directed and undirected graphs.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">algorithms. Property of matroid.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">theorem, Chebyshev theorem, Poisson theorem. Examples and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Press, 2006.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demonstration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isomorphic graphs.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Counting problems: Dirichlet’s principle, sieve principle,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (2): Walks, trails, paths, cycles. Connectivity in</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individual study</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">selections.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discovery</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">formation of a training on solid foundations in the field of computers and information technology.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Examples.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">and cut.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analogy</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eulerian and Hamiltonian graphs. The Chinese postman problem.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Exercise</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">formula with interpretation of the results.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Exemplification</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Counting problems: partitions, integer partitions, distributions,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (4): DFS (depth-first-search) and BFS (breadth-first-</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">total probability and Bayes formula.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_73">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[4] Martin Aigner - Discrete Mathematics, American Mathematical Society, 2007.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Combinatorial identities by double counting.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Collaboration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Algorithms for MST: Prim, Kruskal, Edmonds – Chu-Liu.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">trees, minimum spanning trees (MST) in weighted graphs.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recurrences and generating functions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stirling numbers.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._dr._Daniela_Roșca">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Daniela.Rosca@math.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Special_Mathematics_I"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individual study</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Connectivity and adjacency matrices; Foulkes method for finding</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">random variables.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discovery</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the connected components.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graphs representation: adjacency and incidence matrices.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">identities.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activities networks, critical path. Transportation networks: flow</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elementary problems in discrete probabilities, reduced to</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">General formulas and properties. Interpretation of probabilities.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">flow min cut theorem.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (3): Trees, directed trees, rooted trees, spanning</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">with and without repetitions, derangements, combinatorial</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">definitions, notations, general properties. Examples of problems</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[2] Sheldon Ross - A first course in probability,5th ed., Prentice Hall, 1997.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[2] Daniela Rosca – Special Mathematics, online.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_69">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">search) trees. Properties of BFS trees. Minimum path, Dijkstra’s</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_74">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[5] Daniela Rosca – Special Mathematics, online.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">variables. The method of counter random variables. Application</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exception, include in their curricula compulsory mathematics subjects (under various names, over several</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">of Chebyshev inequality.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Analogy</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graph theory (7): Transportation networks. Flows and cuts. Max</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rooted trees, decision trees, sorting trees. Applications.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hall’s and Berge’s theorems.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Collaboration</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">counting problems, Classical examples with unexpected results.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">algorithm.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discrete probabilities (5): Weak law of large numbers. Markov</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_66">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">semesters), which cover (and even exceed) the contents of the present subject, being considered essential in the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lecture_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">[3] Norman L. Biggs- Discrete Mathematics, Oxford University Press, 2005.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Special_Mathematics_I_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

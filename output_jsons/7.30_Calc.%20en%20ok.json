@@ -1,0 +1,58 @@
+{
+    "file_name": "7.30_Calc.%20en%20ok.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science - English",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer Science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "7.30",
+    "course_name": "German Language I",
+    "lecturers": [
+        {
+            "email": "Mona.Tripon@lang.utcluj.ro",
+            "line": "Lector dr. Mona Tripon - Mona.Tripon@lang.utcluj.ro"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V -  \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – îndomeniu, DS – de specialitate, DC – complementară \nDC \n DI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n2 \nof which: Course \n \nSeminars \n2 \nLaboratory \n \nProject \n \n3.2 Number of hours per  \n    semester \n28 \nof which: Course \n \nSeminars 28 \nLaboratory \n \nProject \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n8 \n(b) Supplementary study in the library, online and in the field \n \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n \n(e) Exams and tests \n4 \n(f) Other activities: \n \n3.4 Total hours of individual study(suma (3.3(a)…3.3(f))) \n22 \n3.5 Total hours per semester(3.2+3.4) \n50 \n3.6 Number of credit points \n2",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "2",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nnone \n4.2 Competence \nMinimum A2 level (CEFR)",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nClass attendance, individual study and homework completion",
+    "specific_competences": "6.1 Professional competences \nN/A",
+    "cross_competences": "CT2 – Identifying, describing and conducting processes in the projects \nmanagement field, assuming different roles inside the team and clearly and \n2/3 \n \nconcisely describing, verbally or in writing, in Romanian and in an \ninternational language, the own results from the activity field.",
+    "objectives": "",
+    "lectures_content": "Hours \nTeaching methods \nNotes \n- \n \n \n \nBibliography \n-",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nThe relevance of German in the technical field. Variants of the \nGerman language \n2 \nPresentation of \ncontents, elicitation, \nproblem solving tasks, \ngroup and pair work, \npeer evaluation, \nformative \nassessment. \nContents are \norganized \nand adapted \nto the \ngroups’ level \nThe language of mathematics: mathematical formulas, geometric \nshapes. Expressing  distances and measurement units \n2 \nMain differences between general and specialized language \n(morphology, syntax, speech). \n2 \nLexical derivation, conversion and the production of compound \nwords in the German language \n2 \nLexical  interferences in the technical language. Neologisms and \nanglicisms. \n2 \nLexical loans from the German technical vocabulary \n2 \nSyntactic structures in the technical language. Coordination and \nsubordination \n2 \nSyntactic relationships focused on the process. Impersonal \nexpressions. \n2 \nExpressing the relationships of causality, adversity, temporal and \nmodal relations \n2 \nDescribing events, their calendar; order and duration \n2 \nExtracting information from specialized texts. Identification of \ntopics, main /secondary ideeas \n2 \nPredicting development of events, highlighting main trends and \nsecondary tracks or less important details.  \n2 \nEnd-term exam -oral \n2 \nEnd-term test -written \n2 \nBibliography \nThe materials used in class will be provided electronically by the teacher through MSTeams platform or any other means \nagreed upon.  \n1. Diensel, Sabine/Geiger,Susanne: Großes Übungsbuch Grammatik A2-B2. Hueber Verlag. 1 Auflage, 2009. ISBN 978-3-\n19-101721-7 \n2. Hohmann, Sandra: Einfach Schreiben! Deutsch als Zweit-und Fremdsprache A2-B1, Ernst Klett Verlag Stuttgart, 2016. \nISBN 978-3-12-676231-1 \n3/3 \n \n3. Steinmetz,Maria/Dintera, Heiner: Deutsch für Ingenieure. Ein DaF-Lehrwerk für Studierende \ningenieurwissenschaftlicher Fächer. 2. Auflage. Springer Vieweg, 2018.  \n4. Tripon, Mona: Faszination Technik. Sprachtrainer Deutsch für Studenten technischer Universitäten. \nEdituraNapoca Star, Cluj-Napoca, 2012. ISBN 978-973-647908-3",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Disciplineobjective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Diensel, Sabine/Geiger,Susanne: Großes Übungsbuch Grammatik A2-B2. Hueber Verlag. 1 Auflage, 2009. ISBN 978-3-",
+        "2. Hohmann, Sandra: Einfach Schreiben! Deutsch als Zweit-und Fremdsprache A2-B1, Ernst Klett Verlag Stuttgart, 2016. ",
+        "3. Steinmetz,Maria/Dintera, Heiner: Deutsch für Ingenieure. Ein DaF-Lehrwerk für Studierende ",
+        "2. Auflage. Springer Vieweg, 2018.  ",
+        "4. Tripon, Mona: Faszination Technik. Sprachtrainer Deutsch für Studenten technischer Universitäten. ",
+        "2012. ISBN 978-973-647908-3 ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \n \n \n \nSeminar \nCompletion of end-term evaluation, \nhomework or individual study solving, \nattendance to seminar \n \nEnd-term test (written) \n \nOral evaluation of the individual \nstudy material \n \nWritten test 50% \n \nOral evaluation 50% \nLaboratory \n- \n- \n- \nProject \n- \n- \n- \nMinimum standard of performance: at least 60% of all components of tasks solved correctly",
+    "dates": "07.06.2024 \nResponsible \nTitle First name Last name \nSignature \nCurs \n- \n \nAplicații \nLect.dr. Mona Tripon \n \n \n \n \n \nDate of approval in the department \n20.02.2024"
+}

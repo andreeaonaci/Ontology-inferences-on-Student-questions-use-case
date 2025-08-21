@@ -1,0 +1,71 @@
+{
+    "file_name": "22.%20Calc_eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "22.",
+    "course_name": "Systems Theory",
+    "lecturers": [
+        {
+            "email": "Paula.Raica@aut.utcluj.ro",
+            "line": "Assoc.prof. dr. eng. Paula Raica - Paula.Raica@aut.utcluj.ro"
+        },
+        {
+            "email": "Paula.Raica@aut.utcluj.ro",
+            "line": "Assoc.prof. dr. eng. Paula Raica - Paula.Raica@aut.utcluj.ro"
+        },
+        {
+            "email": "Alexandru.Codrean@aut.utcluj.ro",
+            "line": "Lect. dr. eng. Alexandru Codrean - Alexandru.Codrean@aut.utcluj.ro"
+        },
+        {
+            "email": "Mircea.Susca@aut.utcluj.ro",
+            "line": "Drd. eng. Mircea Şuşcă - Mircea.Susca@aut.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n1 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n \n(e) Exams and tests \n3 \n(f) Other activities: \n \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nMathematical Analysis_II (Integral calculus and differential equations, Linear \nalgebra) \n4.2 Competence \nDifferential equations, complex numbers, Laplace transform, linear algebra",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nReading and understanding of the lecture notes.",
+    "specific_competences": "6.1 Professional competences \nC1 – Operating with basic Mathematical, Engineering and Computer Science \nconcepts (4 credits) \nC1.1 – Recognizing and describing concepts that are specific to the fields of \ncalculability, complexity, programming paradigms, and modeling \ncomputational and communication systems \n2/3 \n \nC1.2 – Using specific theories and tools (algorithms, schemes, models, \nprotocols, etc.) for explaining the structure and the functioning of hardware, \nsoftware and communication systems \nC1.3 – Building models for various components of computing systems  \nC1.4 – Formal evaluation of the functional and non-functional characteristics \nof computing systems  \nC1.5 – Providing a theoretical background for the characteristics of the \ndesigned systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nThe general objective of the course is to introduce the fundamental principles of \nlinear system modelling, analysis, and feedback control and to evaluate feedback \ncontrol systems with desired behaviour. \n7.2 Specific objectives \nThe specific objectives are to acquire the knowledge and techniques related to: \n- mathematical system modelling (differential equations, input-output \nrepresentation as transfer functions, block diagrams, state space models) for \nsimple applications \n- linear system analysis (assessment of stability and performance properties of \nlinear systems) in time and frequency domains \n- design of feedback controllers such as PID, lead and lag compensators for \nlinear systems using s-domain techniques, state-feedback design \n- linear sampled-data system representation and analysis",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction to systems theory and control engineering. \nIntroduction to system modeling. Linear approximation. \n2 \nLecture, visual \npresentations, \ndemonstrations \nFor online \ncommunication \nthe platform \nused is \nMSTeams  \nInput/output models. System response. State-space models. \n2 \nConversion between transfer function and state space. \nBlock diagrams.  \n2 \nLinear system analysis. 1st and 2nd order systems. Steady-state \nerror.  \n2 \nHigher order systems. Dominant poles. Stability of linear \ncontinuous systems. \n2 \nSystem analysis using root locus. \n2 \nFrequency response. Bode diagrams.  \n2 \nController design. Lead-lag compensation. \n2 \nSystem analysis. Applications. Midterm exam.  \n2 \nPID – the basic technique for feedback control.  \n2 \nControllability. Observability. State feedback. \n2 \nSampled-data systems.  \n2 \nDigital control systems \n2 \nController design – applications. Sampled-data systems – \napplications. \n2 \nBibliography \n1. R. C. Dorf, R. Bishop, “Modern Control Systems”, Addison-Wesley, 2004; \n2. K. Ogata, “Modern Control Engineering”, Prentice Hall, 1990. \n3.  K. Dutton, S. Thompson, B. Barraclough, “The Art of Control Engineering”, Addison-Wesley, 1997 \n4. William S. Levine (editor), “The Control Handbook”, CRC Press and IEEE Press, 1996 \n5. Lecture notes available on on the course class at: http://moodle.cs. utcluj.ro or Teams/Files (Systems Theory team)",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction to Matlab. Simulation of dynamical systems \n4 \nClass discussion, \nSupervised exercise \nsolving using Matlab \nIn case of \nonline \nteaching, the \nLinear approximation of differential equations. Transfer \nfunctions. System response.   \n4 \n3/3 \n \nBlock diagram models. 1st and 2nd order system analysis. \nSteady-state error \n4 \nIndividual student \nreports \nplatform used \nis MS Teams. \nSystem stability. Root locus \n4 \nFrequency response. Bode diagrams \n4 \nLead-lag compensation. PID controllers \n4 \nState feedback. Sampled-data systems. \n4 \nBibliography \n1. Alexandru Codrean, Paula Raica, “Control Engineering Handbook”, to be published 2023 \n2 Lecture notes and exercises available on the course class at: http://moodle.cs. utcluj.ro or Teams/Files (Systems \nTheory team)",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. R. C. Dorf, R. Bishop, “Modern Control Systems”, Addison-Wesley, 2004; ",
+        "2. K. Ogata, “Modern Control Engineering”, Prentice Hall, 1990. ",
+        "3.  K. Dutton, S. Thompson, B. Barraclough, “The Art of Control Engineering”, Addison-Wesley, 1997 ",
+        "4. William S. Levine (editor), “The Control Handbook”, CRC Press and IEEE Press, 1996 ",
+        "5. Lecture notes available on on the course class at: http://moodle.cs. utcluj.ro or Teams/Files (Systems Theory team) ",
+        "1. Alexandru Codrean, Paula Raica, “Control Engineering Handbook”, to be published 2023 ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the final \ngrade \nCourse \nAbility to solve exercises related to linear \nsystem modeling and analysis \nAbility to solve exercises related to \nsystem design and analysis of sampled-\ndata systems \nMidterm exam – written \nexamination \nFinal exam - written \nexamination \n40% \n \n60% \n \n \nLaboratory  \nAnswer simple questions from the topic \nof the lab applications \nLab tests (optional) \n30% (optional, but may \ncontribute to a higher \ngrade) \nIn case of online teaching, the evaluation will be organized as a quiz and exercises to be solved on paper and sent \nas files. The platform used: Moodle. \nMinimum standard of performance:   \nSolution of simple exercises applying the knowledge and techniques presented in the course. \n40% Midterm grade + 60% Final grade + 30%Lab grade > 5",
+    "dates": "26.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nAssoc. prof. dr. eng. Paula Raica \n \nApplications \nLect. dr. eng. Alexandru Codrean \n \nDrd. eng. Mircea Şuşcă \n \n \nDate of approval in the department"
+}

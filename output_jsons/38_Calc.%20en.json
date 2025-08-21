@@ -1,0 +1,71 @@
+{
+    "file_name": "38_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science/ Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "38.00",
+    "course_name": "Formal Languages and Translators",
+    "lecturers": [
+        {
+            "email": "Anca.Marginean@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Anca Mărginean - Anca.Marginean@cs.utcluj.ro"
+        },
+        {
+            "email": "emil.chifu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil Ştefan. Chifu - emil.chifu@cs.utcluj.ro"
+        },
+        {
+            "email": "emil.chifu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil Ştefan. Chifu - emil.chifu@cs.utcluj.ro"
+        },
+        {
+            "email": "Ana.Rednic@cs.utcluj.ro",
+            "line": "Assist. drd. eng. Ana Rednic - Ana.Rednic@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof \nwhich: \nCourse \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof \nwhich: \nCourse 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n7 \n(b) Supplementary study in the library, online and in the field \n5 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n4 \n(d) Tutoring \n(e) Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n19 \n3.5 Total hours per semester (3.2+3.4) \n75 \n3.6 Number of credit points \n3",
+    "parsed_hours": {
+        "which": "",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "3",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming, Data Structures and Algorithms \n4.2 Competence \nBasic knowledge of programming and data structures (preferably in the C \nlanguage)",
+    "requirements": "(where appropriate) \n5.1. For the course \nOnsite: Blackboard, Overhead projector, computer \n5.2. For the applications \nComputers, specific software / Teams account",
+    "specific_competences": "6.1 Professional competences \nC1 – Operating with basic Mathematical, Engineering and Computer Science \nconcepts (2 credits)  \n• \nC1.1 – Recognizing and describing concepts that are specific to the fields \n2/4 \n \nof calculability, complexity, programming paradigms, and modeling \ncomputational and communication systems \n• \nC1.2 – Using specific theories and tools (algorithms, schemes, models, \nprotocols, etc.) for explaining the structure and the functioning of \nhardware, software and communication systems \n• \nC1.3 – Building models for various components of computing systems \n• \nC1.4 – Formal evaluation of the functional and non-functional \ncharacteristics of computing systems \n• \nC1.5 – Providing a theoretical background for the characteristics of the \ndesigned systems \nC3 – Problems solving using specific Computer Science and Computer \nEngineering tools (2 credits) \n• \nC3.1 – Identifying classes of problems and solving methods that are \nspecific to computing systems \n• \nC3.2 – Using interdisciplinary knowledge, solution patterns and tools, \nmaking experiments and interpreting their results \n• \nC3.3 – Applying solution patterns using specific engineering tools and \nmehodsC3.4 – Comparatively and experimentaly evaluation of the \nalternative solutions for performance optimization \n• \nC3.5 – Developing and implementing informatic solutions for \nconcrete problems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \n- \nTo know the phases, components, and algorithms used by typical \nlanguage translators. \n- \nTo provide a formal basis for the development of concepts relating to \nlexical and syntactic processors in translators. \n7.2 Specific objectives \n- \nTo know the underlying formal models such as finite state automata and \npush-down automata, and to understand their connection to language \ndefinition through regular expressions and grammars. \n- \nTo understand the relationships between formal descriptions of the \nautomata in the formal language theory and their practical \nimplementations as lexical and syntactic analyzers in translators. \n- \nTo know the classes of languages for which a deterministic parser can be \nimplemented. \n- \nTo describe the syntax of languages to be implemented by using \ngrammars and regular expressions. \n- \nTo design, develop and test a software project, by utilizing specialized \nsoftware tools (parser generators), in order to arrive at a translator for an \nartificial language. \n- \nTo master and control the phenomena of ambiguity and \nnondeterminism (conflicts) which occur when using parser generators \nand lexical analyzer generators. \n- \nIntroduction to natural language processing methods.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nDescriptive tools: strings and rewriting systems, grammars. \n2 \n- The main ideas with \nmultimedia techniques \nDescriptive tools: derivations and parse trees, exttended BNF \nnotation \n2 \nRegular grammars and finite automata: finite automata. \n2 \n3/4 \n \n \nRegular grammars and finite automata: state diagrams and \nregular expressions. \n2 \n \n \n \n \n- Teaching materials \navailable in the Teams \nplatform \n- Details and \nexamples at the \nblackboard/ graphics \ntablet, in interaction \nwith the students \n- Kahoot tests/ Teams \nForms tests \nContext-free grammars and pushdown automata. \n2 \nTop-down analysis and LL(k) grammars: LL(k) grammars, the LL(k) \nalgorithm \n2 \nTop-down analysis and LL(k) grammars: elimination of left \nrecursion, left factoring. \n2 \nLL parsers: strong LL(k) grammars, the LL(1) parsing algorithm. \n2 \nLL parsers: the LL(1) parsing algorithm in the interpretive variant, \ncomputation of FIRST and FOLLOW sets. \n2 \nBottom-up analysis and LR(k) grammars: situations and closure of \na nonterminal, the LR(k) algorithm. \n2 \nBottom-up analysis and LR(k) grammars: the LR(k) algorithm. \n2 \nLR parsers: the LR(0) parsing algorithm, LR(0) states. \n2 \nNatural language processing: syntactic analysis, semantic \ninterpretation, representation methods. \n2 \nNatural language processing: neural models for language \nrepresentation. \n2 \nBibliography \n1. W.M. Waite and G. Goos, Compiler Construction, Springer-Verlag, 1984. \n2. I.A. Leţia and E.Şt. Chifu, Limbaje formale şi translatoare, Ed. Casa cărţii de ştiinţă, 1998. \n3. A.V. Aho, R. Sethi, and J.D. Ullman, Compilers: Principles, Techniques and Tools, Addison-Wesley, 1986.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLexical analyzer for C. Regular expressions in Python. \n2 \nBrief presentation at \nthe blackboard (the \nteacher), implementing \nand testing examples \nand exercises on the \ncomputer (the \nstudents) \nThe generator of lexical analyzers Lex: Lex source, Lex regular \nexpressions, Lex actions, ambiguous rules, Lex source definitions. \n2 \nLex generator: left context sensitivity, examples, Lex applications. \n2 \nThe bottom-up parser generator Yacc: basic specifications, Yacc \nsyntax, actions, lexical analysis, how the parser works. \n2 \nLab test: using Lex. \n2 \nYacc generator: ambiguity and conflicts, precedence and \nassociativity, error handling. \n2 \nYacc generator: support for arbitrary value types, examples. Yacc/ \nLex applications: Translator of arithmetic expressions from infix to \npostfix. \n2 \nYacc/ Lex applications: Lisp/C interpreter. \n2 \nLab test (Using Yacc and Lex) \n2 \nDefining the individual assignment (Implementing a translator by \nusing the Yacc and Lex generators/ Using neural models for \nlanguage representation) \n2 \nExamples of using neural models for representing language/ \nDeterministic recursive descent parsing of a language operating \non binary trees. \n2 \nExamples of using neural models for representing language/ \nDeterministic recursive descent parsing of a language operating \non binary lists and polynomials. \n2 \nImplementing the assignment. \n2 \nFinal evaluation of the individual assignment. \n2 \n4/4 \n \nBibliography \n1. https://www.cs.utexas.edu/users/novak/lexpaper.htm \n2. https://www.cs.utexas.edu/users/novak/yaccpaper.htm \n3. Online lab manual \n4. Hugging Face https://huggingface.co/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. W.M. Waite and G. Goos, Compiler Construction, Springer-Verlag, 1984. ",
+        "2. I.A. Leţia and E.Şt. Chifu, Limbaje formale şi translatoare, Ed. Casa cărţii de ştiinţă, 1998. ",
+        "3. A.V. Aho, R. Sethi, and J.D. Ullman, Compilers: Principles, Techniques and Tools, Addison-Wesley, 1986. ",
+        "1. https://www.cs.utexas.edu/users/novak/lexpaper.htm ",
+        "2. https://www.cs.utexas.edu/users/novak/yaccpaper.htm ",
+        "3. Online lab manual ",
+        "4. Hugging Face https://huggingface.co/ ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \n- Problem-solving skills \n- Attendance, Activity \n- Online test: Moodle Quiz/ Written test \n60% \nSeminar \n- \n - \n - \nLaboratory \n- Problem-solving skills \n- Attendance, Activity \n- Lab test 1 and 2 \n- Evaluation of the individual assignment \n20% \n20% \nProject \n- \n - \n - \nMinimum standard of performance: \nModeling a typical engineering problem using the domain specific formal apparatus. Final \ngrade calculus: 40% lab + 60% final exam \nConditions for participating in the final exam: lab ≥ 5 \nConditions for promotion: Final grade ≥ 5",
+    "dates": "07.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc.prof.dr.eng. Anca Mărginean \nAssoc.prof.dr.eng. Emil-Ştefan Chifu \nApplications \nAssoc.prof.dr.eng. Emil-Ştefan Chifu \nAssist.drd.eng. Ana Rednic \n \nDate of approval in the department \n20.02.2024"
+}

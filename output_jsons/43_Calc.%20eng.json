@@ -1,0 +1,53 @@
+{
+    "file_name": "43_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "43.",
+    "course_name": "Practical work in the domain of study",
+    "lecturers": [
+        {
+            "email": "Tiberiu.Marita@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Tiberiu Marita - Tiberiu.Marita@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nV",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n15 of which: Course \n- \nSeminars \n- \nLaboratory \n- \nProject \n15 \n3.2 Number of hours per semester \n90 of which: Course \n- \nSeminars \n- \nLaboratory \n- \nProject \n90 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n \n(b) Supplementary study in the library, online and in the field \n \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n \n(d) Tutoring \n \n(e) Exams and tests \n \n(f) Other activities: \n10 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n10 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "15 of which": "Course",
+        "90 of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nN/A \n4.2 Competence \nN/A",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nN/A",
+    "specific_competences": "6.1 Professional competences \nC2 Designing hardware, software and communication components (2 credits) \nC2.1 Describing the structure and functioning of computational, \ncommunication and software components and systems \nC2.2 Explaining the role, interaction and operation of hardware, software and \ncommunication components \n \nC3 Problems solving using specific Computer Science and Computer \n2/3 \n \nEngineering tools (2 credits) \nC3.1 Identifying classes of problems and solving methods that are specific to \ncomputing systems  \nC3.2 Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \n \nC5 Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (2 credits) \nC5.1 Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and computing system’s interaction with the environment and human \noperator \nC5.2 Using interdisciplinary knowledge for adapting an information system to \napplication domain requirements \nC5.3 Using fundamental principles and methods for security, reliability and \nusability assurance of computing systems  \nC5.4 Adequate utilization of quality, safety and security standards in \ninformation processing",
+    "cross_competences": "CT1 - Honorable, responsible, ethical behavior in the spirit of the law to ensure \nthe reputation of the profession \nCT2 Identifying, describing and conducting processes in the projects \nmanagement field, assuming different roles inside the team and clearly and \nconcisely describing, verbally or in writing, in Romanian and in an international \nlanguage, the results from the activity field. (2 credits)",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nApplication of fundamental and applied knowledge gained in the projects \ndevelopment within a specialized company or research team (theme set by the \nproject manager) \n7.2 Specific objectives \nAcquaintance of the students with the methodologies and technologies specific \nto the design and implementation activities and involve the students in \ncarrying out simple hardware / sofware / communications projects for \neducational purposes: \n- participation in training courses and activities organized by the company or \nthe research group to which the practice is carried out \n- analysis and documentation \n- the study and familiarization with the specific design and implementation \ntools \n- designing, implementing, testing and validating some simple projects / \nmodules with educational role",
+    "lectures_content": "Hours \nTeaching methods \nNotes \n- \n \n \n \nBibliography \n-",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \n• \nstudy and documentation \n• \nstudy of methodologies and / or technologies used \n• \nimplementation, testing and validation of some simple \ncomponents / modules for educational purposes \n• \ndocumentation of the implemented components \n \nN/A \n \nBibliography \nFor the project development, the draft bibliography is the one recommended by the project leader from the company \nor by the research team at which the implementation is performed and the one resulted in the documenting phase. \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului. \n \n3/3",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nN/A \nN/A \nN/A \nProject \nAttendance (min 100 h), activity,  tutor \nassessment \nOral colloquy. In the case that \nthe face to face examination is \nnot possible, the colloquy will be \norganized using specific e-\nlearning platforms (MS Teams, \nMoodle) \n100% \nMinimum standard of performance:  \nDevelopment of a hardware / software / communication engineering  project.",
+    "dates": "28.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nAssoc.prof.dr.eng. Tiberiu Marita \n \n \n \n \nApplications \n- \n \n \n \n \nDate of approval in the department"
+}

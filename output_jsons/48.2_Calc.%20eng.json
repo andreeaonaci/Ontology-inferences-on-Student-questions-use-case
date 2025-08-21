@@ -1,0 +1,60 @@
+{
+    "file_name": "48.2_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "48.2",
+    "course_name": "Translator design",
+    "lecturers": [
+        {
+            "email": "emil.chifu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil Şefan Chifu - emil.chifu@cs.utcluj.ro"
+        },
+        {
+            "email": "emil.chifu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil Şefan Chifu - emil.chifu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n25 \n(b) Supplementary study in the library, online and in the field \n15 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n27 \n(d) Tutoring \n10 \n(e) Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nFormal Languages and Translators, Computer Programming, Data Structures and \nAlgorithms \n4.2 Competence \n- Basic knowledge of programming and data structures (preferably in the C and \nJava languages) \n- Concepts of generative grammars and formal languages \n- To know the basic principles in the design of interpretors and translators for \nlanguages artificial \n- Basic knowledge of relational databases and web applications",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nComputers, specific software",
+    "specific_competences": "6.1 Professional competences \nC4 - Improving the performances of  the hardware, software and communication \nsystems (2 credits) \n2/5 \n \nC4.1 - Identifying and describing the defining elements of the performances of  the \nhardware, software and communication systems \nC4.2 - Explaining the interaction of the factors that determine the performances of  \nthe hardware, software and communication systems \nC4.3 - Applying the fundamental methods and principles for increasing the \nperformances of  the hardware, software and communication systems \nC4.4 - Choosing the criteria and evaluation methods of the performances of  the \nhardware, software and communication systems \nC4.5 - Developing professional solutions for hardware, software and \ncommunication systems based on performance optimization \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the integrity \nof hardware, software and communication systems (2 credits) \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, quality, security \nand the computing system’s interaction with the environment and the human \noperator \nC5.2 - Using interdisciplinary knowledge for adapting the computing system to the \nspecific requirements of the application field \nC5.3 - Using fundamental principles and methods for ensuring the security, the safety \nand ease of exploitation of the computing systems \nC5.4 - Proper utilization of the quality, safety and security standards in the field of \ninformation processing  \nC5.5 - Creating a project including the problem’s identification and analysis, its design \nand development, also proving an understanding of the basic quality requirements \nC6 - Designing intelligent systems (1 credit) \nC6.1 - Describing the components of intelligent systems \nC6.2 - Using domain-specific tools for explaining and understanding the \nfunctioning of intelligent systems \nC6.3 - Applying the fundamental methods and principles  \nfor specifying solutions for typical problems using intelligent systems \nC6.4 - Choosing the criteria and evaluation methods for the quality, performances \nand limitations of intelligent systems \nC6.5 - Developing and implementing professional projects for intelligent systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \n• \nTo know the phases of programming language translators: lexical analysis, \nsyntactic analysis, and code generation. \n• \nTo master the phases of Natural Language Processing and the BERT language \nmodels. \n7.2 Specific objectives \n• \nTo know the classes of languages for which efficient translators and \ninterpreters can be implemented. \n• \nTo know the rules for processing typical statements for interpreters. \n• \nBy using the Prolog language, to build DCG parsers for natural language. \n• \nTo implement in the NLTK toolkit different phases of natural language \nprocessing. \n• \nTo define, train and test natural language text classifiers, by using the \npretrained BERT language models.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nDescriptive tools: extended Backus-Naur form. \n2 \n- The main ideas with \nmultimedia \ntechniques \n \nRegular grammars and finite automata: finite automata, state \ndiagrams and regular expressions. \n2 \n \nContext-free grammars and pushdown auromata: examples. \n2 \n \n3/5 \n \nLexical analysis: modules and interfaces (decomposition of the \ngrammar, lexical analyzer interface), construction of the lexical \nanalyzer (state diagrams, reserved words method). \n2 \n- Details and \nexamples at the \nblackboard, in \ninteraction with the \nstudents \n- There are \nconsultation hours \n- Students are invited \nto collaborate in \nresearch projects \n \nLL parsers: the LL(1) parsing algorithm for extended BNF \ngrammars. \n2 \n \nLL parsers: computation of FIRST and FOLLOW sets. \n2 \n \nLL parsers: examples of recursive-descent applications. \n2 \n \nTheoretical results concerning the LL(k) and LR(k) grammars. \n2 \n \nLR parsers: LR(0) states, SLR(1) grammars. \n2 \n \nLR parsers: LALR(1) grammars. \n2 \n \nLR parsers: the LALR(1) algorithm. \n2 \n \nLR parsers: shift-reduce transitions, chain production elimination. \n2 \n \nLR parsers: LR table compression. \n2 \n \nBasic concepts of attribute grammars. \n2 \n \nBibliography \n1. W.M. Waite and G. Goos, Compiler Construction, Springer-Verlag, 1984. \n2. I.A. Leţia and E.Şt. Chifu, Limbaje formale şi translatoare, Ed. Casa cărţii de ştiinţă, 1998. \n3. A.V. Aho, R. Sethi, and J.D. Ullman, Compilers: Principles, Techniques and Tools, Addison-Wesley, 1986.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory  \nBuilding recursive-descent parsers from extended \nBNF grammars. \n2 \nBrief presentation at the blackboard \n(the teacher), implementing and testing \nexamples and exercises on the \ncomputer (the students) \n \nRecursive-descent (RD) applications: building \nabstract syntax trees (AST) for regular expressions. \n2 \n \nDR applications: code generator for an imperative \nlanguage, using AST as intermediate code. Lowering \nthe arithmetic expressions. \n2 \n \nCode generator for an imperative language, using \nAST as intermediate code. Lowering the loops and \nthe conditional statements. \n2 \n \nDefinite clause grammars (DCGs) for parsing natural \nlanguage. \n2 \n \nDCG: building parse trees and checking agreement. \n2 \n \nDCG: dealing with natural language ambiguity.  \nChecking agreement in the Romanian language. \n2 \n \nDCG: machine translation. \n2 \n \nThe NLTK toolkit: semantic analysis of natural \nlanguage with Lambda calculus. \n2 \n \nNLTK: subcategorization frames. \n2 \n \nNLTK: using the FrameNet lexical resourse, semantic \nrole labeling (SRL). \n2 \n \nNLTK: discourse representation structures (DRS), \nanaphora resolution. \n2 \n \nNLTK: Dependency grammars and dependency \nparsers. \n2 \n \nNLTK: the phases of a natural language processing \npipeline: lemmatizing, part of speech tagging, \n2 \n \n4/5 \n \nnamed entity recognition, using the WordNet lexical \nthesaurus. \nProject  \nNumerical encoding of natural language text: bag of \nwords (BoW), TF-IDF, and bag of n-grams. \n2 \nBrief presentation at the blackboard \n(the teacher), implementing and testing \nexamples and exercises on the \ncomputer (the students) \n \nSentiment analyzer (classifier) using Logistic \nRegression (LR). \n2 \n \nDocument categorization by using Logistic \nRegression: training and testing. \n2 \n \nText encoding by using Word to Vec (word2vec): \ndocument categorization. \n2 \n \nUsing the pretrained BERT language model: \nsentinent analyzer using Logistic Regression. \n2 \n \nUsing BERT: fine-tuning the pre-trained BERT \nvectors. \n2 \n \nUsing BERT: transfer learning for different \ndownstream tasks: summarization, machine \ntranslation, semantic role labelling (SRL). \n2 \n \nBibliography \n1. \nhttps://www.cs.utexas.edu/users/novak/lexpaper.htm \n2. \nOnline lab manual \n3. \nHugging Face https://huggingface.co/",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. W.M. Waite and G. Goos, Compiler Construction, Springer-Verlag, 1984. ",
+        "2. I.A. Leţia and E.Şt. Chifu, Limbaje formale şi translatoare, Ed. Casa cărţii de ştiinţă, 1998. ",
+        "3. A.V. Aho, R. Sethi, and J.D. Ullman, Compilers: Principles, Techniques and Tools, Addison-Wesley, 1986. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nLectures \n- Problem-solving skills \n- Attendance, Activity \n- Gradual evaluation during the lectures, based on a \ndialog with the students and their activity at the \nblackboard during the lectures \n- There are consultation hours before the exam, \nduring which bonuses for the final exam are granted \n- The final exam is a written exam \n44% \nLaboratory  \n- Problem-solving skills \n- Attendance, Activity \nLab works: \n- Gradual evaluation of the activity of students, at \neach lab meeting \n- Bonuses for the final exam are granted \nProject lab meetings: \n- Gradual evaluation of the activity of students, at \neach project lab meeting \n35% \n \n \n \n \n \n \n21% \nProject \nMinimum standard of performance: \nModelling typical engineering problems using the domain specific formal apparatus. \nGrade calculus: 35% lab + 21% project + 44% final exam \nConditions for participating in the final exam: Lab ≥ 5 \nConditions for promotion: grade ≥ 5 \n \n5/5",
+    "dates": "12.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse  \nAssoc. prof. dr. eng. Emil Ştefan Chifu \n \nApplications \nAssoc. prof. dr. eng. Emil Ştefan Chifu \n \n \n \nDate of approval in the department"
+}

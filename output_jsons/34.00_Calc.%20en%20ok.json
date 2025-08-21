@@ -1,0 +1,60 @@
+{
+    "file_name": "34.00_Calc.%20en%20ok.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "34.00",
+    "course_name": "Artificial intelligence",
+    "lecturers": [
+        {
+            "email": "Adrian.Groza@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Groza Adrian - Adrian.Groza@cs.utcluj.ro"
+        },
+        {
+            "email": "Adrian.Groza@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Groza Adrian - Adrian.Groza@cs.utcluj.ro"
+        },
+        {
+            "email": "Anca.Marginean@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Mărginean Anca - Anca.Marginean@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "5",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof \nwhich: \nCourse \n4 \nSeminars \nLaboratory \n4 \nProject \n3.2 Number of hours per \nsemester \n56 \nof \nwhich: \nCourse 28 Seminars \nLaboratory \n28 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n25 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n5 \n(e) Exams and tests \n9 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "which": "",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nLogic Programming, Functional Programming \n4.2 Competence \nElementary fundamentals of programming",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, Computer \n5.2. For the applications \nComputers with Linux, Specific Software",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC3 – Problems solving using specific Computer Science and Computer \nEngineering tools (1 credit) \n• \nC3.1 – Identification of classes of problems and the methods to solve \nthem characteristic of information systems \n• \nC3.2 – Usage of interdisciplinary knowledge, patterns of solutions and \ntools, experimentation and interpretation of their results  \n• \nC3.3 – Aplication of solution patterns using engineering tools and \nmethods  \n• \nC3.4 – Comparative evaluation, including experiments, of alternative \nsolutions, to optimize performance \n• \nC3.5 – Development and implementation of computational solutions \nfor concrete problems \n  C5 – Designing, managing the lifetime cycle, integrating and ensuring the  \n   integrity of hardware, software and communication systems (1 credit) \n• \nC5.1 – Stating the criteria relevant to quality, security and system \ninteraction with the environment and human operator \n• \nC5.2 – Usage of interdisciplinary knowledge for the adaptation \nof the informatic system to the requirements of the application \ndomain \n• \nC5.3 – Using fundamental principles and methods for ensuring the \nsecurity, the safety and ease of exploitation of the computing systems \n• \nC5.4 – Adequate utilization of quality, safety and security standards in \ninformation processing \n• \nC5.5 – Realization of a project including problem identification and \nanalysis, design and development, while proving the understanding of \nthe basic quality needs and requirements \n  C6 – Designing intelligent systems (2 credits) \n• \nC6.1 – Describing the intelligent systems’ components \n• \nC6.2 – Using domain-specific tools for explaining the operation of \nintelligent systems \n• \nC6.3 – Applying the main methods and principles for specifying solutions \nfor typical problems using intelligent systems \n• \nC6.4 – Choosing criteria and methods for the evaluation of quality, \nperformances and limitations of information systems \n• \nC6.5 – Developing and implementing professional projects for \nintelligent systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge of representation and reasoning of fundamental problems of \nartificial intelligence \n7.2 Specific objectives \nFundamental search methods, Usage of first-order logic and description logics, \nBasic planning representation and solving methods",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. \n2 \nSlides, Algorithms, \nQuality of solutions, \nExceptions, \nLimits in the   \nrepresentation of the \nreal world, \nonsite \nIntelligent Agents: behavior, environments, structure . \n2 \nSolving Problems by Searching: uninformed, searching with partial \ninformation. \n2 \nInformed Search Methods and Exploration: heuristics, local search \nalgorithms and optimization problems, local search in continuous \nspaces. \n2 \nConstraint Satisfaction Problems: backtracking, local search. \n2 \nAdversarial Search: alpha-beta pruning, imperfect, real-time \ndecisions, games that include an element of chance. \n2 \n3/4 \n \nLogical Agents: knowledge-based agents, propositional logic, \neffective propositional inference. \n2 \nFirst-Order Logic: syntax and semantics, using first-order logic, \nknowledge engineering in first-order logic \n2 \nInference in First-Order Logic: unification and lifting, forward \nchaining, backward chaining, resolution \n2 \nPlanning: the planning problem, planning with state-space search, \npartial-order planning, planning graphs, planning with propositional \nlogic \n2 \nDescription Logics: basic notions in DLs, syntacs and semantics, basic \nreasoning problems, inverse roles, number restriction \n2 \nBDI Agents: goals, events, plans, triggering events, context, body, \ninterpreter, features, scenarios \n2 \nHierarchical Planning in BDI Agents: HTN planning, operational \nsemantics, planning for declarative goals \n2 \nDebugging BDI Agent Programs \n2 \nBibliography \n1. \nArtificial Intelligence: A Modern Approach: Russell, Norvig, Prentice Hall, 2002 \n2. \nBasic Description Logics: Baader, Nutt, CUP, 2003",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction to the documentation for the assignment \n2 \nPlatform, \nDocumentation, \nTesting, Examples, \nNew examples \nonsite \nStudying the documentation for the assignment \n2 \nStudying the design of the tool \n2 \nPracticing the exercises provided in the archive \n2 \nUnderstanding the main parts of the software \n2 \nRunning the system by tracing at high level \n2 \nMastering the running of the system and the examples provided \n2 \nConceptual design of new examples \n2 \nCode for the new examples \n2 \nTesting and debugging the new cases \n2 \nMeasuring the performance of the system \n2 \nDocumenting the new scenarios \n2 \nComparison of the differences between the cases developed and \nthose provided \n2 \nFinal evaluation of the exercises developed \n2 \nBibliography \nVarious Artificial Intelligence Tools from the WWW \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nProblems and theoretical concepts \nWritten exam, onsite \n75% \nSeminar \n - \n - \n - \nLaboratory \nUsage of specific tools on the examples \ndeveloped and tested by the students \nEvaluation in \nthe laboratory \nonsite \n25% \nProject \n - \n - \n - \n4/4 \n \nMinimum standard of performance: \nRepresentation of knowledge and its use in solving specific problems using specific tools \nGrade calculus: 25% laboratory + 75% final exam \nConditions for participating in the final exam: Laboratory ≥ 5 \nConditions for promotion: grade ≥ 5",
+    "dates": "03.06.2024 \n Responsible \n Title First name Last name \n Signature \nCourse \nProf.dr.eng. Groza Adrian \nApplications \nProf.dr.eng. Adrian Groza \nAssoc.prof.dr.eng. Anca Mărginean \n \n \nDate of approval in the department \n20.02.2024"
+}

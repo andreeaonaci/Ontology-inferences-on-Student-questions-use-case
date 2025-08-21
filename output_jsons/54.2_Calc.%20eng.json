@@ -1,0 +1,65 @@
+{
+    "file_name": "54.2_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "54.2",
+    "course_name": "Parallel Programming",
+    "lecturers": [
+        {
+            "email": "alin.suciu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Alin Suciu - alin.suciu@cs.utcluj.ro"
+        },
+        {
+            "email": "alin.suciu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Alin Suciu - alin.suciu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "8",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n1 \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n70 of which: Course \n28 Seminars 14 \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n28 \n(b) Supplementary study in the library, online and in the field \n22 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n26 \n(d) Tutoring \n0 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming (C), OO Programming (Java/C#), Logic Programming \n(Prolog), Operating Systems \n4.2 Competence \nAll competences related to the above disciplines",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, Projector, Computer, Online platforms \n5.2. For the applications \nMulticore computers, Specific Software, Online platforms",
+    "specific_competences": "6.1 Professional competences \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools (1 credit) \nC3.1 Identifying classes of problems and solving methods that are specific to \ncomputing systems \nC3.2 Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \nC3.3 Applying solution patterns using specific engineering tools and mehods \n2/4 \nC3.4 Comparatively and experimentaly evaluation of the alternative solutions \nfor performance optimization \nC3.5 Developing and implementing informatic solutions for concrete problems \nC5 -Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (1 credit) \nC5.1 Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and computing system’s interaction with the environment and human \noperator \nC5.2 Using interdisciplinary knowledge for adapting the computing system to \nthe specific requirements of the application field \nC5.3 Using fundamental principles and methods for security, reliability and \nusability assurance of computing systems \nC5.4 Adequate utilization of quality, safety and security standards in \ninformation processing \nC5.5 Creating a project including the problem’s identification and analysis, its \ndesign and development, also proving an understanding of the basic quality \nrequirements \nC6 - Designing intelligent systems (2 credits) \nC6.1 Describing the components of intelligent systems \nC6.2 Using domain-specific tools for explaining and understanding the \nfunctioning of intelligent systems \nC6.3 Applying the fundamental methods and principles for specifying solutions \nfor typical problems using intelligent \nC6.4 Choosing the criteria and evaluation methods for the quality, \nperformances and limitations of intelligent systems \nC6.5 Developing and implementing professional projects for intelligent systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained)\n7.1 General objective \nDeveloping the ability to identify parallelism in a given problem, and to take \nadvantage of this parallelism using various methods and technologies for \nparallel programming \n7.2 Specific objectives \n\nUnderstanding the performance parameters of parallel algorithms\n\nAbility to implement parallel algorithms using multithreading technologies\n(in C, Java, C#, Prolog, OpenMP)\n\nAbility to implement parallel algorithms based on the VSM model (Linda)\n\nAbility to implement parallel algorithms based on message passing (PVM,\nMPI)\n\nBasic knowledge of the cutting edge developments in the field (Quantum\nComputing, DNA Computing)",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction, Types of Parallelism, Classification, Applications \n2 \nLectures using \nblackboard and \nprojector, interactive \ndiscussions. \nParallel Algorithms, Performance Parameters, Amdahl’s Law, \nGustafson’s Law \n2 \nProcesses (C/UNIX), Communication, Synchronization \n2 \nThreads (Java, C#, Prolog), Communication, Synchronization \n2 \nOpenMP (1) \n2 \nOpenMP (2) \n2 \nOpenMP (3) \n2 \nCryptography and Cryptanalysis concepts \n2 \nCryptography and Cryptanalysis concepts \n2 \nCryptography and Cryptanalysis concepts \n2 \nCryptography and Cryptanalysis concepts \n2 \n3/4 \nCryptography and Cryptanalysis concepts \n2 \nCryptography and Cryptanalysis concepts \n2 \nCryptography and Cryptanalysis concepts \n2 \nBibliography \n1.\nPeter Pacheco, An Introduction to Parallel Programming, Morgan Kaufmann, 2011.\n2.\nBarbara Chapman, Gabriele Jost and Ruud van der Pas, Using OpenMP - Portable Shared Memory Parallel\nProgramming, MIT Press, 2007 (online).\n3.\nI. Foster, Designing and Building Parallel Programs, Addison Wesley, 1995 (online).\n4.\nL. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nImperative Programming in C – review, Solving highly parallelizable \nproblems \n2 \nPractical laboratory \nworks / programming \nexercises using \nspecific software \ntools\nLogic Programming in Prolog – review, Solving highly parallelizable \nproblems \n2 \nProcesses (C/UNIX) \n2 \nThreads (C) \n2 \nThreads (Java, C#) \n2 \nThreads (Prolog) \n2 \nProgramming in OpenMP \n2 \nProgramming in OpenMP \n2 \nProgramming in OpenMP \n2 \nCryptographic Algorithms \n2 \nCryptographic Algorithms \n2 \nCryptographic Algorithms \n2 \nCryptographic Algorithms \n2 \nFinal Evaluation \n2 \nBibliography \n1.\nPeter Pacheco, An Introduction to Parallel Programming, Morgan Kaufmann, 2011.\n2.\nBarbara Chapman, Gabriele Jost and Ruud van der Pas, Using OpenMP - Portable Shared Memory Parallel\nProgramming, MIT Press, 2007 (online).\n3.\nI. Foster, Designing and Building Parallel Programs, Addison Wesley, 1995 (online).\n4.\nL. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994.\n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained)",
+        "8. Contents",
+        "1.\nPeter Pacheco, An Introduction to Parallel Programming, Morgan Kaufmann, 2011.",
+        "2.\nBarbara Chapman, Gabriele Jost and Ruud van der Pas, Using OpenMP - Portable Shared Memory Parallel",
+        "3.\nI. Foster, Designing and Building Parallel Programs, Addison Wesley, 1995 (online).",
+        "4.\nL. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994.",
+        "1.\nPeter Pacheco, An Introduction to Parallel Programming, Morgan Kaufmann, 2011.",
+        "2.\nBarbara Chapman, Gabriele Jost and Ruud van der Pas, Using OpenMP - Portable Shared Memory Parallel",
+        "3.\nI. Foster, Designing and Building Parallel Programs, Addison Wesley, 1995 (online).",
+        "4.\nL. Sterling, E. Shapiro, The Art of Prolog, MIT Press, 1994.",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional",
+        "10. Evaluation"
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nKnowledge assimilated from the course \nmaterial, interactivity during lectures. \nAbility to solve domain specific problems \nWritten and/or online exam \nusing online platforms \n(E) \n50% \nSeminar \nAbility to solve domain specific problems \nWritten test and/or Seminar \nhomeworks sent/ received \n(S) \n20% \nLaboratory \nAbility to solve problem using parallel \nprogramming techniques and technologies \nWritten \ntest \nand/or \nLaboratory homeworks sent/ \nreceived \n(L) \n30% \nProject \nThe content of the course is aligned to the latest developments in the field and responds to both the development in \nthe multicore / other parallel hardware technologies and the requirements coming from the industry. \n4/4 \n \nMinimal performance requirements: E ≥ 50% ; L ≥ 50% \nFinal Grade: N = 0.5*E + 0.2*S + 0.3*L",
+    "dates": "23.05.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \nProf. dr. eng. Alin Suciu \nApplications \nProf. dr. eng. Alin Suciu \n \nDate of approval in the department"
+}

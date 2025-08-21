@@ -1,0 +1,52 @@
+Prefix: :
+Prefix: xsd: <http://www.w3.org/2001/XMLSchema#>
+
+Class: Course
+Class: Department
+Class: Faculty
+Class: Professor
+Class: Lecture
+Class: Lab
+Class: Exam
+Class: Assessment
+Class: Project
+
+Individual: course_{0}
+  Types: Course
+  Facts:
+    courseCode "{0}"^^xsd:string,
+    courseName "{1}"^^xsd:string,
+    credits {2}^^xsd:integer,
+    belongsTo department_{3},
+    hasLecture lecture_{7},
+    hasLab lab_{8},
+    hasExam exam_{9},
+    hasPrerequisite course_{10}
+
+Individual: department_{3}
+  Types: Department
+  Facts:
+    partOf faculty_{4}
+
+Individual: faculty_{4}
+  Types: Faculty
+
+Individual: professor_{5}
+  Types: Professor
+  Facts:
+    professorEmail "{6}"^^xsd:string,
+    teaches course_{0}
+
+Individual: lecture_{7}
+  Types: Lecture
+  Facts:
+    topic "{7}"^^xsd:string
+
+Individual: lab_{8}
+  Types: Lab
+
+Individual: exam_{9}
+  Types: Exam
+
+Individual: course_{10}
+  Types: Course

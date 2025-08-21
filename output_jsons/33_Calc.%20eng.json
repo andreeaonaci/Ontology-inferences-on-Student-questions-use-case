@@ -1,0 +1,62 @@
+{
+    "file_name": "33_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "33.",
+    "course_name": "Software engineering",
+    "lecturers": [
+        {
+            "email": "Eneia.Todoran@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Eneia Todoran - Eneia.Todoran@cs.utcluj.ro"
+        },
+        {
+            "email": "Paulina.Mitrea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. Mitrea Paulina - Paulina.Mitrea@cs.utcluj.ro,"
+        },
+        {
+            "email": "Delia.Mitrea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Mitrea Delia - Delia.Mitrea@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "5",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which Course \n2 \nSeminars\nLaboratory \n1 \nProject \n1 \n3.2 Number of hours per \nsemester \n56 \nof which Course 28 \nSeminars\nLaboratory \n14 \nProject \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n17 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n17 \n(d) Tutoring \n5 \n(e) Exams and tests \n10 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nObject Oriented Programming, Programming Techniques \n4.2 Competence \nCompetences acquired in the above disciplines",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard / whiteboard, internet, projector, computer \n5.2. For the applications \nComputers, internet, specific software",
+    "specific_competences": "6.1 Professional competences \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools (2 credits) \nC3.1 - Identifying classes of problems and solving methods that are specific to \ncomputing systems \nC3.2 - Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \nC3.3 - Applying solution patterns using specific engineering tools and mehods \nC3.4 - Comparatively and experimentaly evaluation of the alternative solutions \n2/4 \n \nfor performance optimization \nC3.5 - Developing and implementing informatic solutions for concrete \nproblems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nThe overall objective of discipline consists in the study and application of \nsystematic, disciplined and quantifiable approaches in software systems \ndevelopment \n7.2 Specific objectives \n• \nStudy and application of software development processes \n• \nUnderstanding the specific activities of software engineering \n• \nKnowledge of software engineering models \n• \nKnowledge of specific tools that can assist software engineers in the \nspecification, design and validation process \n• \nKnowledge of methods for software modeling and performance analysis \n• \nApplication of processes, methods and tools in small to medium-sized \nsoftware projects",
+    "lectures_content": "Hours Teaching methods \nNotes \nIntroduction and overview of the course \n2 \nSoftware development paradigms: basic (‘waterfall’, prototyping, \n2 \nreusable components, formal methods) and evolutionary paradigms \n(incremental development, spiral model, concurrent engineering) \nModern software processes: the unified software development \n2 \nprocess, agile methods and extreme programming \nBasic software engineering activities (specification, development, \n2 \nvalidation, evolution): concepts and principles \nDeveloping requirements: domain analysis, techniques for gathering \n2 \nrequirements, capturing requirements as use cases \nFormal specification: formal modeling and analysis, introduction to \n2 \nprobabilistic model checking \nTools in support of formal methods: PRISM probabilistic model \n2 \nchecker, software performance modeling and analysis. \nModeling with classes: UML class and object diagrams, semantics of \n2 \nPowerPoint \nUML class diagrams, the process of developing class diagrams, \npresentations, \nimplementing class diagrams in Java \nexamples, questions, \nUsing Design Patterns (Abstraction-Occurrence, Composite, \n2 \ndiscussion \nObserver, Delegation, Adapter, Façade, Proxy, etc) \nModeling software behavior: UML interaction diagrams (sequence \n2 \nand communication diagrams), UML state diagrams \nArchitecting and designing software: design principles (increase \n2 \ncohesion, reduce coupling), architectural patterns (Multi-Layer, Pipe- \nand-Filter, etc.) \nTesting and inspecting to ensure high quality: testing techniques \n2 \n(equivalence partitioning, path testing), integration testing strategies \n(top-down, bottom-up, scenario-based), inspections \nUse case driven development: use case specifications, analysis, \n2 \ndesign and implementation to realize the use cases, testing the use \ncases \nProgram specification and verification: well-founded induction, pre- \n2 \nand post-conditions, declarative prototyping \n3/4 \n \nSoftware Engineering is a well-established discipline in Computer Science and Information Technology. In this course, \nstudents acquire basic knowledge related to software development (paradigms, methods and tools) and learn to apply \nsystematic and quantifiable approaches in the development of software systems. Course content has been developed \nbased on interaction with specialists in Software Engineering from Romania, Europe (UK, Greece), US and Canada and \nhas been rated by Romanian government agencies (CNEAA and ARACIS). \n \nand Java (2nd edition), McGraw-Hill, 2005. http://www.lloseng.com. \n3. \nA. Fox, D. Patterson, Engineering Software as a Service: An Agile Approach Using Cloud Computing (1st and 2nd \neditions), Strawberry Canyon (2013, 2021). \n4. \nE. Gamma, R. Helm, R. Johnson, J. Vlissides, Design Patterns: Elements of Reusable Object-Oriented Software, \nAddison-Wesley, 1994. \n5. \nE.M. Clarke, T.A. Henzinger, H. Veith, R. Bloem, editors, Handbook of Model Checking, Springer, 2018. \n6. \nM. Odersky, L. Spoon, B. Venners, Programming in Scala, (3rd, 4th editions), Artima (2016, 2020). \n7. \nE.N. Todoran. Inginerie software: studii in prototipizare si specificare formala. Mediamira, Cluj-Napoca, 2006.",
+    "applications_content": "– Laboratory \nHours Teaching methods \nNotes \nOCSF – an object client-server framework for reuse oriented \ndevelopment \n2 \nSimple Chat - an instant messaging system based on OCSF (1) \n2 \nSimple Chat - an instant messaging system based on OCSF (2) \n2 \nUsing software modeling CASE tools: UML use case, class, \ninteraction, state, component and deployment diagrams \n2 \nUsing CASE tools for software performance modeling and analysis: \nPRISM model checker \n2 \nUsing Design Patterns \n2 \nTest cases design, using Junit \n2 \nThe project class attempts to simulate various aspects of the real \nworld of software engineering. The students define the problem to \nbe solved and the scope of the project under the supervision of the \nteaching assistant. Working alone is permitted, but they are \nencouraged to work in teams. The students employ the paradigms \nand the software development methods that are presented in the \ntaught course, e.g., following the SaaS (Software as a Service) model. \nThey are expected to deliver three iterations of the project with \npredefined deadlines. For a traditional ‘waterfall’ project the \ndeadlines correspond to requirements specification, design, and the \nfinal deliverable. The project will be delivered in week 13. \n \n \n \n \n14 \nBibliography \n1. \nT. Lethbridge, R. Laganiere. Object-Oriented Software Engineering: Practical Software Development using \nUML and Java (2nd edition). McGraw-Hill, 2005. http://www.lloseng.com. \n2. \nE. Gamma, R. Helm, R. Johnson, J. Vlissides, Design Patterns: Elements of Reusable Object-Oriented Software, \nAddison-Wesley, 1994. \n3. \nPRISM manual, 2023. http://www.prismmodelchecker.org/manual/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "2005. http://www.lloseng.com. ",
+        "2005. http://www.lloseng.com. ",
+        "2023. http://www.prismmodelchecker.org/manual/ ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nProblem solving skills \nWritten exam \n75% \nSeminar \n- \nLaboratory \nSoftware design and validation skills \nLaboratory colloquium, \n5% \nBibliography \n1. \nI. Sommerville. Software Engineering (6th, 7th, 8th, 9th, 10th editions), Addison Wesley (2001, 2004, 2006, 2010, \n2016). \n2. \nT. Lethbridge, R. Laganiere. Object-Oriented Software Engineering: Practical Software Development using UML \n4/4 \n \nProject \nProject assessment \n20% \nMinimum standard of performance: \nDevelopment of a medium size software project using the skills taught in the Software Engineering course. \nGrade calculus: 5% laboratory + 20% project + 35% final exam",
+    "dates": "12.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nProf. dr. eng. Eneia Todoran \nApplications \nAssoc. prof. dr. Paulina Mitrea \nAssoc. prof. dr. eng. Delia Mitrea \n \nDate of approval in the department"
+}

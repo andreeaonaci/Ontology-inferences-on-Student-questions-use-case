@@ -1,0 +1,526 @@
+@prefix ex: <http://utcn.ro/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Assessment a rdfs:Class .
+
+ex:Course a rdfs:Class .
+
+ex:Department a rdfs:Class .
+
+ex:Exam a ex:Assessment,
+        rdfs:Class .
+
+ex:Faculty a rdfs:Class .
+
+ex:Lab a rdfs:Class .
+
+ex:Lecture a rdfs:Class .
+
+ex:Professor a rdfs:Class .
+
+ex:Project a rdfs:Class .
+
+ex:Assoc._prof._dr._eng._Raluca_Brehar a ex:Professor ;
+    ex:professorEmail "Ion.GIOSAN@cs.utcluj.ro" ;
+    ex:teaches ex:Pattern_Recognition_Systems .
+
+ex:Assoc._prof._eng._Ion___Giosan a ex:Professor ;
+    ex:professorEmail "Raluca.Brehar@cs.utcluj.ro" ;
+    ex:teaches ex:Pattern_Recognition_Systems .
+
+ex:Lect._dr._eng._Andra_Petrovai a ex:Professor ;
+    ex:professorEmail "Andra.PETROVAI@cs.utcluj.ro" ;
+    ex:teaches ex:Pattern_Recognition_Systems .
+
+ex:Prof._dr._eng._Florin_Oniga a ex:Professor ;
+    ex:professorEmail "Florin.Oniga@cs.utcluj.ro" ;
+    ex:teaches ex:Pattern_Recognition_Systems .
+
+ex:Prof._dr._eng._Sergiu_Nedevschi a ex:Professor ;
+    ex:professorEmail "Sergiu.Nedevschi@cs.utcluj.ro" ;
+    ex:teaches ex:Pattern_Recognition_Systems .
+
+ex:Computer_Science a ex:Department ;
+    ex:partOf ex:Faculty_of_Automation_and_Computer_Science .
+
+ex:Faculty_of_Automation_and_Computer_Science a ex:Faculty .
+
+ex:Image_Processing a ex:Course .
+
+ex:Lab_1 a ex:Lab ;
+    ex:topic "– Seminars/Laboratory/Project"^^xsd:string .
+
+ex:Lab_10 a ex:Lab ;
+    ex:topic "multimedia tools."^^xsd:string .
+
+ex:Lab_11 a ex:Lab ;
+    ex:topic "Experiments and"^^xsd:string .
+
+ex:Lab_12 a ex:Lab ;
+    ex:topic "implementation using"^^xsd:string .
+
+ex:Lab_13 a ex:Lab ;
+    ex:topic "specific software tools"^^xsd:string .
+
+ex:Lab_14 a ex:Lab ;
+    ex:topic "(MS Visual Studio,"^^xsd:string .
+
+ex:Lab_15 a ex:Lab ;
+    ex:topic "OpenCV, Python)"^^xsd:string .
+
+ex:Lab_17 a ex:Lab ;
+    ex:topic "Evaluation of the"^^xsd:string .
+
+ex:Lab_18 a ex:Lab ;
+    ex:topic "design and"^^xsd:string .
+
+ex:Lab_19 a ex:Lab ;
+    ex:topic "implementation"^^xsd:string .
+
+ex:Lab_2 a ex:Lab ;
+    ex:topic "Hours"^^xsd:string .
+
+ex:Lab_20 a ex:Lab ;
+    ex:topic "phases."^^xsd:string .
+
+ex:Lab_23 a ex:Lab ;
+    ex:topic "Least Mean Squares Line Fitting"^^xsd:string .
+
+ex:Lab_24 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_25 a ex:Lab ;
+    ex:topic "RANSAC – fitting a line to a set of points"^^xsd:string .
+
+ex:Lab_26 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_27 a ex:Lab ;
+    ex:topic "Hough Transform for line detection"^^xsd:string .
+
+ex:Lab_28 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_29 a ex:Lab ;
+    ex:topic "Distance Transform (DT). Pattern Matching using DT"^^xsd:string .
+
+ex:Lab_3 a ex:Lab ;
+    ex:topic "Teaching methods"^^xsd:string .
+
+ex:Lab_30 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_31 a ex:Lab ;
+    ex:topic "Statistical analysis of data"^^xsd:string .
+
+ex:Lab_32 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_33 a ex:Lab ;
+    ex:topic "Principal Component Analysis"^^xsd:string .
+
+ex:Lab_34 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_35 a ex:Lab ;
+    ex:topic "K-means Clustering"^^xsd:string .
+
+ex:Lab_36 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_37 a ex:Lab ;
+    ex:topic "K-Nearest Neighbor Classifier"^^xsd:string .
+
+ex:Lab_38 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_39 a ex:Lab ;
+    ex:topic "Naïve Bayes Classifier: Simple Digit Recognition Application"^^xsd:string .
+
+ex:Lab_4 a ex:Lab ;
+    ex:topic "Notes"^^xsd:string .
+
+ex:Lab_40 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_41 a ex:Lab ;
+    ex:topic "Linear classifiers. Perceptron algorithm"^^xsd:string .
+
+ex:Lab_42 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_43 a ex:Lab ;
+    ex:topic "Support Vector Machine"^^xsd:string .
+
+ex:Lab_44 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_45 a ex:Lab ;
+    ex:topic "Adabost with Decision Stumps"^^xsd:string .
+
+ex:Lab_46 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_47 a ex:Lab ;
+    ex:topic "Lab Assessment"^^xsd:string .
+
+ex:Lab_48 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_5 a ex:Lab ;
+    ex:topic "Laboratory"^^xsd:string .
+
+ex:Lab_50 a ex:Lab ;
+    ex:topic "Topic assignment (week 1, 2)"^^xsd:string .
+
+ex:Lab_51 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_52 a ex:Lab ;
+    ex:topic "Analyzes, specification and design (week 3,4)"^^xsd:string .
+
+ex:Lab_53 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_54 a ex:Lab ;
+    ex:topic "Presentation of the approach (week 5,6)"^^xsd:string .
+
+ex:Lab_55 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_56 a ex:Lab ;
+    ex:topic "Implementation (week 6,7,8,9,10); Intermediate pres. (week 9,10)"^^xsd:string .
+
+ex:Lab_57 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_58 a ex:Lab ;
+    ex:topic "Evaluation and optimization (week 11,12)"^^xsd:string .
+
+ex:Lab_59 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_6 a ex:Lab ;
+    ex:topic "Introduction"^^xsd:string .
+
+ex:Lab_60 a ex:Lab ;
+    ex:topic "Report elaboration (week 12,13)"^^xsd:string .
+
+ex:Lab_61 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_62 a ex:Lab ;
+    ex:topic "Final Presentation (week 13,14)"^^xsd:string .
+
+ex:Lab_63 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_64 a ex:Lab ;
+    ex:topic "Bibliography"^^xsd:string .
+
+ex:Lab_65 a ex:Lab ;
+    ex:topic "1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001."^^xsd:string .
+
+ex:Lab_66 a ex:Lab ;
+    ex:topic "2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006"^^xsd:string .
+
+ex:Lab_67 a ex:Lab ;
+    ex:topic "3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012"^^xsd:string .
+
+ex:Lab_68 a ex:Lab ;
+    ex:topic "4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022"^^xsd:string .
+
+ex:Lab_69 a ex:Lab ;
+    ex:topic "5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023"^^xsd:string .
+
+ex:Lab_7 a ex:Lab ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lab_70 a ex:Lab ;
+    ex:topic "6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/SRF/"^^xsd:string .
+
+ex:Lab_71 a ex:Lab ;
+    ex:topic "7. S.Nedevschi, & all, Pattern Recognition Systems - Laboratory Works, UT Press, 2023."^^xsd:string .
+
+ex:Lab_72 a ex:Lab ;
+    ex:topic "*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului."^^xsd:string .
+
+ex:Lab_8 a ex:Lab ;
+    ex:topic "Presentation using"^^xsd:string .
+
+ex:Lab_9 a ex:Lab ;
+    ex:topic "the blackboard and"^^xsd:string .
+
+ex:Lecture_1 a ex:Lecture ;
+    ex:topic "Hours"^^xsd:string .
+
+ex:Lecture_10 a ex:Lecture ;
+    ex:topic "multimedia tools,"^^xsd:string .
+
+ex:Lecture_11 a ex:Lecture ;
+    ex:topic "consultations,"^^xsd:string .
+
+ex:Lecture_12 a ex:Lecture ;
+    ex:topic "involving students in"^^xsd:string .
+
+ex:Lecture_13 a ex:Lecture ;
+    ex:topic "research and"^^xsd:string .
+
+ex:Lecture_15 a ex:Lecture ;
+    ex:topic "Probability and Linear Algebra Review"^^xsd:string .
+
+ex:Lecture_16 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_17 a ex:Lecture ;
+    ex:topic "Bayesian Decision Theory 1"^^xsd:string .
+
+ex:Lecture_18 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_19 a ex:Lecture ;
+    ex:topic "Bayesian Decision Theory 2"^^xsd:string .
+
+ex:Lecture_2 a ex:Lecture ;
+    ex:topic "Teaching methods"^^xsd:string .
+
+ex:Lecture_20 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_21 a ex:Lecture ;
+    ex:topic "Parametric Methods for Density Estimation"^^xsd:string .
+
+ex:Lecture_22 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_23 a ex:Lecture ;
+    ex:topic "Nonparametric Methods for Density Estimation"^^xsd:string .
+
+ex:Lecture_24 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_25 a ex:Lecture ;
+    ex:topic "Linear Discriminant Functions; Perceptron"^^xsd:string .
+
+ex:Lecture_26 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_27 a ex:Lecture ;
+    ex:topic "3/4"^^xsd:string .
+
+ex:Lecture_29 a ex:Lecture ;
+    ex:topic "Kernel Methods and Support Vector Machines"^^xsd:string .
+
+ex:Lecture_3 a ex:Lecture ;
+    ex:topic "Notes"^^xsd:string .
+
+ex:Lecture_30 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_31 a ex:Lecture ;
+    ex:topic "development"^^xsd:string .
+
+ex:Lecture_32 a ex:Lecture ;
+    ex:topic "activities."^^xsd:string .
+
+ex:Lecture_34 a ex:Lecture ;
+    ex:topic "Clustering and dimensionality reduction"^^xsd:string .
+
+ex:Lecture_35 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_36 a ex:Lecture ;
+    ex:topic "Ensemble Methods"^^xsd:string .
+
+ex:Lecture_37 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_38 a ex:Lecture ;
+    ex:topic "Image Classification Pipeline"^^xsd:string .
+
+ex:Lecture_39 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_4 a ex:Lecture ;
+    ex:topic "Introduction"^^xsd:string .
+
+ex:Lecture_40 a ex:Lecture ;
+    ex:topic "Loss Functions and Optimization"^^xsd:string .
+
+ex:Lecture_41 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_42 a ex:Lecture ;
+    ex:topic "Back Propagation and Neural Networks"^^xsd:string .
+
+ex:Lecture_43 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_44 a ex:Lecture ;
+    ex:topic "Convolutional Neural Networks"^^xsd:string .
+
+ex:Lecture_45 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_46 a ex:Lecture ;
+    ex:topic "Bibliography"^^xsd:string .
+
+ex:Lecture_47 a ex:Lecture ;
+    ex:topic "1. Richard O. Duda, Peter E. Hart , David G . Stork, \"Pattern Clasification\", John Wiley and Sons, 2001."^^xsd:string .
+
+ex:Lecture_48 a ex:Lecture ;
+    ex:topic "2. C.M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2006"^^xsd:string .
+
+ex:Lecture_49 a ex:Lecture ;
+    ex:topic "3. K. Murphy, “Machine Learning: A Probabilistic Perspective”, The MIT Press, 2012"^^xsd:string .
+
+ex:Lecture_5 a ex:Lecture ;
+    ex:topic "2"^^xsd:string .
+
+ex:Lecture_50 a ex:Lecture ;
+    ex:topic "4. K. Murphy, “Probabilistic Machine Learning: An Introduction, The MIT Press, 2022"^^xsd:string .
+
+ex:Lecture_51 a ex:Lecture ;
+    ex:topic "5. Convolutional Neural Networks for Visual Recognition, http://cs231n.stanford.edu, 2023"^^xsd:string .
+
+ex:Lecture_52 a ex:Lecture ;
+    ex:topic "6. S. Nedevschi, \"Lecture Notes\", ftp.utcluj.ro/pub/users/nedevschi/PRS/"^^xsd:string .
+
+ex:Lecture_6 a ex:Lecture ;
+    ex:topic "Interactive teaching,"^^xsd:string .
+
+ex:Lecture_7 a ex:Lecture ;
+    ex:topic "using oral"^^xsd:string .
+
+ex:Lecture_8 a ex:Lecture ;
+    ex:topic "presentations"^^xsd:string .
+
+ex:Lecture_9 a ex:Lecture ;
+    ex:topic "supported by"^^xsd:string .
+
+ex:Pattern_Recognition_Systems a ex:Course ;
+    ex:belongsTo ex:Computer_Science ;
+    ex:courseCode "48.10"^^xsd:string ;
+    ex:courseName "Pattern Recognition Systems"^^xsd:string ;
+    ex:credits 6 ;
+    ex:hasExam ex:Exam ;
+    ex:hasLab ex:Lab_1,
+        ex:Lab_10,
+        ex:Lab_11,
+        ex:Lab_12,
+        ex:Lab_13,
+        ex:Lab_14,
+        ex:Lab_15,
+        ex:Lab_17,
+        ex:Lab_18,
+        ex:Lab_19,
+        ex:Lab_2,
+        ex:Lab_20,
+        ex:Lab_23,
+        ex:Lab_24,
+        ex:Lab_25,
+        ex:Lab_26,
+        ex:Lab_27,
+        ex:Lab_28,
+        ex:Lab_29,
+        ex:Lab_3,
+        ex:Lab_30,
+        ex:Lab_31,
+        ex:Lab_32,
+        ex:Lab_33,
+        ex:Lab_34,
+        ex:Lab_35,
+        ex:Lab_36,
+        ex:Lab_37,
+        ex:Lab_38,
+        ex:Lab_39,
+        ex:Lab_4,
+        ex:Lab_40,
+        ex:Lab_41,
+        ex:Lab_42,
+        ex:Lab_43,
+        ex:Lab_44,
+        ex:Lab_45,
+        ex:Lab_46,
+        ex:Lab_47,
+        ex:Lab_48,
+        ex:Lab_5,
+        ex:Lab_50,
+        ex:Lab_51,
+        ex:Lab_52,
+        ex:Lab_53,
+        ex:Lab_54,
+        ex:Lab_55,
+        ex:Lab_56,
+        ex:Lab_57,
+        ex:Lab_58,
+        ex:Lab_59,
+        ex:Lab_6,
+        ex:Lab_60,
+        ex:Lab_61,
+        ex:Lab_62,
+        ex:Lab_63,
+        ex:Lab_64,
+        ex:Lab_65,
+        ex:Lab_66,
+        ex:Lab_67,
+        ex:Lab_68,
+        ex:Lab_69,
+        ex:Lab_7,
+        ex:Lab_70,
+        ex:Lab_71,
+        ex:Lab_72,
+        ex:Lab_8,
+        ex:Lab_9 ;
+    ex:hasLecture ex:Lecture_1,
+        ex:Lecture_10,
+        ex:Lecture_11,
+        ex:Lecture_12,
+        ex:Lecture_13,
+        ex:Lecture_15,
+        ex:Lecture_16,
+        ex:Lecture_17,
+        ex:Lecture_18,
+        ex:Lecture_19,
+        ex:Lecture_2,
+        ex:Lecture_20,
+        ex:Lecture_21,
+        ex:Lecture_22,
+        ex:Lecture_23,
+        ex:Lecture_24,
+        ex:Lecture_25,
+        ex:Lecture_26,
+        ex:Lecture_27,
+        ex:Lecture_29,
+        ex:Lecture_3,
+        ex:Lecture_30,
+        ex:Lecture_31,
+        ex:Lecture_32,
+        ex:Lecture_34,
+        ex:Lecture_35,
+        ex:Lecture_36,
+        ex:Lecture_37,
+        ex:Lecture_38,
+        ex:Lecture_39,
+        ex:Lecture_4,
+        ex:Lecture_40,
+        ex:Lecture_41,
+        ex:Lecture_42,
+        ex:Lecture_43,
+        ex:Lecture_44,
+        ex:Lecture_45,
+        ex:Lecture_46,
+        ex:Lecture_47,
+        ex:Lecture_48,
+        ex:Lecture_49,
+        ex:Lecture_5,
+        ex:Lecture_50,
+        ex:Lecture_51,
+        ex:Lecture_52,
+        ex:Lecture_6,
+        ex:Lecture_7,
+        ex:Lecture_8,
+        ex:Lecture_9 ;
+    ex:hasPrerequisite ex:Image_Processing .
+

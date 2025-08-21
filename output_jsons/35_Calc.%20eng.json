@@ -1,0 +1,59 @@
+{
+    "file_name": "35_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "35",
+    "course_name": "Economic law",
+    "lecturers": [
+        {
+            "email": "Roxana.Cordos@mis.utcluj.ro",
+            "line": "Assoc. prof. dr. jur. Roxana Cordos - Roxana.Cordos@mis.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "5",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDC \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOB",
+    "hours": "3.1 Number of hours per week \n2 \nof which: Course \n2 \nSeminars \nLaboratory \nProject \n3.2 Number of hours per \nsemester \n28 of which: Course 28 Seminars \nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography\n16 \n(b) Supplementary study in the library, online and in the field\n2 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays\n(d) Tutoring\n2 \n(e) Exams and tests\n2 \n(f) Other activities:\n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n22 \n3.5 Total hours per semester (3.2+3.4) \n50 \n3.6 Number of credit points \n2",
+    "parsed_hours": {
+        "of which": "Course",
+        "28 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "2",
+    "prerequisites": "(where appropriate)\n4.1 Curriculum \nNot the case \n4.2 Competence \nNot the case",
+    "requirements": "(where appropriate)\n5.1. For the course \nNot the case \n5.2. For the applications \nNot the case",
+    "specific_competences": "6.1 Professional competences \nN/A",
+    "cross_competences": "CT3 – Demonstrating the spirit of initiative and action for updating professional, \neconomical and organizational culture knowledge (2 credits)",
+    "objectives": "(as results from the key competences gained)\n7.1 General objective \nApplying the general and specific knowledge of technical culture in solving the \nbusiness issues in this field \n2/3 \n7.2 Specific objectives \nKnowing the basic legislation in the field and finding solution for different types \nof problems.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nGeneral notions of economic legislation. \n2 \nModern teaching \nmethods, power \npoint  presentations\nThe merchants. Restrictions \n2 \nCommerce acts \n2 \nLeasing \n2 \nBank operations. \n2 \nCommercial contracts –general notions \n2 \nThe contract of sale \n2 \nGeneral rules applied to commercial societies \n2 \nThe juridical personality of a commercial society \n2 \nThe constitutive act of a firm \n2 \nChanges in the constitutive act of a firm. \n2 \nSRL-D \n2 \nThe insolvency procedure. \n2 \nThe working contract \n2 \nBibliography \n1.\nBacali, L (coord), Antreprenoriat-manualul calificarii, UTPress, 2010 (biblioteca UTCN)\n2.\nBodu S., Drept comercial completat cu notiuni fundamentale de drept civil- curs universitar, 2005 (biblioteca\nUTCN)\n3.\nMociran, M., Drept antreprenorial, UT Press, 2014\n4.\nS.Carpenaru, Tratat de drept comercial roman, Ed. Universul juridic, 2012\n5.\nCordos, R.C, Antreprenoriat, Ed. Todesco, 2008 (biblioteca UTCN)\n6.\nNemes, V., Drept comercial, ISBN/ISSN: 978-606-27-1888-6, Ed. Hamangiu, 2021",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \n- \nBibliography \n- \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study",
+        "2. Data about the subject",
+        "3. Estimated total time",
+        "4. Pre-requisites (where appropriate)",
+        "5. Requirements (where appropriate)",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence",
+        "7. Discipline objective (as results from the key competences gained)",
+        "8. Contents",
+        "1.\nBacali, L (coord), Antreprenoriat-manualul calificarii, UTPress, 2010 (biblioteca UTCN)",
+        "2.\nBodu S., Drept comercial completat cu notiuni fundamentale de drept civil- curs universitar, 2005 (biblioteca",
+        "3.\nMociran, M., Drept antreprenorial, UT Press, 2014",
+        "4.\nS.Carpenaru, Tratat de drept comercial roman, Ed. Universul juridic, 2012",
+        "5.\nCordos, R.C, Antreprenoriat, Ed. Todesco, 2008 (biblioteca UTCN)",
+        "6.\nNemes, V., Drept comercial, ISBN/ISSN: 978-606-27-1888-6, Ed. Hamangiu, 2021",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations",
+        "10. Evaluation"
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nColloquium \nWritten test \n100% \nSeminar \n- \nLaboratory \n- \nProject \n- \nMinimum standard of performance: Grade 5",
+    "dates": "11.04.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nAssoc.prof.dr.jur. Roxana Cordos \nThe students will have the possibility to learn how to put into practice a business idea in the studied domain. \n3/3 \n \nApplications \n- \n \n \n \n \nDate of approval in the department"
+}

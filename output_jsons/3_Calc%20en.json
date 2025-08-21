@@ -1,0 +1,55 @@
+{
+    "file_name": "3_Calc%20en.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "3.00",
+    "course_name": "Special Mathematics I",
+    "lecturers": [
+        {
+            "email": "Daniela.Rosca@math.utcluj.ro",
+            "line": "Prof. dr. Daniela Roșca - Daniela.Rosca@math.utcluj.ro"
+        },
+        {
+            "email": "Daniela.Rosca@math.utcluj.ro",
+            "line": "Prof. dr. Daniela Roșca - Daniela.Rosca@math.utcluj.ro"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which Course \n2 \nSeminars\n2 \nLaboratory \nProject \n3.2 Number of hours per \nsemester \n56 \nof which Course 28 \nSeminars\n28 \nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n28 \n(b) Supplementary study in the library, online and in the field \n14 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n14 \n(d) Tutoring \n9 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nHigh school mathematics, M1. \n4.2 Competence \nCombinatorics (arrangements, permutations, combinations); sets and \noperations with sets; mathematical logic; induction method; calculus with \nmatrices; series.",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, beamer, computer, graphic tablet \n5.2. For the applications \nBlackboard, beamer, computer, graphic tablet",
+    "specific_competences": "6.1 Professional competences",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n2/4 \n \n7.1 General objective \nDescription of fundamental concepts, notions and methods used in counting \n(enumerative combinatorics) and in discrete probabilities theory Presentation \nof the basic notions and properties in graphs theory; mathematical models \nusing concepts and methods from graph theory; \nBasic algorithms and theorems in graph theory and their proofs. \n7.2 Specific objectives \nDeveloping strategies and applying specific reasoning methods to solve \ncombinatorial problems; \nIdentifying combinatorial models (patterns) when solving counting problems; \nModeling and formulating, in terms and notations specific to probability \ntheory, specific problems involving random experiments and processes; \nIdentifying classical (standard) probabilistic discrete-type models and \ndistributions when solving probability problems; \nInterpretation of numerical results obtained in problems modeled using random \nvariables; \nModeling specific problems, using notions and concepts from graph theory; \nApplication of specific algorithms to classical problems modeled by graph \ntheory (construction of minimum spanning trees, encoding and decoding \nusing binary trees, construction of Eulerian and Hamiltonian walks, the Chinese \npostman problem, flow problems etc.).",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nCombinatorics (1): counting principles and methods \n2 \nLecture \nLearning through \ndiscovery \nDemonstration \nAnalogy \nExemplification \nCollaboration \nIndividual study \nCombinatorics (2): Counting problems using recurrence relations. \nRecurrences and generating functions. \n2 \nDiscrete probabilities (1): Axiomatic definition of probability. \nGeneral formulas and properties. Interpretation of probabilities. \nExamples. \n2 \nDiscrete probabilities (2): Conditional probabilities. Formula on \ntotal probability and Bayes formula. \n2 \nDiscrete probabilities (3): Classical probability schemes. Discrete \nrandom variables. \n2 \nDiscrete probabilities (4): Expected value, variance. Examples of \ndiscrete random variables with their expected value and \nvariance. \n2 \nDiscrete probabilities (5): Weak law of large numbers. Markov \ntheorem, Chebyshev theorem, Poisson theorem. Examples and \napplications. \n2 \nGraph theory (1): Directed and undirected graphs, multigraphs: \ndefinitions, notations, general properties. Examples of problems \nwhich can be modelled with graphs. Euler’s theorem. \n2 \nGraph theory (2): Walks, trails, paths, cycles. Connectivity in \ngraphs. Isomorphic graphs. Subgraphs. Examples of graphs. \nOperations with graphs. Trees: general properties. \n2 \nGraph theory (3): Trees, directed trees, rooted trees, spanning trees, \nminimum spanning trees (MST) in weighted graphs. \nAlgorithms for MST: Prim, Kruskal, Edmonds – Chu-Liu. \n2 \nGraph theory (4): DFS (depth-first-search) and BFS (breadth-first- \nsearch) trees. Properties of BFS trees. Minimum path, Dijkstra’s \nalgorithm. \n2 \nGraph theory (5): Binary trees, Huffman’s algorithm. Greedy \nalgorithms. Property of matroid. \n2 \nGraph theory (6): Matchings. Bipartite graphs. Matchings in \nbipartite graphs. Maximum matching and complete matching: \nHall’s and Berge’s theorems. \n2 \nGraph theory (7): Transportation networks. Flows and cuts. Max \nflow min cut theorem. \n2 \n3/4 \n \nBibliography \n[1] Daniela Roşca – Discrete Mathematics, Editura Mediamira, 2008. \n[2] Sheldon Ross - A first course in probability,5th ed., Prentice Hall, 1997. \n[3] Norman L. Biggs- Discrete Mathematics, Oxford University Press, 2005. \n[4] Martin Aigner - Discrete Mathematics, American Mathematical Society, 2007. \n[5] Daniela Rosca – Special Mathematics, online.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nCounting problems: Dirichlet’s principle, sieve principle, \nselections. \n2 \nConversation \nLearning through \ndiscovery \nDemonstration \nAnalogy Exercise \nModelling \nCollaboration \nIndividual study \nCounting problems: permutations, arrangements, combinations, \nwith and without repetitions, derangements, combinatorial \nidentities. \n2 \nCounting problems: partitions, integer partitions, distributions, Stirling \nnumbers. \n2 \nCombinatorial identities by double counting. \n2 \nElementary problems in discrete probabilities, reduced to \ncounting problems, Classical examples with unexpected results. \nProblems with conditional probabilities. Applications of Bayes’ \nformula with interpretation of the results. \n2 \nProblems reduced to classical probabilities schemes. Discrete \nrandom variables. \n2 \nCalculation of expected value and variance for discrete random \nvariables. The method of counter random variables. Application of \nChebyshev inequality. \n2 \nElementary problems with directed and undirected graphs. \n2 \nGraphs representation: adjacency and incidence matrices. \nConnectivity and adjacency matrices; Foulkes method for finding the \nconnected components. \n2 \nRooted trees, decision trees, sorting trees. Applications. \n2 \nIsomorphic graphs. \n2 \nGreedy algorithms: vertex coloring, the four colors theorem. \n2 \nEulerian and Hamiltonian graphs. The Chinese postman problem. \n2 \nActivities networks, critical path. Transportation networks: flow \nand cut. \n2 \nBibliography \n[1] Hannelore Lisei, Sanda Micula, Anna Soos, Probability Theory through Problems and applications, Cluj University \nPress, 2006. \n[2] Daniela Rosca – Special Mathematics, online.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nThe ability to understand and use the \nconcepts of the discipline in mathematical \nreasoning applied to specific problems. \nWritten examination \n \n50% \n4/4 \n \nSeminar \nThe ability to solve problems \nWritten examination and \ncontinuous evaluation during \nthe semester \n \n50% \n* For details (according to Art 6.3-2 of the REGULATION REGARDING THE PROFESSIONAL ACTIVITY OF STUDENTS USING \nTHE ECTS SYSTEM): the \nstudent evaluation method and the evaluation criteria will be made known to the students by the teaching staff at the \nfirst teaching activity. \nMinimum standard of performance: \nThe ability to understand and use the concepts of the discipline in mathematical reasoning applied to concrete problems.",
+    "dates": "28.05.2024 \n Responsible \n Title First name Last name \n Signature \n Course \n Prof.univ.dr. Daniela Roșca \n Applications \n Prof.univ.dr. Daniela Roșca \n \nDate of approval in the department \n20.02.2024"
+}

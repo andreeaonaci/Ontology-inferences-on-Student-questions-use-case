@@ -1,0 +1,73 @@
+{
+    "file_name": "36_Calc.%20en.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "36.00",
+    "course_name": "Graphic Processing",
+    "lecturers": [
+        {
+            "email": "dorian.gorgan@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Gorgan Dorian - dorian.gorgan@cs.utcluj.ro"
+        },
+        {
+            "email": "victor.bacu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Bâcu Victor - victor.bacu@cs.utcluj.ro Lect."
+        },
+        {
+            "email": "adrian.sabou@cs.utcluj.ro",
+            "line": "dr. eng. Adrian Sabou - adrian.sabou@cs.utcluj.ro"
+        },
+        {
+            "email": "constantin.nandra@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Constantin Nandra - constantin.nandra@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per semester \n56 of which: Course \n28 Seminars \nLaboratory \n28 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n6 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n3 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer programming (C language) \nElements of Computer Assisted Graphics \n4.2 Competence \nApplications development in C programming language, Graphical systems \narchitecture, The graphical processing pipeline",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, computer \n5.2. For the applications \nLaboratory attendance is mandatory \nStudy of laboratory materials from the server",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC4 – Improving the performances of \nthe hardware, software and \ncommunication systems (4 credits) \n• \nC4.1 – Identifying and describing the defining elements of the \nperformances of the hardware, software and communication systems  \n• \nC4.2 – Explaining the interaction of the factors that determine \nthe performances of the hardware, software and communication \nsystems \n• \nC4.3 – Applying the fundamental methods and principles for increasing \nthe performances of the hardware, software and communication \nsystems \n• \nC4.4 – Choosing the criteria and evaluation methods of the performances \nof the hardware, software and communication systems \n• \nC4.5 – Developing professional solutions for hardware, software \nand communication systems based on performance optimization",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nStudy and experiment with the 3D photorealistic algorithms. Development of 2D \nand 3D graphics applications. \n7.2 Specific objectives \n1. Creation of the graphic model of a 3D scene of objects \n2. Implementation and usage of the fundamental 3D graphics algorithms \nthat can be found in the core of a graphic system \n3. Development of graphic applications in a high-level programming \nlanguage (C, C++) based on graphics libraries (ex. OpenGL) \n4. Implementation of the main phases of the graphics transformation \npipeline, in order to transform a 3D scene into an image.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nComputational graphics \n2 \nNew multimedia \nteaching approaches \nwill be used in \nclasses. \nThe course is \ninteractive and \nincludes \ndemonstrations that \nexemplify graphical \nmethods and \nalgorithms. \nDuring the \nsemester and \nbefore each \nexam there are \na few \npreparation \nhours planned. \nHidden line and surface removal algorithms. Part 1 \n2 \nHidden line and surface removal algorithms. Part 2 \n2 \n3D objects modeling. Polygonal models. Parametrical model. \nProcedural models. \n2 \nParticles based models \n2 \nPolygonal objects rendering. Part 1 \n2 \nPolygonal objects rendering. Part 2 \n2 \nIllumination models. Local reflection model. Phong model \n2 \nShadow computation \n2 \nTexture mapping. Part1 \n2 \nTexture mapping. Part2 \n2 \nGlobal reflection models. Ray-tracing algorithm \n2 \nGlobal reflection models. Radiosity algorithm \n2 \nGraphical animation \n2 \nBibliography \n1. Watt A., \"3D Computer Graphics\". Addison-Wesley. \n2. Watt A., Policarpo F.:“3D Games. Real-time Rendering and Software Technology\". Addison-Wesley. \n3. Shreiner D., Sellers G., Kessenich J., Licea-Kane B., “OpenGL Programming Guide”, Addison-Wesley. \n4. Foley J.D., van Dam, A., Feiner, S.K., Hughes, J.F., \"Computer Graphics. Principles and Practice\". Addison- \nWesley Pblishing Comp. \nIn virtual library \nCourse resources, https://moodle.cs.utcluj.ro/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nMathematics for computer graphics \n2 \n \n \n3/4 \n \nIntroduction to modern OpenGL \n2 \n \nDocumentation and \nexamples will be \navailable to the \nstudents, prior to the \nlaboratory classes, \non a dedicated \nserver. The students \nwill work  \n \nEach student \nwill have to \ndevelop a \nspecific project \nbased on the \nknowledge \nacquired at \nBasic vertex and fragment shaders \n2 \nDebugging methods \n2 \n3D Transformations \n2 \n3D models and textures \n2 \nFirst project evaluation \n2 \nLighting model - Part 1 \n2 \nLighting model - Part 2 \n2 \nShadow mapping \n2 \nSecond project evaluation \n2 \nCube maps and environmental mapping \n2 \nNormal mapping \n2 \nFinal project assessment \n2 \nBibliography \n1. \nCurse and practical works, http://cgis.utcluj.ro/teaching/",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Creation of the graphic model of a 3D scene of objects ",
+        "2. Implementation and usage of the fundamental 3D graphics algorithms ",
+        "3. Development of graphic applications in a high-level programming ",
+        "4. Implementation of the main phases of the graphics transformation ",
+        "8. Contents ",
+        "1. Watt A., \"3D Computer Graphics\". Addison-Wesley. ",
+        "2. Watt A., Policarpo F.:“3D Games. Real-time Rendering and Software Technology\". Addison-Wesley. ",
+        "3. Shreiner D., Sellers G., Kessenich J., Licea-Kane B., “OpenGL Programming Guide”, Addison-Wesley. ",
+        "4. Foley J.D., van Dam, A., Feiner, S.K., Hughes, J.F., \"Computer Graphics. Principles and Practice\". Addison- ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \nThe written exam evaluates the \nunderstanding of the information \npresented in classes and the ability to \napply this knowledge. \nThe activity in class evaluates the active \ninvolvement of the students in the \nteaching process and their participation \nto the discussions, debates and other \nclass activities during the entire semester. \nEvaluation is performed \nthrough written exam and \nactivity at the course. \n50% (E) \n10% (AC) \nLaboratory \nLaboratory assessment evaluates the \npractical abilities obtained by the \nstudents. Through homework \nassignments the students have the \nopportunity to develop their skill in \napplying the notions, concepts and \nmethods presented in class. \nEvaluation is performed \nthrough written and practical \nexam. \n40% (L) \nMinimum standard of performance: \nGraduation requirement: M≥5, final mark M=0.5*E+0.4*L+0.1*AC \nRequirement to participate to exam: L≥5 \n \n \n \n \n \n \n \n4/4",
+    "dates": "05.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \nProf.dr.eng. Dorian Gorgan \nApplications \nConf.dr.eng. Victor Bâcu \nLect.dr.eng. Adrian Sabou \nLect.dr.eng. Constantin Nandra \n \nDate of approval in the department \n20.02.2024"
+}

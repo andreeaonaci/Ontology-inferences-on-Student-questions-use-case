@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Robert_Varadi">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>robi.varadi@yahoo.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26.</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Operating Systems</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_54"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_55"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_56"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_57"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_58"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_60"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_61"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_62"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_63"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_64"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_65"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_67"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_68"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_69"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_71"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_72"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_73"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_74"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_75"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_77"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_78"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_79"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_80"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_81"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_83"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_84"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_85"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_86"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_87"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_89"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_90"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_91"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_93"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_94"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_95"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_97"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_98"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_100"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_101"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_102"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_104"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_105"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_106"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_108"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_109"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_110"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_111"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Operating_Systems_Lecture_112"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_43"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_44"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_45"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_47"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_48"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_49"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_50"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_51"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_53"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_54"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_55"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_56"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_57"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_59"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_60"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_61"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_62"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_64"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_65"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_66"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_68"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_69"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_70"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_71"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_72"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_74"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_76"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_77"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_78"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_79"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_80"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_81"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_83"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_84"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_85"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_87"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_88"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_90"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_91"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_93"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_94"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_96"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_97"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_99"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_100"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_101"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Operating_Systems_Lab_102"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">existing process etc.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_106">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/5</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">redirection.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_98">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux threads: Linux implementation of POSIX functions used to</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">given a hands-on</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux system calls for file and directory manipulation: system calls</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_101">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oriented terminals.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(4) students are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">and retrieve data to and from regular user files: open, read, write,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pthread_cond_wait, pthread_cond_signal.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cases of OSes to be</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">File systems (2). Windows and Linux File Systems. Permission</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_93">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Subject review and exam simulation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subject's aspects and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux batch scripts: basic Linux commands, command line</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laboratory</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">opinion relative to</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">characteristics. Linux and Windows process management system</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(2) students are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_76">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inter-process Communication Mechanisms (IPC): Linux named</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_83">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process synchronization (2). Classical synchronization patterns:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evaluate their own</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_77">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process synchronization (1). Theoretical aspects. Context,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux system calls to access data in files: basic system calls to store</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">flow commands, functions.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_94">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_85">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">philosopher, sleeping barber. Similarities between different</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_108">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(1) students are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">devices. Basic OS structure.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">information about a file or directory, change permission rights and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_71">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thread management. Thread model: user vs. kernel threads,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">access rights.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_100">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Lecture slides and laboratory text and support at http://moodle.cs.utcluj.ro/</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Radu_Portase">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>rportase@bitdefender.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lseek, close.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_90">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Security aspects: buffer overflow detection and correction.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the presented</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">management.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_89">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inter-process communication. Pipe files, shared memory, message</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">calls to create and use semaphores: semget, semctl, semop.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">definition,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">calls.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">let students discuss</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Get familiar with Linux OS: main characteristics, basic commands,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">with blackboard</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_94">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">techniques, space management, addresses translation, swapping.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_70">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">condition variables: pthread_mutex_lock, pthread_mutex_unlock,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Shell (Command Interpreter). Definition, role, functionality,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">strategies,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Ștefan_Morar">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>stefan.morar30@gmail.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_78">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">definition, synchronization mechanisms, techniques and problems</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_66">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rights and system calls.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_69">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">variables. Linux functions used to create and use POSIX locks and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">given at the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_85">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Purpose,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Istvan_Csaszar">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>icsaszar@outlook.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">and argue each other</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tutorial to practice</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Process</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_110">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. A. Silberschatz, P. Galvin, G. Gagne, Operating Systems Concepts, 8th Edition, Wiley, 2010</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_102">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Linux system calls for process management: system calls for</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_80">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">deadlock).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation problems, usage, performance aspects. Basic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">difficult aspects of</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_79">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(locks, semaphores, monitors, mutual exclusion, starvation,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_86">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">synchronization mechanisms.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_83">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Memory management: ELF executable file format. Virtual vs.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_64">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Synchronization mechanisms (1): Linux semaphores. Linux system</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Conf._dr._eng._Adrian_Coleşa">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>adrian.colesa@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_81">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">interesting study</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_87">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_112">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">http://pages.cs.wisc.edu/~remzi/OSTEP/</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">given challenging</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">their solution; give</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">solution and let them</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the user point of view (definition, role, characteristics, operations).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(3) students are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">File systems (1). User Perspective. File and directory concept from</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">File systems (3). Implementation aspects. Implementation</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_64">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presented by</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_69">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">in research projects.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_105">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">program's vulnerabilities (buffer overflow).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_84">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">physical address space. Dynamically allocated memory.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">role,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_109">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Andrew Tanenbaum. Modern Operating System, 2nd Edition, Prentice-Hall, 2005, ISBN 0-13-092641-8.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">students: ask their</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(4) propose 2-3</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">beginning of each</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_91">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_80">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">problems for extra</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_87">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Memory management: memory-mapped files, shared memory.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_72">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">subject;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_73">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">scheduling algorithms (FIFO, SJF, Priority-based). Linux and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hardware aspects: CPU, user and kernel mode, memory layers, I/O</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_101">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. M. Mitchell, J. Oldham, A. Samuel, Advanced Linux Programming, New Riders Publishing, 2001</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">create and manage threads: pthread_create, pthread_join,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_90">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">queues, signals.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_63">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prepared and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_100">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I/O Devices Management. Principles, disks, clocks, character-</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">illustration;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">structure, scripts, command line parameters, variables, control</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction and basic concepts. OS’s definition, role, evolution,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_102">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_74">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Windows process thread system calls.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_95">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Alexandra_Mitrea">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>ada.mitrea@yahoo.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_74">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4/5</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_91">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">class a short</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">listing a directory contents.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Marina_Trif">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>marinabianca11@gmail.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Operating_Systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">one;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">evaluation quiz;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_88">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">with working</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_78">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pipes: pipe and mkfifo.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">them the good</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">requirements.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">model:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_77">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(FIFO) and nameless pipes. System calls for managing and using</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_75">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">brief overview of the</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_111">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau, Operating Systems: Three Easy Pieces, online available at</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_93">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Memory management (1). Context, definition, binding, basic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(1) use beamer</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">invited to collaborate</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_57">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to rename or remove a file, link a file to more directories, get</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_104">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Security aspects. Security policies and mechanisms. Basic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">to solve problems</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(3) give each class a</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">strategies overview, space management and related problems,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">the working subject;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_84">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">producer/consumer, readers/writers, rendez-vous, barrier, dining</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_99">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(2) interactions with</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_96">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lab examination</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">contents,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_54">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">creating a new process, terminating an existing process, waiting for</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_81">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">credit;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_65">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">students;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hard and symbolic links.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pthread_exit etc.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">slides, combined</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_97">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Memory management (2). Paging and segmentation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_97">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">a child process to terminate, loading another executable into an</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_79">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_67">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">(5) students are</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_68">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Synchronization mechanisms (2): POSIX locks and condition</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">short evaluation test;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">components, main concepts (file, process, system calls). Basic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_62">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presented a very</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">simple and complex commands. Standard input and output</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presentation:</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Operating_Systems_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">most important and</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

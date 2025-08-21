@@ -1,0 +1,65 @@
+{
+    "file_name": "7.1_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "7.10",
+    "course_name": "English I",
+    "lecturers": [
+        {
+            "email": "monica.negoescu@lang.utcluj.ro",
+            "line": "Lector dr. Monica Negoescu - monica.negoescu@lang.utcluj.ro Assoc."
+        },
+        {
+            "email": "Cecilia.policsek@lang.utcluj.ro",
+            "line": "prof. dr. Cecilia Policsek - Cecilia.policsek@lang.utcluj.ro"
+        },
+        {
+            "email": "delia.rusu@lang.utcluj.ro",
+            "line": "Asist. dr. Delia Rusu - delia.rusu@lang.utcluj.ro"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDC \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n2 \nof which: Course \nSeminars \n2 \nLaboratory \nProject \n3.2 Number of hours per \nsemester \n28 \nof which: Course \nSeminars 28 \nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n8 \n(d) Tutoring \n(e) Exams and tests \n4 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n22 \n3.5 Total hours per semester (3.2+3.4) \n50 \n3.6 Number of credit points \n2",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "2",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nnone \n4.2 Competence \nMinimum B1 level (CEFR)",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nCompulsory class attendance",
+    "specific_competences": "6.1 Professional competences \nCommunication in English in academic and professional context at B1+/B2 \n2/3",
+    "cross_competences": "CT2 – Identifying, describing and conducting processes in the projects \nmanagement field, assuming different roles inside the team, and clearly and \nconcisely describing, verbally or in writing, in an international language, the own \nresults from the activity field.",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nStudents should acquire knowledge and integrated skills to communicate in \nEnglish in professional (technical and engineering) contexts and on job \nrelated topics. \n7.2 Specific objectives \nAt the end of this seminar, the students will be able to: \n- \nParticipate and express their opinion, evaluation, and recommendation in \nwork-related meetings/events/activities. \n- \nTake notes on specialized topics within their field of specialization. \n- \nRead and extract specific and general information from a variety of \ntechnical texts. \n- \nWrite and talk about their own work/professional skills and abilities, \nprofessional needs, and development.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \n- \nBibliography \n-",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nAsking and answering questions in a professional meeting. \nNote-taking and summarizing information of oral input. \n2 \nInteractive teaching, \ngroup and pair work, \nindividual/group/pair \nprojects \nTasks/exercises \nare selected \naccording to \nthe group’s \ncompetence \nlevel. \nExtracting and delivering information extracted from written \nspecialized text (technical article, product specification, \ntechnical brochure, work memo, product review, report, and \nproposal) in written and spoken form to knowledgeable \naudience and non-specialists. \n2 \nComparing and contrasting features of product, process, \nevents, activities. \n2 \nExpressing opinion, in writing or speaking, on topics of general \nprofessional or job-related topics. Complaining about product \nquality or service. \n2 \nExpressing various degrees of certainty, assessing situations, \nevents and objects. Expressing outcomes and conditions. \nSupplying information to support/refute an argument. \n2 \nDescribing events, their time frames, sequence and duration. \n2 \nPreparing a job application file and interview: introducing self \nand describing experience, skills and abilities in writing and \nspeaking, asking and answering questions about job preferences, \nprofessional needs and development. \n2 \nMaking proposals, in writing or speaking, reacting appropriately \nto others’ proposals, agreeing and disagreeing. \n2 \nParticipating and managing participation in work related \nmeetings on familiar topics within their field of specialization. \n2 \nUsing hedges, polite and appropriate language for various work-\nrelated situations, repairing communication breakdowns \nor misunderstandings. \n2 \nPredicting development of events, highlighting main trends and \nsecondary tracks or less important details. \n2 \nSupplying spoken and written feedback on technical/work \nrelated topics. \n2 \n3/3 \n \n \nExpressing modality: necessity, obligation, recommendation on \nwork related topics. \n2 \nEnd-term test \n2 \nBibliography \nThe materials used in class will be provided electronically by the teacher through MSTeams platform or any other \nmeans agreed upon. \n1. Esteras, S. R & al. (2010) Professional English in Use for Computers and the Internet, CUP. \n2. Biber, D & al. (2009) Longman grammar of spoken and written English, Longman. \n3. Bonamy, D. (2011) Technical English 3&4, course book, workbook, CDs, Pearson, Longman. \n4. Glendinning, Technology, vol I-II, Oxford University Press, 2008. \n5. Ibbottson, M. (2010) Cambridge English for Engineering, CUP. \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Esteras, S. R & al. (2010) Professional English in Use for Computers and the Internet, CUP. ",
+        "2. Biber, D & al. (2009) Longman grammar of spoken and written English, Longman. ",
+        "3. Bonamy, D. (2011) Technical English 3&4, course book, workbook, CDs, Pearson, Longman. ",
+        "4. Glendinning, Technology, vol I-II, Oxford University Press, 2008. ",
+        "5. Ibbottson, M. (2010) Cambridge English for Engineering, CUP. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the final \ngrade \nCourse \n - \n - \n- \nSeminar \nattendance to 80% of seminars, \nsolving all exercises recommended for \nindividual study, \nCompletion of end-term evaluation \nOne end-term written test Oral \nevaluation of portfolio \nEnd-term written \ntest – 50% \nOral evaluation of \nportfolio – 50% \nLaboratory \n - \n - \n- \nProject \n - \n - \n- \nMinimum standard of performance: at least 60% of each assessment component solved correctly",
+    "dates": "07.06.2024 \nTeachers \nTitle First name Last name \nSignature \nCourse \n- \n \nApplications \nAssoc. prof. dr. Cecilia Policsek \nLector dr. Monica Negoescu \nAsist. dr. Delia Rusu \n \nDate of approval in the department \n20.02.2024"
+}

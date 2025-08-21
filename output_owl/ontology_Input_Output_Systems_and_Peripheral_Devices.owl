@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">55.1</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Input/Output Systems and Peripheral Devices</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_53"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_55"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_56"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_58"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_59"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_60"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_61"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_41"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_43"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Universal Serial Bus. VME Bus. Expansion Modules for Embedded</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Eng._Dragoș">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>dragos_vrv@yahoo.com</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- Using a</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_58">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System Management Bus (II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3. Lecture slides and laboratory works at http://users.utcluj.ro/~baruch/en/pages/teaching/inputoutput-systems.php</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_55">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blu-Ray Discs</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expansion Modules for Embedded Systems (cont.). CompactPCI</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_61">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Electronic Paper Displays (cont.). Quantum Dot Displays</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Organic LED Displays. Electronic Paper Displays</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">language</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">environment for the C</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Systems. VME Modules</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Universal Serial Bus (I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PCI Express Bus (I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Universal Serial Bus (II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">explanations</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">discussions</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Modules. Mezzanine Modules. COM Express Modules</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buses. Electrical Considerations. Synchronous and Asynchronous</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- PowerPoint</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Serial Port (I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presentations</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interrupt-Driven I/O. Direct Memory Access. I/O Processors</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ATA Interface (II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">System Management Bus (I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graphics Adapters. Structure of a Graphics Adapter. Graphics</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PCI Express Bus. I2C Bus. SPI Bus</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liquid Crystal Displays. Liquid Crystals. Twisted Nematic</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Memory. Graphics Processing Units</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Buses. Parallel and Serial Buses. Bus Arbitration. PCI Bus</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Optical Discs. Classification of Optical Discs. Compact Discs. DVD</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liquid Crystal Displays (cont.). Display Parameters. Vertical</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_60">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SCSI Interface</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graphics Processing Units (cont.). Display Interfaces: HDMI;</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DisplayPort</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Serial Port (II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- Questions,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alignment Technology. In-Plane Switching Technology</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_56">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_59">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Discs</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Technology. Addressing Methods. Backlighting Types</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Compact Discs. ATAPI Interface</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Printers</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">programming</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PCI Express Bus (II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">- Additional</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ATA Interface (I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Prof._er._eng._Zoltan_Francisc_Baruch">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Zoltan.Baruch@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction. Programmed I/O</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Input_Output_Systems_and_Peripheral_Devices_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laboratory Colloquy</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

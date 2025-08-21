@@ -1,0 +1,61 @@
+{
+    "file_name": "46.2_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "46.2",
+    "course_name": "Computer Network Design",
+    "lecturers": [
+        {
+            "email": "Emil.Cebuc@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Emil-Ioan Cebuc - Emil.Cebuc@cs.utcluj.ro"
+        },
+        {
+            "email": "Bogdan.Iancu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Bogdan Iancu - Bogdan.Iancu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "7",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n25 \n(b) Supplementary study in the library, online and in the field \n25 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n12 \n(d) Tutoring \n4 \n(e) Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nLocal Area Networks, 7-th semester \n4.2 Competence \nLAN protocols, LAN structure, LAN services",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, Blackboard, lecture room \n5.2. For the applications \nPC with Linux/Windows OS, Switches, routers, hardware tools, cable tester",
+    "specific_competences": "6.1 Professional competences \nC3 - Problems solving using specific Computer Science and Computer \nEngineering tools (2 credits) \nC3.1 - Identifying classes of problems and solving methods that are specific to \ncomputing systems  \nC3.2 - Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \nC3.3 - Applying solution patterns using specific engineering tools and mehods \n2/3 \n \nC3.4 - Comparatively and experimentaly evaluation of the alternative solutions \nfor  performance optimization  \nC3.5 - Developing and implementing information system solutions for concrete \nproblems \n \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (2 credits) \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and the computing system’s interaction with the environment and the \nhuman operator \nC5.2 - Using interdisciplinary knowledge for adapting the computing system to \nthe specific requirements of the application field \nC5.3 - Using fundamental principles and methods for ensuring the security, the \nsafety and ease of exploitation of the computing systems \nC5.4 - Proper utilization of the quality, safety and security standards in the field \nof information processing  \nC5.5 - Creating a project including the problem’s identification and analysis, its \ndesign and development, also proving an understanding of the basic quality \nrequirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge and understanding of networking techniques, protocols and \nservices \n7.2 Specific objectives \nAble to design simple network protocol at different OSI layer, able to configure \nnetworking devices at basic level",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction \n2 \nLecture, using \nPowerPoint \npresentation \n \nISO-OSI an TCP/IP Reference models + Layered structure, analogies \nand differences   \n2 \n \nPhysical Layer + layer functions \n2 \n \nData link Layer + layer function, HDLC protocol \n2 \n \nNetwork Layer + layer function and routing, IPv4 and IPv6 \n2 \n \nTransport Layer + connection oriented and connection less \nprotocols \n2 \n \nUpper Layers + session, presentation and application layers \n2 \n \nMultiplexing + FDM, TDM, statistical TDM  \n2 \n \nPacket and circuit switching, virtual circuits  + Analogies, differences \nand switches \n2 \n \nFlow control and congestion control + Stop and Wait, sliding \nwindow, token bucket \n2 \n \nDistributed network services like E-mail, DNS, etc. \n2 \n \nNetwork security + Threats and their avoidance \n2 \n \nCryptographic systems+ symmetrical and asymmetrical systems \n2 \n \nComputer Network management + management application \nstructure \n2 \n \nBibliography \n1. A. S. Tanenbaum, Computer Networks; \n2. W. Stallings; Data and Computer Communications; Prentice Hall 2000",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction, review \n2 \nIndividual and team \nwork \nInteractive tutoring \nLearn by example \n \nSub netting and Super netting \n2 \n \nApplication layer protocols \n2 \n \nVirtual LAN’s VLAN, Trunking \n2 \n \n3/3 \n \nStatic routing Ipv4, IPv6 \n2 \n \nDynamic routing \n2 \n \nEasy IP: DHCP,NAT \n2 \n \nDNS \n2 \n \nNetwork Security \n2 \n \nNetwork Inspector \n2 \n \nWireless  \n2 \n \nVoIP \n2 \n \nChalenge Lab \n2 \n \nLab colloquium \n2 \n \nBibliography \n1. E. Cebuc et all, Computer Network Design Lab Guide, Editura UT Press 2005   \n2. Presentations can be found at: ftp.utcluj.ro/pub/users/cemil/prc \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. A. S. Tanenbaum, Computer Networks; ",
+        "2. W. Stallings; Data and Computer Communications; Prentice Hall 2000 ",
+        "1. E. Cebuc et all, Computer Network Design Lab Guide, Editura UT Press 2005   ",
+        "2. Presentations can be found at: ftp.utcluj.ro/pub/users/cemil/prc ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nUnderstands and explains network \nprotocols, designs simple network \nBasic knowledge of network security and \nmanagement. \nF2F or Online exam on moodle \nAdmittance is conditioned by \nsuccessful lab colloquium \n40% Theory \n30% Problem \n \n \nSeminar \n \n \n \nLaboratory  \nIs able to configure networking devices at \nbasic level \nLab colloquium f2f or online on \nmoodle \n30% \nProject \n \n \n \nMinimum standard of performance:  \nUnderstands protocol stacks, flow and congestion control, network security and management issues. Configures \nswitches and routers. \nGrade calculus: 30% lab + 70% final exam \nConditions for participating in the lab colloquium: all labs have been attended and fulfilled \nConditions for participating in the final exam: Lab colloquium ≥ 5 \nConditions for promotion: final exam ≥ 5",
+    "dates": "07.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse  \nAssoc. prof. dr. eng. Emil Cebuc \n \nApplications \nAssoc. prof. dr. eng. Bogdan Iancu \n \n \nDate of approval in the department"
+}

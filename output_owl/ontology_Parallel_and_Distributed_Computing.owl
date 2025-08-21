@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="urn:utcn-ontology#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasExam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Exam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#belongsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Department"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing">
+    <rdf:type rdf:resource="urn:utcn-ontology#Course"/>
+    <ex:courseCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">55.2</ex:courseCode>
+    <ex:courseName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel and Distributed Computing</ex:courseName>
+    <ex:credits rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</ex:credits>
+    <ex:belongsTo rdf:resource="urn:utcn-ontology#Computer_Science"/>
+    <ex:hasExam rdf:resource="urn:utcn-ontology#Exam"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_1"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_2"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_3"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_4"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_5"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_6"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_7"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_8"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_9"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_10"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_11"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_12"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_13"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_14"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_15"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_16"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_17"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_18"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_19"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_20"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_21"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_22"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_23"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_24"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_25"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_26"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_27"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_28"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_29"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_30"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_31"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_32"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_33"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_34"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_35"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_36"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_37"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_38"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_39"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_40"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_41"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_42"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_43"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_44"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_45"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_46"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_47"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_48"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_49"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_50"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_51"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_52"/>
+    <ex:hasLecture rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_53"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_1"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_2"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_3"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_4"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_5"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_6"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_7"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_8"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_9"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_10"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_11"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_12"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_13"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_14"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_15"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_16"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_17"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_18"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_19"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_20"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_21"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_22"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_23"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_24"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_25"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_26"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_27"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_28"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_29"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_30"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_31"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_32"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_33"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_34"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_35"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_36"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_37"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_38"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_39"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_40"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_41"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_42"/>
+    <ex:hasLab rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_43"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">exercises carried on</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">using PPT</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Project">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Project</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">approach.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to Parallel Computing, V.Kumar, A. Grama, A. Gupta, G. Karypis, Benjamin-Cummings,ISBN 0-201-64</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Problem solving in distributed environments. Algorithm</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_50">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Prentice Hall, ISBN 0201-619-180, 2005, revised edition 2008</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anca Hangan, Anca Rarau, Catalin Sipos, "Parallel and Distributed Computing", 2009, UTPRESS, ISBN: 978-973-</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#teaches">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel computing basics: computer architectures and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">communication issues.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Time: physical clocks, logical clocks. Causal ordering.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">– Seminars/Laboratory/Project</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Lecture"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distributed algorithms: consensus and mutual exclusion.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to parallel computing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Course">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Course</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Department">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Department</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lecture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_40">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">662-484-1</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#credits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_12">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implementation and evaluation: Histogram.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tolerance.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Improving the performance of parallel programs: load balancing</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_45">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implementation and evaluation: simulation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasLab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Lab"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation and evaluation. (Part I)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_26">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">programming models.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_46">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel Computer Architecture: A Hardware / Software Approach, D.E.Culler, J.P. Singh, A. Gupta, Morgan</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_25">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evaluation (parallel computing).</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teaching methods</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_53">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-0521876346 , 2008</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cache coherence in symmetric multiprocessors.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_29">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Problem solving in distributed environments. Algorithm</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_36">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specialized hardware for parallel and distributed computing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_37">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_48">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_34">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dependency.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_2">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_15">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design using message passing techniques.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_32">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_9">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel programming using message passing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Workload-driven evaluation of parallel systems.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Faculty</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_52">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distributed computing : principles, algorithms and systems, M. Singhal, A Kshemkalyani,Cambridge Univesrity</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_51">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_30">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lecture">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lecture</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design: case study.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_5">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_31">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_49">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to Distributed Systems -Concepts and design. George Coulouris, Jean Dollimore and Tim Kindberg,</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_42">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bibliography</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_18">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_28">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Improving the performance of parallel programs: serialization and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Department"/>
+    <ex:partOf rdf:resource="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_3">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Notes</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_41">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_1">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hours</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Lab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Lab</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design: decomposition and mapping techniques.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_19">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design using message passing techniques.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Professor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Professor</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_20">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implementation and evaluation: simulation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assoc._prof._dr._eng._Anca_Hângan">
+    <rdf:type rdf:resource="urn:utcn-ontology#Professor"/>
+    <ex:professorEmail>Anca.Hangan@cs.utcluj.ro</ex:professorEmail>
+    <ex:teaches rdf:resource="urn:utcn-ontology#Parallel_and_Distributed_Computing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Faculty_of_Automation_and_Computer_Science">
+    <rdf:type rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_21">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#hasPrerequisite">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Course"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_24">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_10">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">on-site</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_11">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design using message passing techniques.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#courseCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_43">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_14">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design: parallelization process, data</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Assessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Assessment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#professorEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Professor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evaluation (distributed computing)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_17">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation and evaluation.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_27">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to distributed computing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_22">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel algorithm design using shared memory techniques.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_44">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parallel and Distributed Computing - Lecture notes – A. Hangan , Course materials on Microsoft Teams.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_47">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaufman Publishers, 1999</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_16">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implementation and evaluation: Matrix multiplication</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#partOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="urn:utcn-ontology#Department"/>
+    <rdfs:range rdf:resource="urn:utcn-ontology#Faculty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_7">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Problem based</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_8">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">presentations and</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Exam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Exam"/>
+    <rdf:type rdf:resource="urn:utcn-ontology#Assessment"/>
+    <rdfs:label>Exam</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_4">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Introduction to parallel and distributed computing.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_13">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_39">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_35">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distributed algorithms: consistency and replication for fault</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_33">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">implementation and evaluation. (Part II)</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_38">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distributed algorithms: leader election.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interactive lectures</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lecture_23">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lecture"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">issues.</ex:topic>
+  </rdf:Description>
+  <rdf:Description rdf:about="urn:utcn-ontology#Parallel_and_Distributed_Computing_Lab_6">
+    <rdf:type rdf:resource="urn:utcn-ontology#Lab"/>
+    <ex:topic rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2</ex:topic>
+  </rdf:Description>
+</rdf:RDF>

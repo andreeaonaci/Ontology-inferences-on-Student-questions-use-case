@@ -1,0 +1,67 @@
+{
+    "file_name": "41_Calc.%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science/ Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "41.00",
+    "course_name": "Software design",
+    "lecturers": [
+        {
+            "email": "mihaela.dinsoreanu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Mihaela Dînșoreanu - mihaela.dinsoreanu@cs.utcluj.ro"
+        },
+        {
+            "email": "anca.iordan@cs.utcluj.ro",
+            "line": "Lect. dr. info. Anca Iordan - anca.iordan@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "6",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars    - \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n   - \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n5 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n6 \n(d) Tutoring \n4 \n(e) Exams and tests \n5 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n30 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nProgramming Techniques, Software Engineering \n4.2 Competence \nDesign methods, Data Structures, Basic Design Patterns",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, video projector, internet connected computer, Moodle, Teams. \n5.2. For the applications \n16 internet connected computers, Specific software, GitHub, Teams. Labs and \nproject attendance is compulsory.",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC3 - Problem solving using specific Computer Science and Computer \n           Engineering tools \n• \nC3.1 Identifying classes of problems and solving methods that are \nspecific to computing systems \n• \nC3.2 Using interdisciplinary knowledge, solution patterns and tools, \nmaking experiments and interpreting their results \n• \nC3.3 Applying solution patterns using specific engineering tools and \nmethods  \n• \nC3.4 Evaluating, comparatively and experimentally, the available \nalternative solutions for performance optimization \n• \nC3.5 Developing and implementing software solutions for specific \nproblems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nUnderstand and model requirements, analyse and design appropriate \narchitectural solutions, on various abstraction levels \n7.2 Specific objectives \n \nIdentify the most relevant functional and non-functional requirements of a \nsoftware system and document them \n \nUnderstand Class and package design principles \n \nAnalize software architectures against he known design principles \n \nRecognize fundamental software architectural styles and design patterns \n \nDesign appropriate software architectures based on given requirements",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. SOLID class design principles \n2 \nLecture, Powerpoint \nslides, Quizzes, \ndiscussions, course \nmaterials Moodle \nGRASP class design principles and package design principles \n2 \nArchitectural styles (Layers, Event-driven, MVC) \n2 \nDomain-driven design \n2 \nService-oriented design \n2 \nMidterm/Live coding session \n2 \nEnterprise app architectures (Resource Access) \n2 \nEnterprise app architectures (Presentation) \n2 \nEnterprise app architectures (Concurrency) \n2 \nApplying Creational Design Patterns \n2 \nApplying Structural Design Patterns \n2 \nApplying Behavioral Design Patterns \n2 \nSoftware Design Quality metrics \n2 \nFinal review \n2 \nBibliography \n1. Juval Lowy, Righting software, O’Reilly, 2020 \n2. Mark Richards, Software Architecture Patterns, O’Reilly, 2015 \n3. Vaughn Vernon, Domain Driven Design Distilled, Addison Wesley, 2016 \n4. Ian Gorton, Essential Software Architecture, Springer, second ed. 2011. \n5. Taylor, R., Medvidovic, N., Dashofy, E., Software Architecture: Foundations, Theory, and Practice, 2010, Wiley. \n6. Len Bass, Paul Clements, Rick Kazman, Software Architecture in Practice, 3rd edition, 2013. \n7. Buschmann, Frank, Regine Meunier, Hans Rohnert, Peter Sornmerlad, and Michael Stal. 2001. Pattern-oriented \nsystem architecture, volume 1: A system of patterns. Hoboken, NJ: John Wiley & Sons. [POSA book] \n8. Fowler Martin, Patterns of Enterprise Application Architecture, Addison-Wesley Professional, 2002. \n9. E. Gamma, R. Helm, R. Johnson, and J. Vlissides. Design Patterns. AddisonWesley, 1995. \n10. Craig Larman, Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative \nDevelopment (3rd Edition), Prentice Hall, 2004, ISBN: 0131489062 \nCourse materials published at moodle.cs.utcluj.ro \n3/4",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nRevision exercises (OOP, UML, testing techniques). SOLID Principles \n2 \n \n \n \nTutoring, \nonsite/GitHub \nassignments \ndevelopment \nand discussions \nDatabase connections and operations \n2 \nGRASP and MVP Pattern \n2 \nMVC and MVVM \n2 \nDomain-driven design - Entities, aggregates, repositories \n2 \nService-oriented design \n2 \nData Access patterns \n2 \nXML and JSON \n2 \nFront-end patterns \n2 \nCreational Design Patterns \n2 \nStructural Design Patterns \n2 \nBehavioral Design Patterns \n2 \nCatch-up Session \n2 \nReview and exam preparation \n2 \nBibliography  \nLab tutorial \nJava tutorial - docs.oracle.com/javase/tutorial/ \nC# tutorial – msdn.microsoft.com \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Juval Lowy, Righting software, O’Reilly, 2020 ",
+        "2. Mark Richards, Software Architecture Patterns, O’Reilly, 2015 ",
+        "3. Vaughn Vernon, Domain Driven Design Distilled, Addison Wesley, 2016 ",
+        "4. Ian Gorton, Essential Software Architecture, Springer, second ed. 2011. ",
+        "5. Taylor, R., Medvidovic, N., Dashofy, E., Software Architecture: Foundations, Theory, and Practice, 2010, Wiley. ",
+        "6. Len Bass, Paul Clements, Rick Kazman, Software Architecture in Practice, 3rd edition, 2013. ",
+        "7. Buschmann, Frank, Regine Meunier, Hans Rohnert, Peter Sornmerlad, and Michael Stal. 2001. Pattern-oriented ",
+        "8. Fowler Martin, Patterns of Enterprise Application Architecture, Addison-Wesley Professional, 2002. ",
+        "9. E. Gamma, R. Helm, R. Johnson, and J. Vlissides. Design Patterns. AddisonWesley, 1995. ",
+        "10. Craig Larman, Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative ",
+        "9. Bridging course contents with the expectations of the representatives of the community, ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nAbility to understand requirements, \nanalyse alternative solutions and design an \nappropriate solution, attendance, activity \n(course_eval) \nwritten exam, Moodle quizzes \nduring the semester \np = 60% \nSeminar \n - \n - \n - \nLaboratory \nAnalyse requirements and alternative \nsolutions, design an appropriate solution \nand implement it, attendance, activity \n(lab+proj_eval) \nAssignments, \nproject deliverables \nGithub \n1 - p \nProject \n - \n - \n - \nMinimum standard of performance: \nGrade calculus: p * course_eval + (1-p)* lab+proj_eval \nConditions for participating in the final exam: Lab Grade ≥ 5 AND Project Grade ≥ 5 Conditions \nfor promotion: final grade ≥ 5, course_eval ≥ 5 \n \n \n \n \n \n \n \n \n4/4",
+    "dates": "22.05.2024 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \nProf.dr.eng. Mihaela Dînșoreanu \nApplications \nLect.dr.info. Anca-Elena Iordan \n \n \nDate of approval in the department"
+}

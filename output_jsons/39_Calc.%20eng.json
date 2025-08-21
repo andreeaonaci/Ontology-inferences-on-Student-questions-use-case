@@ -1,0 +1,70 @@
+{
+    "file_name": "39_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "39.",
+    "course_name": "Computer networks",
+    "lecturers": [
+        {
+            "email": "Vasile.Dadarlat@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Vasile Dădârlat - Vasile.Dadarlat@cs.utcluj.ro"
+        },
+        {
+            "email": "Adrian.Peculea@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Peculea Adrian - Adrian.Peculea@cs.utcluj.ro"
+        },
+        {
+            "email": "Bogdan.Iancu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Iancu Bogdan - Bogdan.Iancu@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "6",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n7 \n(b) Supplementary study in the library, online and in the field \n3 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n7 \n(d) Tutoring \n(e) Exams and tests \n2 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n19 \n3.5 Total hours per semester (3.2+3.4) \n75 \n3.6 Number of credit points \n3",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "3",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nN/A \n4.2 Competence \nPhysics (electricity), Basic knowledge in programming languages (C, Java, C#, \nPython) \nComputer architecture, Operating systems",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, projector, computer \n5.2. For the applications \nClassroom, PC with internet access, Computer networks equipment and \nsoftware (simulators, emulators, network analysis tools) \nLaboratory attendance is mandatory",
+    "specific_competences": "6.1 Professional competences \nC2: Designing hardware, software and communication components \nC2.1: Describing the structure and functioning of computational, \ncommunication and software components and systems \n2/4 \n \nC2.2: Explaining the role, interaction and functioning of hardware, software and \ncommunication components \nC2.3: Building the hardware and software components of some computing \nsystems using algorithms, design methods, protocols, languages, data structures, \nand technologies \nC2.4: Evaluating the functional and non-functional characteristics of the \ncomputing systems using specific metrics \nC2.5: Implementing hardware, software and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nThe main objective of the course is the introductory presentation of the main \ntypes of communication networks, to enable students to analyze, design and \nimplement the interconnection of computers in a network and the \ninterconnection of networks. Teamwork, working with partial and contradicting \nspecifications \n7.2 Specific objectives \nEach student is able to design LAN’s software & hardware architecture. To \nachieve the main objective, the following specific objectives are pursued: \n• Basic elements in the theory of data transmission; \n• The main types of local networks; \n• Knowledge of Internet architecture; \n• Knowledge of the main application services on the Internet",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. Concepts, network types, characteristics, evolution, \n2 \nstandards \nISO-OSI Reference model and Internet’s TCP/IP protocol stack. \nOSI abstract model presentation, description of protocol \n2 \nfunctions for every layer. General presentation for TCP/IP \nprotocol stack \nPresentation on the \nblackboard, \npresentation of slides, \ndiscussions (Q&A), \nData transmission techniques. Data transmission concepts, analog \nand digital transmission techniques, coding, communication \n2 \nchannels \nTypes of computer networks. Architectures, evolution, \n2 \nconsultations. \ntopologies, physical parameters \nThe use of \n2 \nPhysical level. Transmission media, characteristics, performances, \nmultimedia means, \nconnectors, structured cabling system \ninteractive teaching \n2 \nMedium access control. Medium access techniques for local \nstyle, offering \n(wired and wireless) and wide area networks \nprograms for self- \nData Link level. Functions, problems, protocols, case study: HDLC \n2 \ntesting, involvement \nLocal Area Computer Networks. Fundamentals, architectures, \n2 \nin research contracts, \nevolution \nconsultations. \nLocal Area Computer Networks. Systems, performances \n2 \nComputer Networks Interconnection. Devices for network \n2 \nOnline: collaborative \ninterconnection; presentation of bridges, switches and routers \nplatforms (Teams, \nInternet access. IP (+ ICMP), IPv6 (+IGMP) protocols. Address \n2 \nMoodle, Skype, etc.) \nresolution protocol. Routing protocols \nTransport level protocols. TCP protocol; congestion control. TCP \n2 \nand UDP sockets \nGeneral introduction to Internet applications. File transfer. \n2 \nElectronic mail, multimedia transmissions, network management \nGeneral introduction to Internet applications. Security issues \n2 \nBibliography \n1. V.Dadarlat, E.Cebuc - Reţele Locale de Calculatoare - de la cablare la interconectare, \n(Microinformatica), Cluj, 2006, ISBN 973-650-161-2 \nEditura Albastra \n3/4 \n \n \n2. W. Stallings, Data and Computer Communications; Prentice Hall , 2004-2014 \n3. A. Tanenbaum – Computer Networks, Prentice Hall, 2005- 2010 (A. S. Tanenbaum, Reţele de Calcultoare; Agora \nPress) \n4. L. Peterson, B. Davie – Computer Networks, Fifth Edition: A Systems Approach 5th Edition, Morgan Kaufmann, 2013 \n5. https://moodle.cs.utcluj.ro/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory presentation; PPE elements; Introduction to computer \n2 \nPractical exercises \nBrief presentation of \npossible solutions \nSelf testing \nprogrammes \nnetworks \nIntroduction to Wireshark and Cisco Packet Tracer \n2 \nCopper based transmission media and UTP cabling \n2 \nOptical fibers and components \n2 \nStructured cabling \n2 \nNetwork layer – IPv4 fundamentals \n2 \nNetwork layer – IPv4 routing and DHCP \n2 \nNetwork layer – IPv6 \n2 \nApplication layer: network programming with sockets \n2 \nEthernet, ARP and NDP \n2 \nVLANs, trunking and inter-VLAN routing \n2 \nLayer 2 networks, Spanning tree protocol, link aggregation and \n2 \nEtherchannel \nSecurity threats in computer networks \n2 \nLaboratory test \n2 \nBibliography \n1. A. Peculea, B. Iancu, S. Buzura, V. Rațiu, coordinatori: V. Dădârlat, E. Cebuc, Computer networks. Practical \nactivities, Ed. U.T. PRESS, 978-606-737-633-3, 2023 \n2. W. Stallings, Data and Computer Communications; Prentice Hall , 2004-2014 \n3. A. Tanenbaum – Computer Networks, Prentice Hall, 2005- 2010 (A. S. Tanenbaum, Reţele de Calcultoare; Agora \nPress) \n4. https://moodle.cs.utcluj.ro/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. V.Dadarlat, E.Cebuc - Reţele Locale de Calculatoare - de la cablare la interconectare, ",
+        "2. W. Stallings, Data and Computer Communications; Prentice Hall , 2004-2014 ",
+        "3. A. Tanenbaum – Computer Networks, Prentice Hall, 2005- 2010 (A. S. Tanenbaum, Reţele de Calcultoare; Agora ",
+        "4. L. Peterson, B. Davie – Computer Networks, Fifth Edition: A Systems Approach 5th Edition, Morgan Kaufmann, 2013 ",
+        "5. https://moodle.cs.utcluj.ro/ ",
+        "1. A. Peculea, B. Iancu, S. Buzura, V. Rațiu, coordinatori: V. Dădârlat, E. Cebuc, Computer networks. Practical ",
+        "2. W. Stallings, Data and Computer Communications; Prentice Hall , 2004-2014 ",
+        "3. A. Tanenbaum – Computer Networks, Prentice Hall, 2005- 2010 (A. S. Tanenbaum, Reţele de Calcultoare; Agora ",
+        "4. https://moodle.cs.utcluj.ro/ ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nInteractivity and initial preparation, \nintermediary and final written \nexaminations \nWritten exam \n60% \nSeminar \nLaboratory \nQuality of practical work, participation \nContinuous assessment, final \nwritten colloquium \n40% \nProject \nMinimum standard of performance: \nGrade calculus: 40% laboratory + 60% final exam \nConditions for participating in the final exam: Laboratory ≥ 5 \nConditions for promotion: grade ≥ 5 \nCourse content is kept state of the art by using latest protocols and devices available on the market. \nThe discipline is a domain discipline in Computers and Information Technology, its content being both classic and \nmodern, familiarizing students with design principles for computer networks. The content of the discipline was \ndiscussed with other universities and important companies from Romania, Europe and the USA and evaluated by \nRomanian government agencies (CNEAA and ARACIS). \n4/4",
+    "dates": "07.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \nProf.dr.eng. Vasile Dădârlat \nApplications \nAssoc.prof.dr. eng. Peculea Adrian \nAssoc.prof.dr.eng. Iancu Bogdan \n \nDate of approval in the department"
+}

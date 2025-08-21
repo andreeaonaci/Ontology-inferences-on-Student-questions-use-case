@@ -1,0 +1,67 @@
+{
+    "file_name": "2_Calc%20en.pdf",
+    "institution": "",
+    "faculty": "",
+    "department": "",
+    "field_of_study": "",
+    "cycle": "",
+    "program": "",
+    "form_of_education": "",
+    "subject_code": "",
+    "course_name": "Linear Algebra  and Analytical Geometry",
+    "lecturers": [
+        {
+            "email": "radu.peter@math.utcluj.ro",
+            "line": "Prof. dr. Radu Peter- radu.peter@math.utcluj.ro"
+        },
+        {
+            "email": "radu.peter@math.utcluj.ro",
+            "line": "Prof. dr. Radu Peter- radu.peter@math.utcluj.ro"
+        },
+        {
+            "email": "Liana.Timbos@math.utcluj.ro",
+            "line": "Lect. dr. Liana Timbos - Liana.Timbos@math.utcluj.ro"
+        }
+    ],
+    "year_of_study": "",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF/DOB \nDI – Impusă, DOp – opțională, DFac – facultativă \n \n \n3.  Estimated total time \n3.1 Number of hours per week \n4 \n3.2 lectures \n2 \n3.3 \napplications \n2 \n3.4 Total hours in the teaching plan \n104 \n3.5 lectures \n28 \n3.6 \napplications \n28 \nIndividual study \nHours \nManual, lecture material and notes, bibliography \n20 \nSupplementary study in the library, online, and in the field \n4 \nPreparation for seminars/laboratory works, homework, reports, portfolios, essays \n21 \nTutoring \n0 \nExams and tests \n3 \nOther activities \n0 \n3.7 \nTotal hours of individual study \n48 \n \n3.8 \nTotal hours per semester \n104 \n3.9 \nNumber of credit points \n4 \n \n \n \n4. Pre-requisites (where appropriate) \n4.1 \nCurriculum \nBasic knowledge of Linear Algebra and Analytic Geometry \n4.2 \nCompetence \nCompetences in elementary Linear Algebra and Analytic Geometry: matrices, \ndeterminants, linear systems, vectors and lines in plane \n \n5. Requirements (where appropriate) \n5.1 \nFor the course \nBlackboard, video projector \n5.2 \nFor the applications \nBlackboard, video projector \n \n6. Specific competences \n \n6.1 Professional competences \n• \nC1.1. Professional communication using scientific concepts, theory and methods \nused in system engineering. C1.2. Presentation and motivation of solution to \nproblems from system engineering using techniques, concepts and principles \nfrom mathematics, physics, etc. \n• \nC1.3. solving usual problems in system engineering by identifying techniques, \nprinciples and methods from mathematics. \n• \nC1.4. Identifying the potential, advantages and disadvantages of methods from \nsystem engineering, documentation of projects and using mathematical \nmethods. \n• \nC1.5.Use of mathematical methods in projects in system engineering. \n6.2 Cross competences \nN/A \n \n7. Discipline objectives (as results from the key competences gained) \n7.1 \nGeneral objective \nA presentation of the concepts, notions, methods and fundamental \ntechniques used in linear algebra and analytic geometry. \n7.2 \nSpecific objectives \nUse of the matrix calculus (in the general context of linear algebra) in order \nto solve problems in engineering. \nUse of the vectorial calculus (in the general context of analytic geometry) in \nmodelling and solving practical problems concerning spatial forms. \n \n              8. Contents \n8.1. Lecture (syllabus) \nTeaching methods \nNotes \nVectors in plane and space. \n \n \n \n \n \nExplanation \nDemonstration \nCollaboration \nInteractive \nactivities \nLines and planes. \nVectror spaces: defntion, examles, subsaces, sums of subspaces. \nBasis and dimensions. Linar indpendence. Change of basis. \nInner product spaces (I): definition, examples, computations, orthonormal basis, \nSchwarz inequalty, orthogonal complement. \nInner product spaces (II): Gram-Schmidt ortogonalization process, Gram \ndeteminants. Linear manifolds, distances. \nLinear maps (I): definition, kernel, image, injective and surjective maps. \nLinear maps (II): the matrix of a linear map. \nEigenvectors and eigenvalues of operators (and associated matrix). \nCharacteristic polynomial. Cayley-Hamilton thoerem. Diagonal form. \nDiagonaziabel operators. \nThe Jordan canonical form for operators (and associated matrix). Jordan basis, \nthe Jordan matrix. \nFunctions of a matrix. The n-th power of a matrix. Elementary functions of a \nmatrix. \nThe adjoint operator. Definition, properties, examples. \nSpecial operators, Properties of eigenvalues and eigenvectors. \nBilinear forms, quadratic forms. The associated matrix. \nConics and quadrics. Reduction to a canonical form. Geometric properties. \nBibliography \n1. Ioan Radu Peter, Szilard Laszlo, Adrian Viorel , Elements of Linear Algebra, Mediamira 2014, \nhttps://algappl.utcluj.ro/ \n2. D. Cimpean, D. Inoan, I. Rasa, An invitation to Linear Algebra and Analytic Geometry, Ed. Mediamira, 2012 \n3. V. Pop, I. Rasa, Linear Algebra with Applications to Markov Chains, Ed. Mediamira, 2005 \n8.2. Applications (Seminars) \nTeaching methods \nNotes \nLinear systems, matrices, determinants. \n \n \n \n \nVectorial geometry. Determinants. Exercises. \nProblems in analytical geometry: lines and planes. Applications. \nLinear spaces, basis, dimension, direct sums. \n \nLinear indpenedence, basis, dimensions. \n \nExplanation \nDemonstration \nCollaboration \nInteractive  \nactivities \nInner product spaces (I): definition, examples, computations, orthonormal basis, \nSchwarz inequalty, orthogonal complement. \nInner product spaces (II): Gram-Schmidt ortogonalization process, Gram \ndeteminants. Linear manifolds, distances. \nLinear maps (I): definition, kernel, image, injective and surjective maps. \nLinear maps (II): the matrix of a linear map. Applications. \nEigenvalues and eivectors. Diagonalizable linear maps. \nJordan canonical form I. Applications. \nJordan canonical form II, Jordan basis. Special operators. \nBilinear forms, quadratic forms. Applications. \nConics and quadrics, reduction to a canonical form. Recapitulative problems. \nBibliography \n1. Ioan Radu Peter, Szilard Laszlo, Adrian Viorel , Elements of Linear Algebra, Mediamira 2014, \nhttps://algappl.utcluj.ro/ \n2. D. Cimpean, D. Inoan, I. Rasa, An invitation to Linear Algebra and Analytic Geometry, Ed. Mediamira, 2012 \n3. V. Pop, I. Corovei, Algebra pentru ingineri. Culegere de probleme, Ed. Mediamira, 2003. \n \n9. Bridging course contents with the expectations of the representatives of the community, professional \nassociations and employers in the field \n  Collaboration with engineers in order to identify and solve problems raised by the market. \n \n      10. Evaluation \nActivity type \n10.1 Assessment criteria \n10.2 Assessment methods 10.3 Weight in the final grade \nCourse \nAbilities of understanding and \nusing creatively the concepts and \nproofs \nWritten examination \n20% \nApplications \nAbilities of solving problems and \napplying algorithms \nWritten examination \n80% \n10.4. Minimum standard of performance \nAbility to present coherently a theoretical subject and to solve problems with practical content. \n \n \nDate of filling in  \n26.05.2024 \nTeachers \nTitle First name Last Name \nSignature \nCourse \n Prof.dr. Ioan Radu Peter \nApplications \n Prof.dr. Ioan Radu Peter \n Lect. Liana Timbos \n \nDate of approval in the department \n20.02.2024 \nHead of Department of Mathematics, \nProf.dr. Dorian Popa \n \nDate of approval by the Faculty Council \n22.02.2024 \n \nDean, \nProf.dr.eng. Mihaela Dînșoreanu",
+    "hours": "",
+    "parsed_hours": {},
+    "credits": "",
+    "prerequisites": "(where appropriate) \n4.1 \nCurriculum \nBasic knowledge of Linear Algebra and Analytic Geometry \n4.2 \nCompetence \nCompetences in elementary Linear Algebra and Analytic Geometry: matrices, \ndeterminants, linear systems, vectors and lines in plane",
+    "requirements": "(where appropriate) \n5.1 \nFor the course \nBlackboard, video projector \n5.2 \nFor the applications \nBlackboard, video projector",
+    "specific_competences": "s \n \n6.1 Professional competences \n• \nC1.1. Professional communication using scientific concepts, theory and methods \nused in system engineering. C1.2. Presentation and motivation of solution to \nproblems from system engineering using techniques, concepts and principles \nfrom mathematics, physics, etc. \n• \nC1.3. solving usual problems in system engineering by identifying techniques, \nprinciples and methods from mathematics. \n• \nC1.4. Identifying the potential, advantages and disadvantages of methods from \nsystem engineering, documentation of projects and using mathematical \nmethods. \n• \nC1.5.Use of mathematical methods in projects in system engineering.",
+    "cross_competences": "N/A",
+    "objectives": "s (as results from the key competences gained) \n7.1 \nGeneral objective \nA presentation of the concepts, notions, methods and fundamental \ntechniques used in linear algebra and analytic geometry. \n7.2 \nSpecific objectives \nUse of the matrix calculus (in the general context of linear algebra) in order \nto solve problems in engineering. \nUse of the vectorial calculus (in the general context of analytic geometry) in \nmodelling and solving practical problems concerning spatial forms.",
+    "lectures_content": "",
+    "applications_content": "",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3.  Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "6. Specific competences ",
+        "1. Professional communication using scientific concepts, theory and methods ",
+        "2. Presentation and motivation of solution to ",
+        "3. solving usual problems in system engineering by identifying techniques, ",
+        "4. Identifying the potential, advantages and disadvantages of methods from ",
+        "7. Discipline objectives (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Lecture (syllabus) ",
+        "1. Ioan Radu Peter, Szilard Laszlo, Adrian Viorel , Elements of Linear Algebra, Mediamira 2014, ",
+        "2. D. Cimpean, D. Inoan, I. Rasa, An invitation to Linear Algebra and Analytic Geometry, Ed. Mediamira, 2012 ",
+        "3. V. Pop, I. Rasa, Linear Algebra with Applications to Markov Chains, Ed. Mediamira, 2005 ",
+        "2. Applications (Seminars) ",
+        "1. Ioan Radu Peter, Szilard Laszlo, Adrian Viorel , Elements of Linear Algebra, Mediamira 2014, ",
+        "2. D. Cimpean, D. Inoan, I. Rasa, An invitation to Linear Algebra and Analytic Geometry, Ed. Mediamira, 2012 ",
+        "3. V. Pop, I. Corovei, Algebra pentru ingineri. Culegere de probleme, Ed. Mediamira, 2003. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation ",
+        "4. Minimum standard of performance "
+    ],
+    "evaluation": "Activity type \n10.1 Assessment criteria \n10.2 Assessment methods 10.3 Weight in the final grade \nCourse \nAbilities of understanding and \nusing creatively the concepts and \nproofs \nWritten examination \n20% \nApplications \nAbilities of solving problems and \napplying algorithms \nWritten examination \n80% \n10.4. Minimum standard of performance \nAbility to present coherently a theoretical subject and to solve problems with practical content.",
+    "dates": ""
+}

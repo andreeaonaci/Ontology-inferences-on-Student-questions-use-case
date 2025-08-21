@@ -1,0 +1,71 @@
+{
+    "file_name": "27_Calc.%20eng.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science/ Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "27.",
+    "course_name": "Computer Assisted Graphics",
+    "lecturers": [
+        {
+            "email": "dorian.gorgan@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Gorgan Dorian - dorian.gorgan@cs.utcluj.ro"
+        },
+        {
+            "email": "victor.bacu@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Bacu Victor - victor.bacu@cs.utcluj.ro"
+        },
+        {
+            "email": "adrian.sabou@cs.utcluj.ro",
+            "line": "Lect.dr.eng. Adrian Sabou - adrian.sabou@cs.utcluj.ro"
+        },
+        {
+            "email": "constantin.nandra@cs.utcluj.ro",
+            "line": "Lect dr.eng. Constantin Nandra - constantin.nandra@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "II",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n \n3.2 Number of hours per \nsemester \n56 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n6 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n3 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n44 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "56 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer programming (C language) \n4.2 Competence \nApplications development in C programming language",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, computer \n5.2. For the applications \nLaboratory attendance is mandatory \nStudy of laboratory materials from the server",
+    "specific_competences": "6.1 Professional competences \nC3 – Problems solving using specific Computer Science and Computer \nEngineering tools (4 credits) \nC3.1 – Identifying classes of problems and solving methods that are specific to \ncomputing systems \nC3.2 – Using interdisciplinary knowledge, solution patterns and tools, making \nexperiments and interpreting their results \n2/4 \n \nC3.3 – Applying solution patterns using specific engineering tools and \nmehods \nC3.4 – Evaluating, comparatively and experimentally, the available \nalternative solutions for  performance optimization \nC3.5 – Developing and implementing informatic solutions for concrete \nproblems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nLearning about the architecture of a graphic system, the study of the graphic \npipeline, the study of 2D graphic algorithms \n7.2 Specific objectives \n1. Creation of the graphical model of a scene of objects \n2. Implementation of the basic algorithms that form the core of a graphic \nsystem \n3. Development of graphic applications in a high-level programming \nlanguage (C, C++) \n4. Implementation of the main phases of the graphic transformation \npipeline",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. History. Examples \n2 \nNew multimedia \nteaching approaches \nwill be used in \nclasses. \n \nThe course is \ninteractive and \nincludes \ndemonstrations that \nexemplify graphical \nmethods and \nalgorithms. \n \n \nDuring the \nsemester and \nbefore each \nexam there \nare a few \npreparation \nhours \nplanned. \nGraphics systems – architecture, standards \n2 \nGraphics devices – logic and physics devices, input, output and \ninteractive devices \n2 \nGraphics transformations pipeline – 2D and 3D transformations. \nMatrix operators \n2 \nMathematics in computer graphics \n2 \nLines scan conversion algorithms \n2 \nCircles scan conversion algorithms \n2 \nPolygons scan conversion algorithms \n2 \nClipping algorithms – point, line, polygon and text \n2 \nProjections and viewing transformations \n2 \nPhotorealistic presentation of 3D objects – concepts, algorithms, \nexamples \n2 \nColor models – color perception, color space and standards, color \nin software design \n2 \nGraphics formats – vector and raster formats, data compression , \nWeb technologies \n2 \nGraphics pattern grammars \n2 \nBibliography \n1. Foley J.D., van Dam, A., Feiner, S.K., Hughes, J.F., \"Computer Graphics. Principles and Practice\". Addison-Wesley \nPublishing Comp.  \n2. Watt A., \"3D Computer Graphics\". Addison-Wesley. \nIn virtual library \nCourse resources, https://moodle.cs.utcluj.ro/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nIntroduction to SDL \n2 \nDocumentation and \nexamples will be \navailable to the \nstudents, prior to the \nlaboratory classes, \non a dedicated \nserver. The students \nwill work \nindependently but \nEach student \nwill have to \ndevelop a \nspecific \nproject \nbased on the \nknowledge \nacquired at \nthe \nMathematics in computer graphics: vectors \n2 \nMathematics in computer graphics: matrices \n2 \nGraphics transformations \n2 \nGraphics transformations in SDL \n2 \nLine rasterization using the Bresenham algorithm \n2 \nClipping algorithms for graphical primitives \n2 \nViewing transformations \n2 \nTriangle rasterization using barycentric coordinates \n2 \n3/4 \n \nIntermediate assessment \n2 \nwill also be assisted \nby the teacher. \n \nlaboratory \nhours. \nHidden surface removal using the z-buffer algorithm \n2 \nBezier curves \n2 \nColor computation \n2 \nFinal assessment \n2 \nBibliography \nIn virtual library \nCourse and practical works, https://moodle.cs.utcluj.ro/",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Creation of the graphical model of a scene of objects ",
+        "2. Implementation of the basic algorithms that form the core of a graphic ",
+        "3. Development of graphic applications in a high-level programming ",
+        "4. Implementation of the main phases of the graphic transformation ",
+        "8. Contents ",
+        "1. Foley J.D., van Dam, A., Feiner, S.K., Hughes, J.F., \"Computer Graphics. Principles and Practice\". Addison-Wesley ",
+        "2. Watt A., \"3D Computer Graphics\". Addison-Wesley. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nThe written exam evaluates the \nunderstanding of the information \npresented in classes and the ability to \napply this knowledge.  \nThe activity in class evaluates the active \ninvolvement of the students in the \nteaching process and their participation \nto the discussions, debates and other \nclass activities during the entire semester. \n \n \nEvaluation is performed \nthrough written exam and \nactivity at the course.  \n \n \n50% (E)  \n \n \n \n10% (AC) \nLaboratory  \nLaboratory assessment evaluates the \npractical abilities obtained by the \nstudents. Through homework \nassignments the students have the \nopportunity to develop their skill in \napplying the notions, concepts and \nmethods presented in class.  \n \nEvaluation is performed \nthrough written and practical \nexam. \n \n \n40% (L) \nMinimum standard of performance:  \nGraduation requirement: M≥5; final mark M=0.5*E+0.4*L+0.1*AC \nCondiția de participare la examen: L≥5",
+    "dates": "29.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nProf.dr.eng. Dorian Gorgan \n \nApplications \nAssoc.prof.dr.eng. Victor Bacu \n \nLect.dr.eng. Adrian Sabou \n \nLect.dr.eng. Constantin Nandra \n \n \n \n4/4 \n \nDate of approval in the department"
+}

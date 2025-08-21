@@ -1,0 +1,66 @@
+{
+    "file_name": "31_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "31.",
+    "course_name": "Structure of Computer Systems",
+    "lecturers": [
+        {
+            "email": "Gheorghe.Sebestyen@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Gheorghe Sebestyen - Gheorghe.Sebestyen@cs.utcluj.ro"
+        },
+        {
+            "email": "anca.hangan@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Anca Hângan - anca.hangan@cs.utcluj.ro"
+        },
+        {
+            "email": "madalin.neagu@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Mădălin Neagu - madalin.neagu@cs.utcluj.ro"
+        },
+        {
+            "email": "Tudor.Coroian@cs.utcluj.ro",
+            "line": "Eng. Tudor Coroian - Tudor.Coroian@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "5",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which Course \n2 \nSeminars\nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 \nof which Course 28 Seminars\nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n20 \n(b) Supplementary study in the library, online and in the field \n17 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n15 \n(d) Tutoring \n0 \n(e) Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n55 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nDigital system design, Computer architecture \n4.2 Competence \nUnderstand and operate with basic concepts regarding computer system’s \nhardware",
+    "requirements": "(where appropriate) \n5.1. For the course \n5.2. For the applications",
+    "specific_competences": "6.1 Professional competences \nC2 – Designing hardware, software and communication components (5 \ncredits) \nC2.1 – Describing the structure and functioning of computational, \ncommunication and software components and systems \nC2.2 – Explaining the role, interaction and functioning of hardware, software \nand communication components \n2/4 \n \nC2.3 – Building the hardware and software components of some computing \nsystems using algorithms, design methods, protocols, languages, data \nstructures, and technologies \nC2.4 – Evaluating the functional and non-functional characteristics of the \ncomputing systems using specific metrics \nC2.5 – Implementing hardware, software and communication systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nThe main goal of the course is to present in an accessible way advanced design \nmethods and techniques used in today’s microprocessors and computer \nsystems \n7.2 Specific objectives \nTo study: \nMethods and metrics for computer performance assessment \nAdvanced CPU designs (pipelining, multicore, parallele and distributed \ncomputing) \nMemory hierarchies: cache memory, virtual memory, new DRAM \ntechnologies \nRISC architecture \nParallel computers architectures – hardware issues and solutions",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. Computer Performance Parameters and Methods of \n2 \nLecture based on \nslides, onsite  \n \nImprovement \nComputer performance and optimality, Benchmarking \n2 \nThe Arithmetical and Logical Unit (ALU) \n2 \nThe Central Processing Unit (CPU) – MIPS architecture, pipeline, \n2 \nhazard cases \nThe Central Processing Unit – advance techniques: Scoreboard \n2 \nmethod, Tomasulo’s algorithm, Branch prediction techniques \nThe Central Processing Unit – multi-core systems \n2 \nMicroprocessors – basic components and advanced \n2 \nimplementations \nMemory System – memory technologies (SRAM, DRAM) and \n2 \ndesign principles \nMemory Hierarchies – cache and virtual memory \n2 \nInterconnection Systems – serial and parallel synchronous and \n2 \nasynchronous buses, multipoint interconnections \nParallel Computer Architectures - different levels of parallel \n2 \nexecution \nRISC Architectures – principles and implementation examples \n2 \nDistributed Computing – GRID and Cloud Systems \n2 \nTechnological Perspectives in Computer Architectures \n2 \nBibliography \n1. Gorgan Dorian, Sebestyen Gheorghe, Structura Calculatoarelor, Editura albastra, Cluj-Napoca 2005 \n2. Hennessy John, Patterson David, Computer architecture, a Quantitative Approach, Ed. Elsevier, 2007 \n3. Baruch, Z. F., Structure of Computer Systems, U.T.PRES, Cluj-Napoca, 2002, ISBN 973-8335-44-2.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nMeasuring the performance of computer systems with \n2 \nPractical designs, \nexperiments and \nresults assessment, \nonsite  \nbenchmarks \nCPU performance monitoring using the Time-Stamp Counter \n2 \nregister \nProgramming elements in VHDL \n2 \nDesign of ALU components \n2 \nFPGA Synthesis \n2 \n3/4 \n \nIntroduction to using PicoBlaze microcontroller with the Nexys3 \nboard \n2 \n \nImplementation of a MIPS processor in VHDL - 1 \n2 \nImplementation of a MIPS processor in VHDL - 2 \n2 \nImplementation of a pipelined MIPS processor in VHDL \n2 \nMemory design - 1 \n2 \nMemory design - 2 \n2 \nAdvanced Hardware Design Techniques \n2 \nDesign implementations on NEXYS 3 board \n2 \nLaboratory Colloquy \n2 \nTopics for Project Assignments: Implementation of arithmetic \ncircuits; Design and implementation of processors and \ncontrollers; Signal Processing; Hardware implementation of DSP \nand image processing algorithms; Design of I/O interfaces. \nBibliography \nLaboratory works at http://users.utcluj.ro/~ancapop/scs.html \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Gorgan Dorian, Sebestyen Gheorghe, Structura Calculatoarelor, Editura albastra, Cluj-Napoca 2005 ",
+        "2. Hennessy John, Patterson David, Computer architecture, a Quantitative Approach, Ed. Elsevier, 2007 ",
+        "3. Baruch, Z. F., Structure of Computer Systems, U.T.PRES, Cluj-Napoca, 2002, ISBN 973-8335-44-2. ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nTheoretical knowledge level \n \nWritten exam, onsite  \n \n60% \nSeminar \n- \nLaboratory \nHardware Design skills \n \nPractical evaluation, onsite  \n \n20 % \nProject \n20 % \nMinimum standard of performance: \nMinimum 5 for the Course and for the Application assessment \nGrade calculus: 60% written exam + 20% laboratory evaluation + 20% project evaluation \nConditions for participating in the final exam: Laboratory ≥ 5, Project ≥ 5 \nConditions for promotion: final grade ≥ 5",
+    "dates": "07.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nProf. dr. eng. Gheorghe Sebestyen \nApplications \nAssoc. prof. dr. eng. Anca Hângan \nLect. dr. eng. Mădălin Neagu \nEng. Tudor Coroian \n4/4 \n \nDate of approval in the department"
+}

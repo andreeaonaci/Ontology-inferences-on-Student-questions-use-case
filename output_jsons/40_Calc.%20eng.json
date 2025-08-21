@@ -1,0 +1,114 @@
+{
+    "file_name": "40_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "40.",
+    "course_name": "Image processing",
+    "lecturers": [
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro - english"
+        },
+        {
+            "email": "Radu.Danescu@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Radu Dănescu - Radu.Danescu@cs.utcluj.ro - romanian"
+        },
+        {
+            "email": "Tiberiu.Marita@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Tiberiu Mariţa - Tiberiu.Marita@cs.utcluj.ro – romanian"
+        },
+        {
+            "email": "Florin.Oniga@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Florin Oniga - Florin.Oniga@cs.utcluj.ro - english"
+        },
+        {
+            "email": "Tiberiu.Marita@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Tiberiu Mariţa - Tiberiu.Marita@cs.utcluj.ro – romanian"
+        },
+        {
+            "email": "Delia.Mitrea@cs.utcluj.ro",
+            "line": "Conf. dr. eng. Delia Mitrea - Delia.Mitrea@cs.utcluj.ro"
+        },
+        {
+            "email": "Raluca.Brehar@cs.utcluj.ro",
+            "line": "Conf. dr. eng. Raluca Brehar - Raluca.Brehar@cs.utcluj.ro"
+        },
+        {
+            "email": "Ion.Giosan@cs.utcluj.ro",
+            "line": "Conf. dr. eng. Ion Giosan - Ion.Giosan@cs.utcluj.ro"
+        },
+        {
+            "email": "Cristian.Vancea@cs.utcluj.ro",
+            "line": "S.l. dr. eng. Cristian Vancea - Cristian.Vancea@cs.utcluj.ro"
+        },
+        {
+            "email": "Robert.VARGA@cs.utcluj.ro",
+            "line": "S.l. dr. eng. Robert Varga - Robert.VARGA@cs.utcluj.ro"
+        },
+        {
+            "email": "Cristian.Vicas@cs.utcluj.ro",
+            "line": "S.l. dr. eng. Cristian Vicas - Cristian.Vicas@cs.utcluj.ro"
+        },
+        {
+            "email": "Mircea.Muresan@cs.utcluj.ro",
+            "line": "Asist. drd. eng. Mircea Muresan - Mircea.Muresan@cs.utcluj.ro"
+        },
+        {
+            "email": "Ana.Rednic@cs.utcluj.ro",
+            "line": "Asist. drd. eng. Ana Rednic - Ana.Rednic@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "III",
+    "semester": "2",
+    "assessment_type": "(E – exam, C – colloquium, V – \nverification) \nE",
+    "subject_category": "DF – 1undamental, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, Dop – opțională, Dfac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n14 \n(b) Supplementary study in the library, online and in the field \n3 \nI Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n10 \n(d) Tutoring \n0 \nI Exams and tests \n3 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n30 \n3.5 Total hours per semester (3.2+3.4) \n100 \n3.6 Number of credit points \n4",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "4",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer programming (C/C++), Data structures and algorithms \n4.2 Competence \n Linear Algebra, Numerical methods, Special mathematics, Physics (optics).",
+    "requirements": "(where appropriate) \n5.1. For the course \nBlackboard, video projector, computer  \n2/4 \n \n5.2. For the applications \nWorkstations, specific software (Visual Studio, OpenCV, OpenCVApplication), \ne-learning platforms",
+    "specific_competences": "6.1 Professional competences \nC6 – Designing intelligent systems \nC6.1 – Describing the components of intelligent systems  \nC6.2 – Using domain-specific tools for explaining and understanding the \nfunctioning of intelligent systems \nC6.3 – Applying the fundamental methods and principles for specifying \nsolutions for typical problems using intelligent systems \nC6.4 – Choosing criteria and methods for the evaluation of quality, \nperformances and limitations of information systems \nC6.5 – Developing and implementing professional projects for intelligent \nsystems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nUnderstanding the concepts related to digital images, computer vision and \nimage processing. Learning and applying image processing methods, and \ndesigning specific applications. \n7.2 Specific objectives \n Learning, evaluation and use of image processing specific concepts, \nalgorithms and methods: digital image formats, camera model, statistical \nanalysis, image filtering, image enhancing and restauration, segmentation, \nmeasurement. \n Acquiring the capacity of finding optimal solutions for image processing \nalgorithm implementation, taking into consideration time and hardware \nconstraints. \n Acquiring the capacity of quantitative and qualitative assessment of results, \nalgorithms and systems for image processing. \n Learning the use of programming tools and image processing frameworks \n(Diblook, MS MFC, OPEN CV)",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction  \n2 \nInteractive teaching, \nusing oral \npresentations \nsupported by \nmultimedia tools, \nconsultations, \ninvolving students in \nresearch and \ndevelopment \nactivities. \n \n \nCamera model, the image formation process, coordinate \ntransforms, calibration. \n2 \n \nBinary image processing: Tresholding; Simple Geometric \nProperties \n2 \n \nBinary image processing: Labeling, Contour Tracing \n2 \n \nBinary image processing: Mathematical Morphology \n2 \n \nGrayscale image processing: Statistical properties, Image quality \nenhancement. \n2 \n \nGrayscale image processing: Convolution and Fourier Transform \n2 \n \nGrayscale image processing: Noise in images \n2 \n \nGrayscale image processing: Digital filtering. \n2 \n \nGrayscale image segmentation: Edge based segmentation \n2 \n \nMonocular and stereovision \n2 \n \nColor spaces. Color image processing \n2 \n \nImage Segmentation \n2 \n \nProblem solving \n2 \n \nBibliography \n1. R. C. Gonzales, R. E. Woods, “Digital Image Processing”,3rd Edition, Prentice Hall, 2008 \n2. E. Trucco, A. Verri, “Introductory Techniques for 3-D Computer Vision”, Prentice Hall, 1998. \n3. W.K. Pratt, Digital Image Processing: PIKS Inside, 3-rd Edition, Wiley & Sons 2001. \n4. G. X.Ritter, J.N. Wilson, “Handbook of computer vision algorithms în image algebra”, CRC Press, 2001. \n3/4 \n \n5. Frank Y. Shih, Image Processing And Pattern Recognition – Fundamentals and Techniques, Wiley & Sons, \nHoboken, New Jersey, 2010. \n6. A. Koschan, M. Abidi, Digital Color Image Processing, Wiley & Sons, 2008. \n7. L. G. Shapiro, G. C. Stockman, Computer Vision, Prentice Hall, 2000 \n8. S.Nedevschi, “Prelucrarea imaginilor si recunoasterea formelor”, Ed. Microinformatica, 1997. \n9. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, Image Processing \n– Laboratory Guide, UTPRES, Cluj-Napoca, 2016 \nOnline  \n10. T. Marita, R. Danescu, F. Oniga, S. Nedevschi,  “Prelucrarea imaginilor – Note de curs”,  \nhttp://users.utcluj.ro/~tmarita/IPL/IPCurs.htm, http://users.utcluj.ro/~rdanescu/teaching_pi.html \nhttps://users.utcluj.ro/~onigaf/files/IP.html, Ms Teams",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory  \nIntroduction to the OpenCV library \n2 \nPresentation using \nthe blackboard and \nmultimedia tools, e-\nlearning. \n \nExperiments and \nimplementation \nusing specific \nsoftware tools (MS \nVisual Studio, \nOpenCV) \n \nEvaluation of the \ndesign and \nimplementation \nphases. \n \n \nColor spaces \n2 \n \nThe histogram of intensity levels \n2 \n \nGeometrical features of binary objects \n2 \n \nBinary objects labeling \n2 \n \nBorder tracing algorithm. \n2 \n \nMorphological operations on binary images \n2 \n \nStatistical properties of grayscale images \n2 \n \nImage filtering in the spatial and frequency domains \n2 \n \nNoise modeling and digital image filtering \n2 \n \nEdge detection (1) \n2 \n \nEdge detection (2) \n2 \n \nEvaluation  \n2 \n \nEvaluation \n2 \n \nProject \n \nChoosing and discussing the project subject (weeks 1 and 2). \n1 \n \nDiscussing the literature study and the work schedule (weeks 3 \nand 4). \n1 \n \nAlgorithm design (weeks 5 and 6) \n1 \n \nPresentation of algorithm implementation. Intermediary \nevaluation (weeks 7 and 8). \n1 \n \nAlgorithm testing and validation. Quantitative and qualitative \nevaluation (weeks 9 and 10). \n1 \n \nAlgorithm optimization (weeks 11 and 12). \n1 \n \nFinal project assessment (weeks 13 and 14). \n1 \n \nBibliography \n1. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, “Image \nProcessing – Laboratory Guide”, UTPRES, Cluj-Napoca, 2016 \n2. S. Nedevschi, T. Marița, R. Dănescu, F. Oniga, R. Brehar, I. Giosan, C. Vicaș, Procesarea Imaginilor – \nÎndrumător de laborator, Editura U.T. Press, Cluj-Napoca,  2013. \n \n1. M. Tiberiu, R. Danescu, Florin Oniga si colectivul IPPRG:  laboratoy, \nhttp://users.utcluj.ro/~tmarita/IPL/IPLAB.htm, http://users.utcluj.ro/~rdanescu/teaching_pi.html, \nhttp://users.utcluj.ro/~igiosan/teaching_ip.html \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului. \n \n11. Bridging course contents with the expectations of the representatives of the community, professional \nassociations and employers in the field \nThe subject is part of the Computer Science and Information Technology curriculum, its contents combining \nfundamental and practical aspects used in the field of visual information processing (an ever growing domain). The \nsubject content is correlated with the specific curricula of other Universities, in Romania and abroad, and is \nevaluated by government agencies (CNEAA and ARACIS). The subject’s activities are meant to make the students \n4/4 \n \nfamiliar with the applications and the research directions of the image processing field, helped by the \ninternationally renowned experience of the teachers. \n \n12. Evaluation \nActivity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nTesting the theoretical knowledge \nacquired, and the practical abilities of \nproblem solving. \nWritten exam  \n50% \nSeminar \n- \n \n \nLaboratory  \nTesting the practical abilities of designing \nand implementing solutions to specific \nproblems. Attendance and activity. \nLab assessment (continuous \nevaluation of activity, written \nand oral verification), project \nassessment \n50% \nProject \nMinimum standard of performance:  \nModeling and implementation of solutions to specific engineering problems, using the domain’s formal apparatus. \nGrade calculus: 25% laboratory + 25% project + 50% final exam  \nConditions for participating in the final exam: Laboratory ≥ 5, Project ≥ 5 \nConditions for promotion: final exam ≥ 5 \n \n \nDate of filling in: \n16.06.2023 \nTeachers \nName \nSemnătura \nLecture \nProf. dr. eng. Florin Oniga \n \nProf. dr. eng. Radu Danescu \n \nConf. dr. eng. Tiberiu Marita \n \nApplications \nProf. dr. eng. Florin Oniga \n \nConf. dr. eng. Delia Mitrea  \n \nConf. dr. eng. Raluca Brehar \n \nConf. dr. eng. Ion Giosan \n \nS.l. dr. eng. Robert Varga \n \nS.l. dr. eng. Cristian Vancea \n \nS.l. dr. eng. Cristian Vicas \n \nAsist. dr. eng. Mircea Muresan \n \nAsist. dr. eng. Ana Rednic \n \n \nDate of approval in the department  \n \n \n \nHead of department,  \nProf. dr. eng. Rodica Potolea \nDate of approval in the Faculty Council \nDean, \nProf. dr. eng. Liviu Miclea",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. R. C. Gonzales, R. E. Woods, “Digital Image Processing”,3rd Edition, Prentice Hall, 2008 ",
+        "2. E. Trucco, A. Verri, “Introductory Techniques for 3-D Computer Vision”, Prentice Hall, 1998. ",
+        "3. W.K. Pratt, Digital Image Processing: PIKS Inside, 3-rd Edition, Wiley & Sons 2001. ",
+        "4. G. X.Ritter, J.N. Wilson, “Handbook of computer vision algorithms în image algebra”, CRC Press, 2001. ",
+        "5. Frank Y. Shih, Image Processing And Pattern Recognition – Fundamentals and Techniques, Wiley & Sons, ",
+        "6. A. Koschan, M. Abidi, Digital Color Image Processing, Wiley & Sons, 2008. ",
+        "7. L. G. Shapiro, G. C. Stockman, Computer Vision, Prentice Hall, 2000 ",
+        "8. S.Nedevschi, “Prelucrarea imaginilor si recunoasterea formelor”, Ed. Microinformatica, 1997. ",
+        "9. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, Image Processing ",
+        "10. T. Marita, R. Danescu, F. Oniga, S. Nedevschi,  “Prelucrarea imaginilor – Note de curs”,  ",
+        "1. S. Nedevschi, T. Marita, R. Danescu, F. Oniga, R. Brehar, I. Giosan, S. Bota, A. Ciurte, V. Andrei, “Image ",
+        "2. S. Nedevschi, T. Marița, R. Dănescu, F. Oniga, R. Brehar, I. Giosan, C. Vicaș, Procesarea Imaginilor – ",
+        "1. M. Tiberiu, R. Danescu, Florin Oniga si colectivul IPPRG:  laboratoy, ",
+        "11. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "12. Evaluation "
+    ],
+    "evaluation": "",
+    "dates": "16.06.2023 \nTeachers \nName \nSemnătura \nLecture \nProf. dr. eng. Florin Oniga \n \nProf. dr. eng. Radu Danescu \n \nConf. dr. eng. Tiberiu Marita \n \nApplications \nProf. dr. eng. Florin Oniga \n \nConf. dr. eng. Delia Mitrea  \n \nConf. dr. eng. Raluca Brehar \n \nConf. dr. eng. Ion Giosan \n \nS.l. dr. eng. Robert Varga \n \nS.l. dr. eng. Cristian Vancea \n \nS.l. dr. eng. Cristian Vicas \n \nAsist. dr. eng. Mircea Muresan \n \nAsist. dr. eng. Ana Rednic \n \n \nDate of approval in the department"
+}

@@ -1,0 +1,63 @@
+{
+    "file_name": "10_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "10.00",
+    "course_name": "Electrotechnics",
+    "lecturers": [
+        {
+            "email": "Laura.Darabant@et.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Laura Darabant - Laura.Darabant@et.utcluj.ro"
+        },
+        {
+            "email": "Laura.Darabant@et.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Laura Darabant - Laura.Darabant@et.utcluj.ro"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n3 \nSeminars \nLaboratory \n1 \nProject \n3.2 Number of hours per \nsemester \n56 \nof which: Course \n42 Seminars \nLaboratory \n14 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n23 \n(b) Supplementary study in the library, online and in the field \n12 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n10 \n(e) Exams and tests \n4 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nMathematics I, II; Physics \n4.2 Competence \nN/A",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nThe presence of the lab is mandatory",
+    "specific_competences": "6.1 Professional competences \nC1 – Operating with basic Mathematical, Engineering and Computer Science \nconcepts \n• \nC1.1 – Recognizing and describing concepts that are specific to the fields \nof calculability, complexity, programming paradigms, and modeling \ncomputational and communication systems \n2/3 \n \n• \nC1.2 – Using specific theories and tools (algorithms, schemes, models, \nprotocols, etc.) for explaining the structure and the functioning of \nhardware, software and communication systems \n• \nC1.3 – Building models for various components of computing systems \n• \nC1.4 – Formal evaluation of the functional and non-functional \ncharacteristics of computing systems \n• \nC1.5 – Providing a theoretical background for the characteristics of the \ndesigned systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nOperating with basic concepts of electrical engineering \n7.2 Specific objectives \n1. Acquiring theoretical knowledge’s regarding electrotechnics. \n2. Acquiring practical skills regarding electrical circuits.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nElectric and magnetic quantities. Static electric and magnetic \n \n3 \n  \n \n \n \n   \n \n \n \n \n  Multimedia, \nPowerPoint \nPresentations, \nDemonstration board \nfields (the electric field in free space and in material, electric \ncurrent, the magnetic field in free space and in material) \nLaws and theorems of electromagnetic field \n3 \nElectrical capacitance, energy and forces \n3 \nMagnetic circuits. Self-inductance and mutual inductance. \n3 \nMagnetic energy and forces. \nBasic concepts, units and laws of circuit theory (characteristic \n \n3 \nvalues, power in sinusoidal regime, representation of sinusoidal \nfunctions by vectors and complex numbers) \nThe characterisation of the linear circuits in complex plane, the \n3 \ncomplex form of some theorems \nEquivalent impedances (series and parallel connection, without \n \n3 \nmutual inductance, with mutual inductance, real condenser, real \ninductance, air core transformer) \nResonance (in series, parallel, real, inductively coupled circuits, \npower factor improvement) \n3 \nTwo-port networks (equations, equivalent circuits, open-circuit \n \n3 \nand short-circuit tests, characteristic impedance, propagation \nconstant, filters) \nNetwork theorems (th superposition theorem, Thevenin-Norton \n3 \ntheorem, mesh or loop analysis, node analysis, matrix methods) \nTransient regime of linear circuits (continuity conditions, transient \n3 \nbehaviour of the R-L, R-C and R,L,C) \nTransient regime of linear circuits (the Laplace transform, \n3 \nDuhamel integral, state variable method) \nStudy-state periodic non-sinusoidal regime (Fourier expansion, \n3 \npower, network analysis) \nTransmission lines (the primary line parameters, the equations of \n \n3 \nthe transmission line, voltage and current waves on long lines, \ndistortionless lines) \nBibliography \n1. The Theory of Electric Circuits, authors: RV Ciupa, V. Ţopa, Casa Cartii de Stiinta Publishing House, 2003, ISBN \n973-9204-98-8 \n2. Simion, E., Maghiar, T., Electrotehnica, E.D.P., Bucureşti, 1982 \n3. Mocanu, C. I., Teoria câmpului electromagnetic, E.D.P., Bucureşti, 1981 \n3/3",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nDetermination of the spectrum and equipotential surfaces of an \nelectric field using a electrokinetic model \n1 \nPractical exercises \nThe study of a magnetic circuit. The measurement of the iron \nlosses using an oscilloscope \n1 \nRepresentation of sinusoidal functions by vectors and complex \nnumbers \n1 \nAnalysis of the R,L,C series and parallel circuits, of the voltage and \ncurrent resonances \n1 \nPower transfer in inductively coupled circuits \n1 \nThe study of a circuit in non-sinusoidal regime \n1 \nThe study of the transient regime, methods for solving circuits in \ntransient regime \n1 \nBibliography \n1. Răduleţ, R., Bazele electrotehnicii. Probleme., E.D.P., Bucureşti, 1981 \n2. Dan Doru Micu, Laura Darabant, Denisa Stet, Mihaela Cretu, Andrei Ceclan, Levente Czumbil, Teoria \ncircuitelor electrice. Probleme, UT Press, Cluj-Napoca, 978-606-737-140-6, 2016, 280 pagini; \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Acquiring theoretical knowledge’s regarding electrotechnics. ",
+        "2. Acquiring practical skills regarding electrical circuits. ",
+        "8. Contents ",
+        "1. The Theory of Electric Circuits, authors: RV Ciupa, V. Ţopa, Casa Cartii de Stiinta Publishing House, 2003, ISBN ",
+        "2. Simion, E., Maghiar, T., Electrotehnica, E.D.P., Bucureşti, 1982 ",
+        "3. Mocanu, C. I., Teoria câmpului electromagnetic, E.D.P., Bucureşti, 1981 ",
+        "1. Răduleţ, R., Bazele electrotehnicii. Probleme., E.D.P., Bucureşti, 1981 ",
+        "2. Dan Doru Micu, Laura Darabant, Denisa Stet, Mihaela Cretu, Andrei Ceclan, Levente Czumbil, Teoria ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nThree hours written \nexamination, written test (WT) \n0.8 WT \nSeminar \nLaboratory \nLaboratory works (LW) \n0.2 LW \nProject \nMinimum standard of performance: N=0,8 \nWT + 0,2 LW \nPass conditions: : N≥5; LW≥5",
+    "dates": "07.06.2024 \n Responsible \n Title First name Last name \n Signature \nCourse \nAssoc.prof.dr.eng. Laura Darabant \nApplications \nAssoc.prof.dr.eng. Laura Darabant \n \n \nDate of approval in the department \n20.02.2024"
+}

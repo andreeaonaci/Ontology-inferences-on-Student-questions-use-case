@@ -1,0 +1,66 @@
+{
+    "file_name": "12_Calc.%20eng.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "12.",
+    "course_name": "Data Structures and Algorithms",
+    "lecturers": [
+        {
+            "email": "Marius.Joldos@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Marius Joldoş - Marius.Joldos@cs.utcluj.ro"
+        },
+        {
+            "email": "Ciprian.Pocol@cs.utcluj.ro",
+            "line": "Lect. dr. eng. Ciprian Pocol - Ciprian.Pocol@cs.utcluj.ro"
+        },
+        {
+            "email": "dragos_vrv@yahoo.com",
+            "line": "Eng. Dragos Varvara - dragos_vrv@yahoo.com"
+        },
+        {
+            "email": "horneac.emanuel@gmail.com",
+            "line": "Eng. Horneac Emanuel - horneac.emanuel@gmail.com"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDD \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n3 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n70 \nof which: Course 42 Seminars \nLaboratory \n28 Project \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n30 \n(b) Supplementary study in the library, online and in the field \n20 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n5 \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n80 \n3.5 Total hours per semester (3.2+3.4) \n150 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course 42 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming course \n4.2 Competence \nProgramming in C",
+    "requirements": "(where appropriate) \n5.1. For the course \n5.2. For the applications",
+    "specific_competences": "6.1 Professional competences \nC1 – Operating with basic Mathematical, Engineering and Computer Science \nconcepts \nC1.1 – Recognizing and describing concepts that are specific to the fields of \ncalculability, complexity, programming paradigms, and modeling \ncomputational and communication systems \nC1.2 – Using specific theories and tools (algorithms, schemes, models, \n2/4 \n \nprotocols, etc.) for explaining the structure and the functioning of hardware, \nsoftware and communication systems \nC1.3 – Building models for various components of computing systems \nC1.4 – Formal evaluation of the functional and non-functional characteristics of \ncomputing systems \nC1.5 – Providing a theoretical background for the characteristics of the \ndesigned systems",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nTo acquaint the students with a wide range of fundamental algorithms and \ndata structures. To learn how to use general methods for development of \nalgorithms, as well as mathematical tools for analyzing the correctness and \nefficiency of algorithms. \n7.2 Specific objectives \n• To choose the appropriate data structure for modelling a given problem. \n• To compare and contrast the cost and benefits of dynamic and static \nstructure implementations. \n• To compare iterative and recursive solutions for elementary problems. \n• To determine when a recursive solution is appropriate for a problem. \n• To determine the time and space complexity of simple algorithms and \nrecursively defined algorithms. \n• To design and implement algorithms using development techniques such as: \ngreedy, divide-and-conquer, backtracking, dynamic programming, branch \nand bound. \n• To write C programs that use data structures such as: arrays, linked lists, \nstacks, queues, trees, hash tables, and graphs. \n• To implement in C the most common sorting algorithms.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nAbout the course (objectives, outline, recommended reading). \n3 \nUses a video- \nprojector \nProblem solving. Notions of Algorithmics (growth of functions, \nefficiency, programming model). Dynamic singly-linked lists \nOperations on dynamic lists. Doubly-linked and circular lists \n3 \nTrees – definitions, traversals. ADT Tree. Implementations. Binary \n3 \nSearch Trees. \nSets ADTs and Implementations. Dictionary ADT. Hash Tables. \n3 \nMapping ADT. Priority Queue ADT. \nAdvanced Set Representation Methods. AVL trees. 2-3 Trees. B+ \n3 \ntrees. Union-Find Set ADT. \nGraphs. Definitions. Representations. ADT’s. Traversals for graphs \n3 \nand applications \nLectures, demos and \nGraphs. \nTopological \nsort, \nstrongly \nconnected \ncomponents, \n3 \ndiscussions \narticulation points . Applications. \nAlgorithm Design Techniques I. Backtracking. Search Tree Strategies \n3 \n(branch and bound) \nAlgorithm Design Techniques II. Brute Force Algorithms. Greedy \n3 \nAlgorithms. \nAlgorithm Design Techniques III. Divide-and-Conquer. \n3 \nAlgorithm Design Techniques IV. Dynamic Programming. \n3 \nAlgorithm Design Techniques IV. Search Tree Strategies (branch and \n3 \nbound). Local Search. \nSorting Algorithms \n3 \nReview \n3 \n3/4 \n \n \n \n1. Aho, Hopcroft, Ullman. Data Structures and Algorithms, Addison-Wesley, 427 pages, 1987. \n2. Cormen, Leiserson, Rivest, Stein: Introduction to Algorithms, 4th edition. MIT Press / McGraw Hill, 1291 pages, \n2022.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nReview of C Programming. Laboratory requirements, IDE and \nhomework presentation. \n2 \nTutoring, discussions, \nand assisted program \ndevelopment \nPCs equipped \nwith MinGW \nC \ndevelopment \nkit and Code- \nblocks IDE \nSingly-linked Lists, Stacks and Queues.(Array-based and Dynamic \nAllocation Implementations) \n2 \nDoubly Linked and Circular Lists \n2 \nArbitrary Trees. Binary Trees \n2 \nBinary Search Trees \n2 \nHash Tables. \n2 \nLaboratory Test 1 \n2 \nGraph Representations and Traversals (BFS) and applications \n2 \nGraph Representations and Traversals (DFS) and applications \n2 \nAlgorithm Design I Backtracking and Branch and Bound \n2 \nAlgorithm Design II. Divide & Conquer \n2 \nAlgorithm Design I. Greedy \n2 \nAlgorithm Design III. Dynamic Programming and Heuristics. \n2 \nLaboratory Test 2 \n2 \nBibliography \n1. \nMoodle course Web Site available at https://moodle.cs.utcluj.ro/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Aho, Hopcroft, Ullman. Data Structures and Algorithms, Addison-Wesley, 427 pages, 1987. ",
+        "2. Cormen, Leiserson, Rivest, Stein: Introduction to Algorithms, 4th edition. MIT Press / McGraw Hill, 1291 pages, ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nThe understanding of the concepts taught \nand the ability to solve problems \nThree in-class tests (T) + Final \nWritten exam (W) \n60% W + 10% T \nSeminar \n- \nLaboratory \nQuality of the assigned applications and in- \nclass tests \nAnalysis and evaluation of the \nsolved assignments and two in- \nclass tests \n30% \nProject \n- \nMinimum standard of performance: : evaluation grade ≥ 5 \nGrade calculus: 40% laboratory + 60% exams and tests \nConditions for participating in the final exam: Laboratory ≥ 5 \nConditions for promotion: final written exam grade ≥ 5 and final written exam problems grade ≥ 5",
+    "dates": "10.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse \nLect. dr. eng. Marius Joldos \nApplications \nLect. dr. eng. Ciprian Pocol \nThe contents of the course is in accordance with the ACM Computer Science Curricula recommendations. The \ncontents was discussed with the Computer Science departments of the similar technical universities in Bucharest and \nTimișoara and was evaluated by CNEAA and Aracis \nBibliography \n4/4 \n \nDate of approval in the department"
+}

@@ -1,0 +1,65 @@
+{
+    "file_name": "55.1_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "55.10",
+    "course_name": "Input/Output Systems and Peripheral Devices",
+    "lecturers": [
+        {
+            "email": "Zoltan.Baruch@cs.utcluj.ro",
+            "line": "Prof. er. eng. Zoltan Francisc Baruch - Zoltan.Baruch@cs.utcluj.ro"
+        },
+        {
+            "email": "Zoltan.Baruch@cs.utcluj.ro",
+            "line": "Prof. er. eng. Zoltan Francisc Baruch - Zoltan.Baruch@cs.utcluj.ro"
+        },
+        {
+            "email": "dragos_vrv@yahoo.com",
+            "line": "Eng. Dragoș-Mihai Varvara - dragos_vrv@yahoo.com"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n4 \nof which: Course \n2 \nSeminars \nLaboratory \n2 \nProject \n3.2 Number of hours per \nsemester \n56 \nof which: Course \n28 Seminars \nLaboratory \n28 \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n34 \n(b) Supplementary study in the library, online and in the field \n12 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n18 \n(d) Tutoring \n(e) Exams and tests \n5 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n69 \n3.5 Total hours per semester (3.2+3.4) \n125 \n3.6 Number of credit points \n5",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "5",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer Programming, Computer Architecture \n4.2 Competence \nCompetences of disciplines Computer Programming and Computer Architecture",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, computer \n5.2. For the applications \nComputers, the Microsoft Visual Studio programming environment",
+    "specific_competences": "2/4 \n \n6.1 Professional competences \nC4 – Improving the performances of the hardware, software, and \ncommunication systems (2 credits) \n• \nC4.1 – Identifying and describing the defining elements of the \nperformances of the hardware, software, and communication systems \n• \nC4.2 – Explaining the interaction of the factors that determine the \nperformances of the hardware, software, and communication \nsystems  \n• \nC4.3 – Applying the fundamental methods and principles for \nincreasing the performances of the hardware, software, and \ncommunication systems \n• \nC4.4 – Choosing the criteria and evaluation methods of the \nperformances of the hardware, software, and communication systems \n• \nC4.5 - Developing performance based professional solutions for \nhardware, software and communication systems \nC5 – Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software, and communication systems (3 credits) \n• \nC5.1 – Specifying the relevant criteria regarding the lifetime cycle, \nquality, security and the computing system’s interaction with the \nenvironment and the human operator \n• \nC5.2 - Using interdisciplinary knowledge for adapting an information \nsystem to application domain requirements \n• \nC5.3 – Using fundamental principles and methods for ensuring the \nsecurity, the safety and ease of exploitation of the computing systems \n• \nC5.4 - Adequate utilization of quality, safety and security standards in \ninformation processing \n• \nC5.5 - Realization of a project including problem identification and \nanalysis, design and development, while proving the understanding of \nthe basic quality needs and requirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nKnowledge of operation and performance parameters for input/output \ninterfaces and peripheral devices; ability to communicate with controllers of \nperipheral devices \n7.2 Specific objectives \n- Using basic methods and principles for enhancing performance of computer \nsystems \n- Designing input/output interfaces for connecting various devices to the \ncomputer \n- Designing and implementing in software input/output protocols \n- Writing system programs for controlling input/output interfaces",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. Programmed I/O \n2 \n \n \n \n \n- PowerPoint \npresentations \n- Questions, \ndiscussions \nInterrupt-Driven I/O. Direct Memory Access. I/O Processors \n2 \nBuses. Electrical Considerations. Synchronous and Asynchronous \n2 \nBuses. Parallel and Serial Buses. Bus Arbitration. PCI Bus \nPCI Express Bus. I2C Bus. SPI Bus \n2 \nUniversal Serial Bus. VME Bus. Expansion Modules for Embedded \n2 \nSystems. VME Modules \nExpansion Modules for Embedded Systems (cont.). CompactPCI \n2 \nModules. Mezzanine Modules. COM Express Modules \nLiquid Crystal Displays. Liquid Crystals. Twisted Nematic \n2 \nTechnology. Addressing Methods. Backlighting Types \nLiquid Crystal Displays (cont.). Display Parameters. Vertical \n2 \nAlignment Technology. In-Plane Switching Technology \n3/4 \n \nOrganic LED Displays. Electronic Paper Displays \n2 \nElectronic Paper Displays (cont.). Quantum Dot Displays \n2 \nGraphics Adapters. Structure of a Graphics Adapter. Graphics \n2 \nMemory. Graphics Processing Units \nGraphics Processing Units (cont.). Display Interfaces: HDMI; \n2 \nDisplayPort \nOptical Discs. Classification of Optical Discs. Compact Discs. DVD \n2 \nDiscs \nBlu-Ray Discs \n2 \nBibliography \n1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4. \n2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1.",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nSerial Port (I) \n2 \n- Additional \nexplanations \n- Using a \nprogramming \nenvironment for the C \nlanguage \nSerial Port (II) \n2 \nPCI Express Bus (I) \n2 \nPCI Express Bus (II) \n2 \nSystem Management Bus (I) \n2 \nSystem Management Bus (II) \n2 \nUniversal Serial Bus (I) \n2 \nUniversal Serial Bus (II) \n2 \nPrinters \n2 \nSCSI Interface \n2 \nATA Interface (I) \n2 \nATA Interface (II) \n2 \nCompact Discs. ATAPI Interface \n2 \nLaboratory Colloquy \n2 \nBibliography \n1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4. \n2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1. \n3. Lecture slides and laboratory works at http://users.utcluj.ro/~baruch/en/pages/teaching/inputoutput-systems.php \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4. ",
+        "2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1. ",
+        "1. Baruch, Z. F., Input/Output Systems, MEGA, Cluj-Napoca, 2020, ISBN 978-606-020-242-4. ",
+        "2. Rosch, Winn L., Hardware Bible, Sixth Edition, Que Publishing, 2003, ISBN 0-7897-2859-1. ",
+        "3. Lecture slides and laboratory works at http://users.utcluj.ro/~baruch/en/pages/teaching/inputoutput-systems.php ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nUnderstanding theoretical concepts of \ninput/output systems and the principle of \noperation for peripheral devices \nQuizzes at the lectures \n10% \n50% \nLaboratory \nAbility to write communication programs \nwith controllers of peripheral devices \nAssessment of solving the \nassigned applications at the \nlaboratory sessions and laboratory \ncolloquy \n40% \nProject \n- \n - \n - \n4/4 \n \nMinimum standard of performance: \nFinishing at least one application in each laboratory session Grade \ncalculus: 10% Quizzes + 40% Laboratory + 50% Exam \nConditions for entering the final exam: Quizzes ≥ 5, Laboratory ≥ 5 \nConditions for promotion: Exam ≥ 5",
+    "dates": "05.06.2024 \nTeachers \nTitle First Name Last Name \nSignature \nCourse \nProf. dr. eng. Zoltan-Francisc Baruch \nApplications \nProf. dr. eng. Zoltan-Francisc Baruch \nEng. Dragoș-Mihai Varvara \n \nDate of approval in the department \n20.02.2024"
+}

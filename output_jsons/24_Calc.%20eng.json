@@ -1,0 +1,56 @@
+{
+    "file_name": "24_Calc.%20eng.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "",
+    "form_of_education": "Full time",
+    "subject_code": "24.0",
+    "course_name": "Numerical Methods",
+    "lecturers": [
+        {
+            "email": "mircea.ivan@math.utcluj.ro",
+            "line": "Prof. dr. Dumitru-Mircea Ivan - mircea.ivan@math.utcluj.ro"
+        },
+        {
+            "email": "daniela.rosca@math.utcluj.ro",
+            "line": "Prof. dr. Daniela Rosca - daniela.rosca@math.utcluj.ro"
+        }
+    ],
+    "year_of_study": "",
+    "semester": "4",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDF/DI \nDI – Impusă, DOp – opțională, DFac – facultativă",
+    "hours": "Sem. \nSubject name \nLecture Applications Lecture Applications Individual \nstudy \nTOTAL \nCredit \n[hours / week.] \n[hours / semester] \nS \nL \nP \nS \nL \nP \n3 \nNumerical Methods \n2 \n- \n2 \n- \n28 \n- \n28 \n- \n44 \n100 \n4 \n3.1 Number of hours per week \n4 \n3.2 lectures \n2 \n3.3 \napplications \n2 \n3.4 Total hours in the teaching plan \n128 \n3.5 lectures \n28 \n3.6 \napplications \n28 \nIndividual study \nManual, lecture material and notes, bibliography \n20 \nSupplementary study in the library, online and in the field \n4 \nPreparation for seminars/laboratory works, homework, reports, portfolios, essays \n15 \nTutoring \n0 \nExams and tests \n5 \nOther activities \n0 \n3.7 \nTotal hours of individual study \n44 \n3.8 \nTotal hours per semester \n100 \n3.9 \nNumber of credit points \n4",
+    "parsed_hours": {},
+    "credits": "",
+    "prerequisites": "(where appropriate) \n4.1 \nCurriculum \nBasic knowledge of Differential and Integral Calculus \n4.2 \nCompetence \nCompetences in Elementary Differential and Integral Calculus: derivatives, \nintegrals, series.",
+    "requirements": "(where appropriate) \n5.1 \nFor the course \n- \n5.2 \nFor the applications \n-",
+    "specific_competences": "s \n \nProfessional competences \nC1 – Operating with basic Mathematical, Engineering, and Computer Science concepts (5 \ncredits) \nC1.1 – Recognizing and describing concepts that are specific to the fields of calculability, \ncomplexity, programming paradigms, and modeling computational and communication \nsystems \nC1.3 – Building models for various components of computing systems \nC1.5 – Providing a theoretical background for the characteristics of the designed systems \nCross competences \nN/A \n \n7. Discipline objectives (as results from the key competencies gained) \n7.1 \nGeneral objective \nA presentation of the concepts, notions, methods, and fundamental \ntechniques used in Numerical methods. \n7.2 \nSpecific objectives \nUse of numerical algorithms in order to solve problems in engineering. \n \n8. Contents \n8.1. Lecture (syllabus) \nTeaching methods \nNotes \n1 \nElements of Error Theory. Floating Point Arithmetic. Absolute and Relative \nErrors. \nExplanation \nDemonstration \nCollaboration \nInteractive \nactivities \n2 hrs \n2-3 \nNumerical Methods in Linear Algebra. Special Types of Matrices. Norms of \nVectors and Matrices. Eigenvalues and Eigenvectors. Error Estimation. \nMatrix Equations. Pivoting Elimination. Improved Solutions of Matrix Equations. \nPartitioning Methods for Matrix Inversion. LU Factorization. Doolittle's \nFactorization. Choleski's Factorization Method. Iterative Techniques for Solving \nLinear Systems. Jacobi Iterative Method. Gauss-Seidel Iterative Method. \nRelaxation Methods. Characteristic Polynomial: Leverrier Method. Characteristic \nPolynomial: Fadeev-Frame Method. \n4 hrs \n4-5 \nSolutions of Nonlinear Equations. Method of Successive Approximation. \nThe Bisection Method. The Newton-Raphson Method. The Secant Method. \nFalse Position Method. The Chebyshev Method. Numerical Solutions of \nNonlinear Systems of Equations. Newton's Method for Systems of Nonlinear \nEquations. Steepest Descent Method. \n4 hrs \n6-8 \nElements of Interpolation Theory. Lagrange Interpolation. Divided Difference. \nMean Value Properties in Lagrange Interpolation. Approximation by \nInterpolation. Hermite Interpolating Polynomial. Finite Differences. Interpolation \nof Multivariable Functions. Scattered Data Interpolation. Shepard's Method. \nSplines. B-splines. \n6 hrs \n9- \n10 \nElements of Numerical Integration. Richardson's Extrapolation. \nNumerical Quadrature. Error Bounds in the Quadrature Methods. \nTrapezoidal Rule. Richardson's Deferred Approach to the Limit. \nRomberg Integration. Newton-Cotes Formulas. Simpson's Rule. Gaussian \nQuadrature. \n4 hrs \n11- \n12 \nElements of Approximation Theory. Discrete Least Squares Approximation. \nOrthogonal Polynomials and Least Squares Approximation. Rational Function \nApproximation. Padé Approximation. Trigonometric Polynomial Approximation. \nFast Fourier Transform. Bernstein Polynomial. Bézier Curves. METAFONT. \n4 hrs \n13- \n14 \nIntegration of Ordinary/Partial Differential Equations. The Euler Method. \nThe Taylor Series Method. The Runge-Kutta Method. The Runge-Kutta Method \nfor Systems of Equations. Integration of Partial Differential Equations \nParabolic Partial-Differential Equations. Hyperbolic Partial Differential Equations. \nElliptic Partial Differential Equations. \n4 hrs \nBibliography \n1. Mircea Ivan and Kálmán Pusztai. Numerical Methods with Mathematica. Mediamira, Cluj-Napoca, 2003. ISBN \n973-9357-41-5. \n2. Mircea Ivan and Kálmán Pusztai. Mathematics by Computer. Comprex Publishing House, Cluj-Napoca, 1992. \n3. Ioan Gavrea & Mircea Ivan, ML. Numerical Methods, POSDRU/86/1.2/S/62485, 2013 \n8.2. Applications (Seminars, Laboratory, Projects) \nTeaching methods \nNotes \n1 \nThe applications follow the topics of the courses. \nExplanation \nDemonstration \nCollaboration \nInteractive \nactivities \n28 hrs \nBibliography: \n1. \nMircea Ivan and Kálmán Pusztai. Numerical Methods with Mathematica. Mediamira, Cluj-Napoca, 2003. ISBN \n973-9357-41-5. \n \n9. Bridging course contents with the expectations of the representatives of the community, professional associations \nand employers in the field \n \n \n10. Evaluation \nActivity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nAbility to understand and use the concepts \nand proofs creatively \nWritten examination \n40% \nApplications \nAbility to solve problems and apply algorithms \nWritten examination \n60% \nMinimum standard of performance: \nAbility to present a theoretical subject coherently and to solve problems with practical content. \n \n \n \nDate of filling in: \n06.06.2023 \nTeachers \nTitle First name Last name \nSignature \nLectures \nProf. Mircea Ivan \nApplications \nProf. Daniela Rosca \n \nDate of approval by the Department Board \n08.06.2023 \nHead of Department of Mathematics, \nProf. PhD. Dorian Popa \nDate of approval by the Faculty Council \nDean, \nProf. PhD. eng. Liviu Miclea \n \nCollaboration with engineers in order to identify and solve problems raised by the market.",
+    "cross_competences": "",
+    "objectives": "s (as results from the key competencies gained) \n7.1 \nGeneral objective \nA presentation of the concepts, notions, methods, and fundamental \ntechniques used in Numerical methods. \n7.2 \nSpecific objectives \nUse of numerical algorithms in order to solve problems in engineering.",
+    "lectures_content": "",
+    "applications_content": "",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "6. Specific competences ",
+        "7. Discipline objectives (as results from the key competencies gained) ",
+        "8. Contents ",
+        "1. Lecture (syllabus) ",
+        "1. Mircea Ivan and Kálmán Pusztai. Numerical Methods with Mathematica. Mediamira, Cluj-Napoca, 2003. ISBN ",
+        "2. Mircea Ivan and Kálmán Pusztai. Mathematics by Computer. Comprex Publishing House, Cluj-Napoca, 1992. ",
+        "3. Ioan Gavrea & Mircea Ivan, ML. Numerical Methods, POSDRU/86/1.2/S/62485, 2013 ",
+        "2. Applications (Seminars, Laboratory, Projects) ",
+        "2003. ISBN ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \nAbility to understand and use the concepts \nand proofs creatively \nWritten examination \n40% \nApplications \nAbility to solve problems and apply algorithms \nWritten examination \n60% \nMinimum standard of performance: \nAbility to present a theoretical subject coherently and to solve problems with practical content.",
+    "dates": "06.06.2023 \nTeachers \nTitle First name Last name \nSignature \nLectures \nProf. Mircea Ivan \nApplications \nProf. Daniela Rosca \n \nDate of approval by the Department Board \n08.06.2023 \nHead of Department of Mathematics, \nProf. PhD. Dorian Popa \nDate of approval by the Faculty Council \nDean, \nProf. PhD. eng. Liviu Miclea \n \nCollaboration with engineers in order to identify and solve problems raised by the market."
+}

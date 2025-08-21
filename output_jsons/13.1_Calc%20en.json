@@ -1,0 +1,64 @@
+{
+    "file_name": "13.1_Calc%20en.pdf",
+    "institution": "The Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "13.10",
+    "course_name": "English II",
+    "lecturers": [
+        {
+            "email": "Monica.Negoescu@lang.utcluj.ro",
+            "line": "Lector dr. Monica Negoescu - Monica.Negoescu@lang.utcluj.ro"
+        },
+        {
+            "email": "cecilia.policsek@lang.utcluj.ro",
+            "line": "Assoc. prof. dr. Cecilia Policsek - cecilia.policsek@lang.utcluj.ro"
+        },
+        {
+            "email": "delia.rusu@lang.utcluj.ro",
+            "line": "Asist. dr. Delia Rusu - delia.rusu@lang.utcluj.ro"
+        }
+    ],
+    "year_of_study": "I",
+    "semester": "2",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nC",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDC \nDI – Impusă, DOp – opțională, DFac – facultativă \nDI",
+    "hours": "3.1 Number of hours per week \n2 \nof which: Course \nSeminars \n2 \nLaboratory \nProject \n3.2 Number of hours per \nsemester \n28 \nof which: Course \nSeminars 28 \nLaboratory \nProject \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n10 \n(b) Supplementary study in the library, online and in the field \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n8 \n(d) Tutoring \n(e) Exams and tests \n4 \n(f) Other activities: \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n22 \n3.5 Total hours per semester (3.2+3.4) \n50 \n3.6 Number of credit points \n2",
+    "parsed_hours": {
+        "of which": "Course",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "2",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nCompletion of FL_I seminar \n4.2 Competence \nMinimum B1+ level (CEFR)",
+    "requirements": "(where appropriate) \n5.1. For the course \nN/A \n5.2. For the applications \nCompulsory class attendance",
+    "specific_competences": "6.1 Professional competences \nAbility to orally communicate in English in professional and academic context \n2/3",
+    "cross_competences": "CT2 – Identifying, describing and conducting processes in the projects \nmanagement field, assuming different roles inside the team and clearly and \nconcisely describing, verbally or in writing, in a foreign language, the own \nresults from the activity field",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nStudents should acquire knowledge and oral skills to communicate in English \nin professional (technical and engineering) and academic contexts. \n7.2 Specific objectives \nAt the end of this seminar, the students will be able to: \n- \nOrganize information for oral presentation. \n- \nEvaluate audience and adapt spoken discourse to current informational \nand linguistic needs. \n- \nPrepare and deliver a short presentation on a work/professional/own \ninterest related topic. \n- \nUse linguistic and paralinguistic means to various purposes and needs \nwithin their field of interest or profession.",
+    "lectures_content": "Hours \nTeaching methods \nNotes \n- \nBibliography \n-",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nDescribing purpose of oral communication in work/professional \nrelated contexts; understanding and differentiating informative \ntalks, persuasive talks, descriptive and argumentative talks. \n2 \nInteractive teaching, \nteam/pair work, \nindividual/group/pair \nprojects, \nIndividual/group small \nprojects \nTasks/exercises \nare selected \naccording to \nthe group’s \ncompetence \nlevel. \nAssessing, predicting and describing audience needs and \nexpectations in the case of technical/scientific communication. \nFormulating and prioritizing communicative goals: relating to \naudience expectations. \n2 \nOrganizing information and structuring ideas: leading \ninformation vs details, supporting info and exemplifying, \nsupplementary info. \n2 \nOral presentation format: Introduction, body, conclusion Q&A \n2 \nPreparing for speaking to an audience: introducing self, \npurpose of talk, previewing info and stating policy on questions. \n2 \nControlling voice and spoken production: prosody of language: \nword and sentence stress, pace, rhythm and intonation. \n2 \nUsing language to make an impact: parallel structures, tripling, \ncumulative structures; coordination with voice and body \nlanguage. \n2 \nPreparing visual aid: PP slides – dos and don’ts; technical visual \nsupport (graphs, tables, etc.). \n2 \nIntroducing, describing, and interpreting visual support data: \ntalking about numerical data, describing trends in graphs/tables, \nsummarizing and/or pointing to relevant \nnumerical values/data. \n2 \nPresenting narrative data. Sequence markers and syntactic \nconnectors. Transitional devices, discourse markers. \n2 \nDrawing a powerful conclusion: recapping main points, \nconcluding, home-take messages. \n2 \nInviting questions, managing rapport, expressing opinion, \nattitude. \n2 \n3/3 \n \nFormal vs informal language – politeness in a foreign language. \nUsing humor, irony and personal anecdote to convey subtle \nmeanings and gain audience support. \n2 \nStudents’ presentations \n2 \nBibliography \nThe materials used in class will be provided electronically by the teacher through MSTeams platform or any other means \nagreed upon. \n1. Andrew Bradbury (2006) Successful Presentation Skills, Kogan Page, London. \n2. Angela M. Thody (2006) Writing and Presenting Research, Sage Publications. \n3. Powell, M. (1998) Presenting in English (2nd edition), LTP, London. \n4. Grussendorf, M. (2011) Oxford English for Presentations, Express series. OUP. Adrian \nWallwork (2010), English for Presentations at International Conferences, Springer. \n \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "8. Contents ",
+        "1. Andrew Bradbury (2006) Successful Presentation Skills, Kogan Page, London. ",
+        "2. Angela M. Thody (2006) Writing and Presenting Research, Sage Publications. ",
+        "3. Powell, M. (1998) Presenting in English (2nd edition), LTP, London. ",
+        "4. Grussendorf, M. (2011) Oxford English for Presentations, Express series. OUP. Adrian ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight in the \nfinal grade \nCourse \n - \n - \n - \nSeminar \nattendance to 80% of seminars, solving \nall exercises recommended for \nindividual study, \nCompletion of end-term evaluation \nOral final test \nClass-work evaluation \nClass-work \nevaluation – \n40% \nFinal oral test \n60% \nLaboratory \n - \n - \n - \nProject \n - \n - \n - \nMinimum standard of performance: at least 60% of each assessment component solved correctly",
+    "dates": "27.06.2023 \nTitulari \nTitlu Prenume NUME \nSemnătura \nCourse \n- \nApplications \nAssoc. prof. dr. Cecilia Policsek \nLector dr. Monica Negoescu \nAsist. dr. Delia Rusu \n \nDate of approval in the department \n20.02.2024"
+}

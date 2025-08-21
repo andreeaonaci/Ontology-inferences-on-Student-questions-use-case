@@ -1,0 +1,66 @@
+{
+    "file_name": "47.2_Calc.%20eng.pdf",
+    "institution": "Technical University of Cluj-Napoca",
+    "faculty": "Faculty of Automation and Computer Science",
+    "department": "Computer Science",
+    "field_of_study": "Computer Science and Information Technology",
+    "cycle": "Bachelor of Science",
+    "program": "Computer science / Engineer",
+    "form_of_education": "Full time",
+    "subject_code": "47.2",
+    "course_name": "User Interface Design",
+    "lecturers": [
+        {
+            "email": "dorian.gorgan@cs.utcluj.ro",
+            "line": "Prof. dr. eng. Gorgan Dorian - dorian.gorgan@cs.utcluj.ro"
+        },
+        {
+            "email": "teodor.stefanut@cs.utcluj.ro",
+            "line": "Assoc. prof. dr. eng. Ştefănuţ Teodor - teodor.stefanut@cs.utcluj.ro"
+        }
+    ],
+    "year_of_study": "IV",
+    "semester": "1",
+    "assessment_type": "(E - exam, C - colloquium, V - \nverification) \nE",
+    "subject_category": "DF – fundamentală, DD – în domeniu, DS – de specialitate, DC – complementară \nDS \nDI – Impusă, DOp – opțională, DFac – facultativă \nDOp",
+    "hours": "3.1 Number of hours per week \n5 \nof which: Course \n2 \nSeminars \n \nLaboratory \n2 \nProject \n1 \n3.2 Number of hours per \nsemester \n70 of which: Course 28 Seminars \n \nLaboratory \n28 Project \n14 \n3.3 Individual study: \n(a) Manual, lecture material and notes, bibliography \n40 \n(b) Supplementary study in the library, online and in the field \n10 \n(c) Preparation for seminars/laboratory works, homework, reports, portfolios, essays \n20 \n(d) Tutoring \n6 \n(e) Exams and tests \n9 \n(f) Other activities: \n0 \n3.4 Total hours of individual study (suma (3.3(a)…3.3(f))) \n85 \n3.5 Total hours per semester (3.2+3.4) \n155 \n3.6 Number of credit points \n6",
+    "parsed_hours": {
+        "of which": "Course",
+        "70 of which": "Course 28 Seminars",
+        "3.3 Individual study": "",
+        "(f) Other activities": ""
+    },
+    "credits": "6",
+    "prerequisites": "(where appropriate) \n4.1 Curriculum \nComputer programming (C, Java, C#) \nElements of Computer Assisted Graphics \nSoftware Engineering \n4.2 Competence \nThe fundamental methodology for the development of software applications",
+    "requirements": "(where appropriate) \n5.1. For the course \nProjector, computer \n5.2. For the applications \nLaboratory attendance is mandatory \nStudy of laboratory materials from the server",
+    "specific_competences": "6.1 Professional competences \nC5 - Designing, managing the lifetime cycle, integrating and ensuring the \nintegrity of hardware, software and communication systems (6 credite) \nC5.1 - Specifying the relevant criteria regarding the lifetime cycle, quality, \nsecurity and the computing system’s interaction with the environment and \nthe human operator  \n2/4 \n \nC5.2 - Using interdisciplinary knowledge for adapting the computing system to \nthe specifc requirements of the application field \nC5.3 - Using fundamental principles and methods for ensuring the security, \nthe safety and ease of exploitation of the computing systems  \nC5.4 - Proper utilization of the quality, safety and security standards in the \nfield of information processing \nC5.5 - Creating a project including the problem’s identification and analysis, its \ndesign and development, also proving an understanding of the basic quality \nrequirements",
+    "cross_competences": "N/A",
+    "objectives": "(as results from the key competences gained) \n7.1 General objective \nStudy and experiment the methodology of interactive software applications \ndevelopment. Study Human-Computer interaction techniques. \n7.2 Specific objectives \n1. Apply the user centered software development methodology \n2. Study and experiment the techniques that are specific to the flexible \nmethodology of the development of interactive applications and \ngraphical user interfaces \n3. Implementation of new and efficient human-computer interaction \ntechniques \n4. Usability evaluation in interactive applications",
+    "lectures_content": "Hours \nTeaching methods \nNotes \nIntroduction. History \n2 \nNew multimedia \nteaching approaches \nwill be used in \nclasses. \n \nThe course is \ninteractive and \nincludes \ndemonstrations that \nexemplify different \nuser interaction \ntechniques and the \nsoftware \ndevelopment \nmethodology. \n \n \nDuring the \nsemester \nand before \neach exam \nthere are a \nfew \npreparation \nhours \nplanned. \nUser interface development concepts \n2 \nInput and output communication concepts \n2 \nUser oriented design methodology \n2 \nUser interface design methodology \n2 \nUser interface usability \n2 \nUser requirements definition \n2 \nTask description and analysis \n2 \nUser interface prototyping \n2 \nCognitive walkthrough and heuristic evaluation \n2 \nInteraction styles and techniques \n2 \nWeb technologies. Audio and video technologies \n2 \nVideo game, VR and AR technologies \n2 \nUser interface development environments \n2 \nBibliography \n1. Shneiderman B.: \"Designing the User Interface. Strategies for Effective Human Computer Interaction\", Addison-\nWesley.  \n2. Galitz W.O.: \"The Essential Guide to User Interface Design\". John Wiley & Sons. \nIn virtual library \n1. Course resources, https://moodle.cs.utcluj.ro/",
+    "applications_content": "– Seminars/Laboratory/Project \nHours \nTeaching methods \nNotes \nLaboratory  \nBest practice in UI development \n2 \nDocumentation and \nexamples will be \navailable to the \nstudents, prior to the \nlaboratory classes, \non a dedicated \n \nIntroduction into HTML \n2 \n \nBasic notions of CSS formatting \n2 \n \nUser interaction through JavaScript \n2 \n \nIntermediate knowledge assessment \n2 \n \nBest practice in Mobile Applications development \n2 \n \n3/4 \n \nIntroduction in Android \n2 \nserver. The students \nwill work \nindependently but \nwill also be assisted \nby the teacher. \n \n \n \nUI layout best practices. List controls. \n2 \n \nUI elements for advanced user interactions \n2 \n \nIntermediate knowledge assessment \n2 \n \nIntroduction in Windows Mobile \n2 \n \nUI layout best practices. List controls. \n2 \n \nUI elements for advanced user interaction \n2 \n \nFinal knowledge assessment \n2 \n \nProject  \nProject proposal: subject, methodology, phases, organization, \nproject contents, project evaluation \n1 \nDocumentation and \nexamples will be \navailable to the \nstudents on a \ndedicated server. \n \n \nEach student \nwill have to \ndevelop a \nspecific \nproject \nbased on the \nknowledge \nacquired at \nthe \nlaboratory \nhours. \nProject definition. Evaluation report \n1 \nTask description and analysis \n1 \nLow fidelity prototyping and scenarios \n1 \nCognitive walkthrough \n1 \nHeuristic evaluation \n1 \nPrototyping plan \n1 \nPrototype codification \n1 \nUser test cases \n1 \nPrototype evaluation and evaluation reports \n1 \nIterative enhancement of the prototype \n1 \nFinal user interface development \n1 \nDocument writing \n1 \nProject presentation and evaluation \n1 \nBibliography \n1. Teodor Ștefănuț, Dănuț Mihon, Victor Bâcu, Dorian Gorgan. Proiectarea interfețelor utilizator - Îndrumător \nde laborator, Editura U.T. PRESS Cluj-Napoca, ISBN 978-606-737-068-3, http://biblioteca.utcluj.ro/, 2015. \nIn virtual library \n1. Course resources, https://moodle.cs.utcluj.ro/ \n*Se vor preciza, după caz: tematica seminariilor, lucrările de laborator, tematica și etapele proiectului.",
+    "bibliography": [
+        "1. Data about the program of study ",
+        "2. Data about the subject ",
+        "3. Estimated total time ",
+        "4. Pre-requisites (where appropriate) ",
+        "5. Requirements (where appropriate) ",
+        "1. For the course ",
+        "2. For the applications ",
+        "6. Specific competence ",
+        "7. Discipline objective (as results from the key competences gained) ",
+        "1. Apply the user centered software development methodology ",
+        "2. Study and experiment the techniques that are specific to the flexible ",
+        "3. Implementation of new and efficient human-computer interaction ",
+        "4. Usability evaluation in interactive applications ",
+        "8. Contents ",
+        "1. Shneiderman B.: \"Designing the User Interface. Strategies for Effective Human Computer Interaction\", Addison-",
+        "2. Galitz W.O.: \"The Essential Guide to User Interface Design\". John Wiley & Sons. ",
+        "1. Course resources, https://moodle.cs.utcluj.ro/ ",
+        "1. Teodor Ștefănuț, Dănuț Mihon, Victor Bâcu, Dorian Gorgan. Proiectarea interfețelor utilizator - Îndrumător ",
+        "1. Course resources, https://moodle.cs.utcluj.ro/ ",
+        "9. Bridging course contents with the expectations of the representatives of the community, professional associations ",
+        "10. Evaluation "
+    ],
+    "evaluation": "Activity type \nAssessment criteria \nAssessment methods \nWeight  in the \nfinal grade \nCourse \nThe written exam evaluates the \nunderstanding of the information \npresented in classes and the ability to \napply this knowledge. \nThe activity in class evaluates the active \ninvolvement of the students in the \nteaching process and their participation \nto the discussions, debates and other \nclass activities during the entire semester. \nEvaluation is performed \nthrough written exam and \nactivity at the course.  \n \n \n40% (E) \n \n \n \n10% (AC) \n \n \n \n \n \nSeminar \n- \n \n \nLaboratory  \nLaboratory assessment evaluates the \npractical abilities obtained by the \nstudents. Through project assignments \nEvaluation is performed \nthrough written examination \nand project presentation. \n25% (C) \n25% (P) \n \nProject \n4/4 \n \nthe students have the opportunity to \ndevelop their skill in applying the notions, \nconcepts and methods presented in class. \n \n \n \n \n \nMinimum standard of performance:  \nGraduation requirement: M≥5, final mark M=0.4*E+0.25*C+0.25*P+0.1*AC \nRequirement to participate to exam: C≥5 and P≥5",
+    "dates": "28.06.2023 \nTeachers \nTitle First name Last name \nSignature \nCourse  \nProf. dr. eng. Dorian Gorgan \n \nApplications \nAssoc. prof. dr. eng. Teodor Stefanut \n \n \nDate of approval in the department"
+}
